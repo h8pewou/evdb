@@ -1,0 +1,95 @@
+id: cupra-raval-plus-37-kwh-2026
+name: Plus 37 kWh
+model_id: cupra-raval
+model_year: 2026
+variant_code: AUW
+battery:
+  usable_kwh: 37.0
+  total_kwh: 38.5
+  chemistry: LFP
+  cell_type: null
+  manufacturer: null
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 328
+  wltp_city_km: 438
+  wltp_highway_km: null
+  epa_km: null
+  real_world_km: 250
+  real_world_source: ADAC Autotest December 2026
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 88
+  dc_connector: CCS2
+  time_10_to_80_min: 23
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.6
+  v2h: false
+  v2g: false
+performance:
+  top_speed_kmh: 160
+  acceleration_0_100_sec: 9.5
+  total_power_kw: 99
+  total_torque_nm: 264
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 99
+    torque_nm: 264
+efficiency:
+  wltp_kwh_per_100km: 13.8
+  real_world_kwh_per_100km: 17.0
+weight:
+  curb_weight_kg: 1589
+  gross_vehicle_weight_kg: 2050
+  payload_kg: 461
+  towing_capacity_braked_kg: 500
+  towing_capacity_unbraked_kg: 500
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4046
+  width_mm: 1784
+  width_with_mirrors_mm: 2000
+  height_mm: 1514
+  wheelbase_mm: 2599
+  turning_circle_m: 10.9
+cargo:
+  trunk_capacity_liters: 441
+  trunk_max_liters: 1240
+  frunk_capacity_liters: 0
+  roof_load_kg: 75
+features:
+  heat_pump: false
+  adaptive_suspension: false
+  air_suspension: false
+  torque_vectoring: false
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  CUPRA Raval Plus with the 37 kWh LFP pack and 99 kW motor. WLTP range up
+  to 328 km, combined consumption 13.8-15.0 kWh/100 km. Official DC charging
+  is 88 kW and 10-80% in 23 minutes; AC 11 kW 0-100% in about 4 hours.
+  ADAC Autotest measured about 250 km real range, 17 kWh/100 km including
+  charging losses, 10-80% in 22 minutes, a short peak of 121 kW and about
+  50 kW remaining at 80% SoC. LFP chemistry supports regular charging to
+  100%. Heat pump and V2L are optional. This replaces the earlier estimated
+  38 kWh catalog entry, which did not match production cars. The later
+  85 kW / 37 kWh base car uses a lower 50 kW DC limit and is a separate
+  variant when full manufacturer charging data is published.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.cupra.com/de-de/fahrzeuge/raval/raval-plus-spezifikationen
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/raval/1generation/350704/
+  - https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6689-cupra-raval-37-kwh-plus/cupra-raval-37-kwh-plus.pdf
+  - https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/preisliste_cupra_raval_28_10_2026.pdf
+  - https://www.seat-cupra-mediacenter.com/CUPRA-Brand/presskits/cupra-raval/battery-charging
+  - https://www.cupraofficial.hu/raval/raval-modellvaltozatok
