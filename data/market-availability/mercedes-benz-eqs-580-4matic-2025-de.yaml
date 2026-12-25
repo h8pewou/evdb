@@ -94,7 +94,7 @@ total_cost_of_ownership:
 
 sources:
 - name: Mercedes-Benz Germany
-  url: https://www.mercedes-benz.de/passengercars/mercedes-benz-cars/models/eqs/sedan-v297.html
+  url: https://media.mercedes-benz.com/eqs
   date_accessed: 2026-02-10
 
 notes: |

@@ -3,9 +3,9 @@ name: SUV Long Range Single Motor
 model_id: polestar-4
 model_year: 2026
 battery:
-  usable_kwh: 100.0
-  total_kwh: null
-  chemistry: null
+  usable_kwh: 94.0
+  total_kwh: 100.0
+  chemistry: NMC
 range:
   wltp_km: 630
 charging:
@@ -34,7 +34,8 @@ notes: >
   lists a 100 kWh 400 V battery, 200 kW, 343 Nm, 7.3 s, 200 km/h,
   630 km WLTP target, 17.8 kWh/100 km, 200 kW DC and 10-80% in
   30 minutes. Optional 22 kW AC. No separate model file exists, so
-  this variant is stored on polestar-4.
+  this variant is stored on polestar-4. ADAC lists 94.0 kWh net and
+  100.0 kWh gross for the SUV Rear Motor.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
@@ -42,4 +43,5 @@ metadata:
   sources:
   - https://www.polestar.com/global/polestar-4-models/polestar-4-suv/
   - https://www.polestar.com/global/polestar-4-models/polestar-4-suv/specifications/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/polestar/4/1generation/352630/
   - https://en.wikipedia.org/wiki/Polestar_4

@@ -4,6 +4,7 @@ model_id: honda-super-n
 model_year: 2026
 battery:
   usable_kwh: 29.6
+  total_kwh: 29.6
 range:
   wltp_km: 206
   wltp_city_km: 320

@@ -422,7 +422,7 @@ metadata:
     - Lower than ICE Mercedes (EV depreciation uncertainty)
 
 sources:
-- url: "https://www.mercedes-benz.de/passengercars/buy/payment-delivery/prices.html"
+- url: "https://media.mercedes-benz.com/eqa"
   title: "Mercedes-Benz Germany Official Price List"
   date_accessed: "2026-02-07"
 - url: "https://www.mobile.de/auto/search.html?ms=17200%3B68%3B%3B"

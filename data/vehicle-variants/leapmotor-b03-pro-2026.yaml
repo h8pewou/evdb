@@ -40,7 +40,8 @@ efficiency:
   wltp_kwh_per_100km: 15.1
 notes: >
   Official Leapmotor B03 page and international brochure: Pro, 39.8 kWh,
-  300 km WLTP, 130 kW, DC 100 kW, 21 min 10-80%.
+  300 km WLTP, 130 kW, DC 100 kW, 21 min 10-80%. ADAC labels 39.8 kWh
+  as gross and does not publish a net figure.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -48,3 +49,4 @@ metadata:
   sources:
   - https://www.leapmotor.net/models/b03
   - https://www.leapmotor.net/docs/default-source/b03-documents/leapmotor_b03-_brochure_international.pdf
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/leapmotor/b03/1generation/353983/

@@ -41,7 +41,8 @@ efficiency:
 notes: >
   Official Leapmotor B03X page and November 2026 brochure: Pro,
   39.8 kWh, 292 km WLTP, 130 kW, DC 100 kW. Website lists 21 min
-  10-80%; brochure lists 16 min on a 30-80% heading.
+  10-80%; brochure lists 16 min on a 30-80% heading. ADAC labels
+  39.8 kWh as gross and does not publish a net figure.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -49,3 +50,4 @@ metadata:
   sources:
   - https://www.leapmotor.net/models/b03x
   - https://www.leapmotor.net/docs/default-source/b03x-documents/b03x_brochure_international_update_nov2026.pdf
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/leapmotor/b03x/1generation/351747/

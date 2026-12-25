@@ -3,7 +3,8 @@ name: 75.26 kWh
 model_id: gac-aion-v
 model_year: 2026
 battery:
-  usable_kwh: 75.26
+  usable_kwh: 75.3
+  total_kwh: 75.3
   chemistry: LFP
   warranty_years: 8
   warranty_km: 200000
@@ -43,11 +44,14 @@ notes: >
   lists 75.3 kWh, 6.6 kW AC and 16.7 kWh/100 km; brochure technical
   table is used for battery, AC power and combined consumption. Urban
   WLTP up to 709 km is from the model page. Premium and Luxury share
-  the published powertrain.
+  the published powertrain. ADAC labels 75.3 kWh as gross and does
+  not publish a net figure, so usable_kwh is set to the only published
+  capacity.
 metadata:
-  data_quality: unverified
+  data_quality: estimated
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
   sources:
   - https://gac-portugal.pt/wp-content/uploads/2026/04/brochura_GAC_AIONV.pdf
   - https://gac-portugal.pt/aion-v/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/gac/aion-v/1generation/352648/
