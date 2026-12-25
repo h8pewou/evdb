@@ -1,0 +1,50 @@
+# Mazda 6e Standard Range 68.8 kWh (2025) - Germany Market
+id: mazda-6e-standard-range-68kwh-2025-de
+variant_id: mazda-6e-standard-range-68kwh-2025
+market: DE
+market_name: Germany
+currency: EUR
+
+availability_status: discontinued
+available_from: "2025-06-01"
+available_until: "2026-09-30"
+
+pricing:
+  base_price: 44900
+  price_including_vat: 44900
+  vat_rate_percent: 19
+
+trim_levels:
+  - name: Takumi
+    price: 44900
+    description: Entry trim for the 68.8 kWh LFP battery
+  - name: Takumi Plus
+    price: 46900
+    description: Higher equipment level for the 68.8 kWh LFP battery
+
+delivery:
+  typical_wait_weeks: null
+  production_location: China (Changan-Mazda JV)
+
+notes: >
+  German list prices for the 68.8 kWh Mazda6e EV were EUR 44,900 for Takumi
+  and EUR 46,900 for Takumi Plus, including 19 % VAT and excluding delivery.
+  Orders opened on 1 April 2025; ADAC dates the 6e 258 Takumi and Takumi Plus
+  from 06/25 to 09/26. The same Takumi / Takumi Plus names were used on the
+  Long Range 80 kWh car, at EUR 46,500 and EUR 48,500. Mazda replaced both
+  batteries with the 2027 78 kWh model from September 2026, starting at
+  EUR 47,490. The prices above are the last confirmed German list prices for
+  this discontinued battery, taken from the January 2026 Mazda price list and
+  ADAC catalog pages.
+
+metadata:
+  data_quality: unverified
+  price_checked_at: "2026-01-01"
+  created_at: "2026-10-15"
+  updated_at: "2026-12-25"
+  sources:
+    - https://de.mazda-press.com/news/2025/vorverkaufsstart-fur-den-neuen-mazda6e/
+    - https://media-assets.mazda.eu/raw/upload/mazdade/globalassets/pdfs/brochure/mazda6e/01-01-2026-preisliste_mazda6e.pdf
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gn/338189/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gn/338191/
+    - https://de.mazda-press.com/news/2026/der-mazda6e-2027--gezielt-aufgewertet-fuer-noch-mehr-komfort-und-alltagsnutzen/

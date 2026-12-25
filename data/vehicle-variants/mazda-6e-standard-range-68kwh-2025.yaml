@@ -1,0 +1,88 @@
+id: mazda-6e-standard-range-68kwh-2025
+model_id: mazda-6e
+name: Standard Range 68.8 kWh
+model_year: 2025
+battery:
+  usable_kwh: 66.0
+  total_kwh: 68.8
+  chemistry: LFP
+  manufacturer: CATL
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+performance:
+  drive_type: RWD
+  motors:
+    - position: rear
+      type: permanent magnet
+      power_kw: 190
+      torque_nm: 320
+  top_speed_kmh: 175
+  acceleration_0_100_sec: 7.6
+  total_power_kw: 190
+  total_torque_nm: 320
+range:
+  wltp_km: 479
+  wltp_city_km: 605
+  epa_km: null
+efficiency:
+  wltp_kwh_per_100km: 16.6
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 165
+  dc_connector: CCS2
+  time_10_to_80_min: 24
+dimensions:
+  length_mm: 4921
+  width_mm: 1890
+  width_with_mirrors_mm: 2156
+  height_mm: 1491
+  wheelbase_mm: 2895
+  ground_clearance_mm: 148
+  turning_circle_m: 11.6
+weight:
+  curb_weight_kg: 2027
+  gross_vehicle_weight_kg: 2387
+  payload_kg: 360
+  towing_capacity_braked_kg: 1500
+  towing_capacity_unbraked_kg: 750
+cargo:
+  trunk_capacity_liters: 336
+  trunk_max_liters: 1074
+  frunk_capacity_liters: 72
+features:
+  heat_pump: true
+notes: >
+  Entry battery option of the 2025-2026 Mazda 6e, built by the Changan-Mazda
+  joint venture in Nanjing on the EPA1 platform. A 68.8 kWh LFP pack drives a
+  single rear motor with 190 kW / 320 Nm. This version is more powerful and
+  quicker than the 80 kWh Long Range (180 kW, 7.8 s) and charges faster on DC
+  (165 kW peak, 10-80 % in about 24 min versus 90 kW and 47 min for the Long
+  Range). German trims were Takumi and Takumi Plus. ADAC dates the 6e 258 from
+  06/25 to 09/26; Mazda replaced both batteries with a single 78 kWh LFP pack
+  for model year 2027.
+
+  Mazda and ADAC publish 68.8 kWh as the gross capacity and do not publish a
+  usable figure. usable_kwh 66.0 is the labeled net value from GoingElectric
+  and should be treated as estimated. ADAC lists EU curb weight 2,027 kg;
+  Mazda Germany lists 2,037 kg including a 75 kg driver. Trunk capacity 336 L
+  is the VDA seats-up figure to the cargo cover; Mazda also quotes 466 L with
+  seats up including underfloor storage loaded to the roof. Ground clearance
+  148 mm is Mazda's unladen figure; ADAC lists 120 mm maximum. Manufacturer
+  DC claim is 165 kW and 24 min 10-80 %; ADAC measured about 158 kW peak and
+  28 min in its Autotest.
+metadata:
+  data_quality: estimated
+  created_at: '2026-10-15'
+  updated_at: '2026-12-25'
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gn/338189/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gn/338191/
+    - https://media-assets.mazda.eu/raw/upload/mazdade/globalassets/pdfs/brochure/mazda6e/01-01-2026-preisliste_mazda6e.pdf
+    - https://de.mazda-press.com/news/2025/vorverkaufsstart-fur-den-neuen-mazda6e/
+    - https://de.mazda-press.com/news/2026/der-mazda6e-2027--gezielt-aufgewertet-fuer-noch-mehr-komfort-und-alltagsnutzen/
+    - https://www.goingelectric.de/elektroautos/mazda-6e-688-kwh/
+    - https://www.largus.fr/actualite-automobile/essai-mazda-6e-2025-ombre-chinoise-30041323.html
+    - https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6546-mazda-6e-258-takumi-plus/mazda-6e-258-takumi-plus.pdf
