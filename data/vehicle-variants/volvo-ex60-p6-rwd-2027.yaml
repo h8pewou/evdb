@@ -27,11 +27,14 @@ performance:
   top_speed_kmh: 180
 notes: >
   Volvo EX60 P6 rear-wheel drive. Wikipedia and Car and Driver list an
-  80 kWh usable pack, 369 hp (275 kW), 354 lb-ft (480 Nm), about 620 km
+  80 kWh pack, 369 hp (275 kW), 354 lb-ft (480 Nm), about 620 km
   / 310 miles of range, and a 180 km/h top speed. Volvo claims 10-80%
-  in 18-19 minutes for the EX60 range. A P6-specific peak DC kW figure
-  was not confirmed on the public pages retrieved, so dc_max_kw is
-  omitted. P10 and P12 AWD records already exist.
+  in 18-19 minutes for the EX60 range. Wikipedia describes a standard
+  NACS port for the US launch; Volvo UK support documents Type 2 AC and
+  CCS Combo 2 DC compatibility for the European car, which is what this
+  catalog stores. A P6-specific peak DC kW figure was not confirmed on
+  the public pages retrieved, so dc_max_kw is omitted. P10 and P12 AWD
+  records already exist.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
@@ -39,3 +42,4 @@ metadata:
   sources:
   - https://en.wikipedia.org/wiki/Volvo_EX60
   - https://www.caranddriver.com/news/a70059359/2027-volvo-ex60-revealed/
+  - https://www.volvocars.com/uk/support/car/ex60/article/ca1e9a24d3421219c0a8cc37269316b0-10380ca79f5ecabbc0a8b0c1144d887b-8664b2fa77a7e089c0a8296870d1a409/

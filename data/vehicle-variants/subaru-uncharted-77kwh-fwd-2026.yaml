@@ -47,8 +47,8 @@ cargo:
   trunk_max_liters: 1323
 notes: >
   Subaru Germany Uncharted 77 FWD 165 kW. ADAC Active lists 77.0 kWh gross,
-  592 km WLTP, 13.8 kWh/100 km, 22 kW AC and 150 kW DC. Usable 72.0 kWh
-  follows the Toyota C-HR+ 77 kWh pack net figure published by ADAC.
+  592 km WLTP, 13.8 kWh/100 km, 22 kW AC and 150 kW DC. EVKX lists
+  72 kWh usable for the 77 kWh Uncharted packs.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"
@@ -57,4 +57,4 @@ metadata:
   - https://www.subaru.de/hubfs/MY27_UNC_webPTA.pdf
   - https://www.subaru.de/modelle/uncharted
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/uncharted/1generation/350500/
-  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hrplus/1generation/347856/
+  - https://evkx.net/models/subaru/uncharted/

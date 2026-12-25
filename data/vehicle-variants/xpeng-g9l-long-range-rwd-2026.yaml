@@ -3,7 +3,7 @@ name: Long Range RWD
 model_id: xpeng-g9l
 model_year: 2026
 battery:
-  usable_kwh: 110
+  usable_kwh: 106.7
   total_kwh: 110
   chemistry: NMC
 range:
@@ -42,8 +42,7 @@ features:
   air_suspension: true
 notes: >
   Official German configurator: 7-seat RWD Long Range Ultra. XPENG lists
-  110 kWh gross NCM and does not publish a separate net figure, so
-  usable_kwh is recorded as the published 110 kWh gross capacity.
+  110 kWh gross NCM. EVKX and Link2Fleet list 106.7 kWh usable.
   Curb weight 2700 kg without tow bar.
 metadata:
   data_quality: unverified
@@ -52,3 +51,5 @@ metadata:
   sources:
   - https://store.xpeng.com/de/configurator/G9L
   - https://www.xpeng.com/de/model/G9L
+  - https://evkx.net/models/xpeng/g9l/g9l_110_kwh_rwd/specifications/
+  - https://www.link2fleet.com/fleet-test-xpeng-g9l-elektrische-businessclass-op-wielen-aan-een-scherpe-prijs/

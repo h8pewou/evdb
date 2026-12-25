@@ -3,7 +3,7 @@ name: 51.5 kWh
 model_id: jac-e30x
 model_year: 2026
 battery:
-  usable_kwh: 51.5
+  usable_kwh: 50.5
   total_kwh: 51.5
   chemistry: LFP
   warranty_years: 8
@@ -42,11 +42,13 @@ dimensions:
 cargo:
   trunk_capacity_liters: 310
 notes: >
-  ADAC JAC Motors E30X 50 Nordic Edition: 51.5 kWh, 100 kW, 374 km WLTP,
-  15.6 kWh/100 km, 11 kW AC and 64 kW DC.
+  ADAC JAC Motors E30X 50 Nordic Edition: 51.5 kWh gross, 100 kW, 374 km
+  WLTP, 15.6 kWh/100 km, 11 kW AC and 64 kW DC. GoingElectric lists
+  50.5 kWh usable.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
   sources:
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jac-motors/e30x/1generation/345554/
+  - https://www.goingelectric.de/elektroautos/jac/e30x/

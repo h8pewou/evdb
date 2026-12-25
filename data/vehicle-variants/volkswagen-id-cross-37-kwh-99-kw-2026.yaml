@@ -9,7 +9,7 @@ battery:
   warranty_km: 160000
   warranty_capacity_percent: 70
 range:
-  wltp_km: 324
+  wltp_km: 314
 charging:
   ac_max_kw: 11
   ac_phases: 3
@@ -51,9 +51,10 @@ features:
   autopilot_level: 2
 notes: >
   ID. Cross with the 37 kWh LFP pack and 99 kW motor, including the
-  launch R-Line. Volkswagen quotes up to 324 km WLTP for the 37 kWh
-  battery, 90 kW DC charging and 10-80% in about 23 minutes. Combined
-  consumption for the 99 kW car is listed as 16.6-14.5 kWh/100 km.
+  launch R-Line. Volkswagen quotes a WLTP range of up to 314 km for the
+  99 kW / 37 kWh R-Line, 90 kW DC charging and 10-80% in about
+  23 minutes. Combined consumption for the 99 kW car is listed as
+  16.6-14.5 kWh/100 km.
   Top speed 160 km/h. Official 0-100 km/h time was not published in
   the sources used here.
 metadata:

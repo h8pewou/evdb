@@ -40,7 +40,7 @@ cargo:
 towing:
   max_braked_kg: 2000  # 2,000 kg braked
   max_unbraked_kg: 750
-  towbar_available: yes
+  towbar_available: true
   tongue_weight_kg: 100
 
 features:

@@ -3,7 +3,7 @@ name: Pure
 model_id: smart-2
 model_year: 2027
 battery:
-  usable_kwh: 35.8
+  usable_kwh: 35.0
   total_kwh: 35.8
   chemistry: LFP
   manufacturer: CATL
@@ -49,9 +49,10 @@ cargo:
   trunk_capacity_liters: 305
   trunk_max_liters: 527
 notes: >
-  Smart Germany #2 Pure: 35.8 kWh LFP, 60 kW RWD, 290 km WLTP,
+  Smart Germany #2 Pure: 35.8 kWh gross LFP, 60 kW RWD, 290 km WLTP,
   13.6 kWh/100 km, 7.4 kW AC, 65 kW DC, 10-80% in 20 minutes or less.
-  ADAC lists the model year as from 05/27.
+  ADAC lists 35.8 kWh gross and the model year as from 05/27. EVKX
+  lists 35 kWh usable.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"
@@ -59,3 +60,4 @@ metadata:
   sources:
   - https://de.smart.com/de/models/hashtag-two/specifications/
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/smart/2/1generation/353125/
+  - https://evkx.net/models/smart/hash2/

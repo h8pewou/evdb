@@ -3,8 +3,9 @@ name: Standard Range RWD
 model_id: togg-t10x
 model_year: 2026
 battery:
-  usable_kwh: 52.4
+  usable_kwh: 50.0
   total_kwh: 52.4
+  chemistry: NMC
 range:
   wltp_km: 314
   wltp_city_km: 487
@@ -44,8 +45,7 @@ cargo:
 notes: >
   ADAC Togg T10X V1E: 52.4 kWh gross, 160 kW RWD, 314 km WLTP,
   19.5 kWh/100 km, 11 kW AC (22 kW optional) and 180 kW DC.
-  Net capacity is not published separately, so usable is set to the
-  listed 52.4 kWh.
+  EVKX lists 50.0 kWh usable.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"
@@ -53,3 +53,4 @@ metadata:
   sources:
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/togg/t10x/1generation/327806/
   - https://en.wikipedia.org/wiki/Togg_T10X
+  - https://evkx.net/models/togg/t10x/t10x_standard_range_rwd/specifications/

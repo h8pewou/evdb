@@ -47,9 +47,9 @@ cargo:
   trunk_max_liters: 1331
 notes: >
   Subaru Germany Uncharted 58 FWD 123 kW. The price list and ADAC Trend
-  list 57.7 kWh, 451 km WLTP, 13.7 kWh/100 km, 22 kW AC and 150 kW DC.
-  ADAC chemistry is nickel-manganese-cobalt. Usable 54.0 kWh follows the
-  Toyota C-HR+ 57.7 kWh pack net figure published by ADAC.
+  list 57.7 kWh gross, 451 km WLTP, 13.7 kWh/100 km, 22 kW AC and
+  150 kW DC. ADAC chemistry is nickel-manganese-cobalt. EVKX lists
+  54.0 kWh usable.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"
@@ -58,4 +58,4 @@ metadata:
   - https://www.subaru.de/hubfs/MY27_UNC_webPTA.pdf
   - https://www.subaru.de/modelle/uncharted
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/uncharted/1generation/350499/
-  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hrplus/1generation/347855/
+  - https://evkx.net/models/subaru/uncharted/uncharted_fwd_57.7_kwh/specifications/

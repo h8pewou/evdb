@@ -3,7 +3,7 @@ name: Exclusive 111 kWh AWD
 model_id: hongqi-e-hs7
 model_year: 2026
 battery:
-  usable_kwh: 111
+  usable_kwh: 103.5
   total_kwh: 111
   chemistry: NMC
 range:
@@ -39,8 +39,7 @@ notes: >
   Official Hongqi Norway EHS7 pages: Exclusive 4WD, 111 kWh gross
   ternary battery, 540 km WLTP, air suspension and rear-axle steering,
   3.9 s 0-100 km/h. Same published 11 kW AC and 250 kW DC charging as
-  Premium. usable_kwh records the published gross capacity because a
-  separate net figure is not listed.
+  Premium. EVKX lists 103.5 kWh usable.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -51,3 +50,4 @@ metadata:
   - https://hongqi.no/biler/ehs7/kjoreopplevelsen
   - https://www.euroncap.com/en/results/hongqi/ehs7/58093
   - https://en.wikipedia.org/wiki/Hongqi_EHS7
+  - https://evkx.net/models/hongqi/ehs7/ehs7_awd_pro/specifications/

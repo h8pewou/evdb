@@ -3,14 +3,14 @@ name: 77 kWh
 model_id: maxus-mifa-7
 model_year: 2025
 battery:
-  usable_kwh: 77.0
+  usable_kwh: 72.0
   total_kwh: 77.0
   chemistry: NMC
   warranty_years: 8
   warranty_km: 200000
 range:
-  wltp_km: 480
-  wltp_city_km: 634
+  wltp_km: 409
+  wltp_city_km: 552
 charging:
   ac_max_kw: 11
   ac_phases: 3
@@ -27,8 +27,8 @@ performance:
   total_torque_nm: 350
   top_speed_kmh: 180
 weight:
-  curb_weight_kg: 2239
-  gross_vehicle_weight_kg: 2856
+  curb_weight_kg: 2159
+  gross_vehicle_weight_kg: 2776
   towing_capacity_braked_kg: 1500
 dimensions:
   length_mm: 4907
@@ -39,10 +39,12 @@ cargo:
   trunk_capacity_liters: 280
   trunk_max_liters: 760
 notes: >
-  UK Maxus MIFA 7 Luxury 77 kWh: 298 miles (480 km) WLTP combined,
-  394 miles city, 180 kW, 350 Nm, 11 kW AC, CCS2, DC 5-80% in 40 minutes
-  at 350 A. Elite 77 kWh is listed at 254 miles WLTP. Peak DC kW is not
-  published in the brochure. Usable capacity is set to the listed 77 kWh.
+  UK Maxus MIFA 7 Elite/Luxury 77 kWh brochure: 254 miles (409 km) WLTP
+  combined, 343 miles (552 km) city, 180 kW, 350 Nm, 11 kW AC, CCS2,
+  DC 5-80% in 40 minutes at 350 A, kerb 2,159 kg and GVW 2,776 kg.
+  Cord EV lists 72 kWh usable. Peak DC kW is not published in the
+  brochure. The 90 kWh Premium figures are stored on the separate
+  90 kWh variant.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"
@@ -50,3 +52,5 @@ metadata:
   sources:
   - https://bluesky-cogcms-prodb.cdn.imgeng.in/media/20thm13x/900434-harris-maxus-mifa-7-a4-print-high-res.pdf
   - https://saicmaxus.co.uk/mifa-7/
+  - https://www.cord-ev.com/vehicle/maxus-mifa-7-77-kwh
+  - https://maxus-evc.co.uk/maxus-range/mifa-7

@@ -8,7 +8,7 @@ range:
   wltp_km: 206
   wltp_city_km: 320
 charging:
-  ac_max_kw: 11
+  ac_max_kw: 10
   ac_phases: 3
   ac_connector: Type2
   dc_max_kw: 50
@@ -36,11 +36,13 @@ cargo:
   trunk_max_liters: 967
 notes: >
   Honda UK Super-N Advance: 29.6 kWh, 128 miles (206 km) WLTP combined,
-  199 miles (320 km) WLTP city, 14.8 kWh/100 km, Phase 1 and 3 AC 11 kW,
-  onboard charger 6.6 kW 1-phase / 10 kW 3-phase, 50 kW CCS2 DC, 15-80%
-  in about 30 minutes. Peak power is 70 kW in BOOST mode and 47 kW
-  without BOOST. Top speed 83 mph. Honda lists 29.6 kWh without a
-  separate usable figure, so usable is set to 29.6 kWh.
+  199 miles (320 km) WLTP city, 14.8 kWh/100 km, onboard charger
+  6.6 kW 1-phase / 10 kW 3-phase, 50 kW CCS2 DC, 15-80% in about
+  30 minutes. Honda also publishes charge times on 7 kW and 11 kW AC
+  supplies, but the car's onboard charger is limited to 10 kW. Peak
+  power is 70 kW in BOOST mode and 47 kW without BOOST. Top speed
+  83 mph. Honda lists 29.6 kWh without a separate usable figure, so
+  usable is set to 29.6 kWh.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"

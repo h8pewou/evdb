@@ -3,7 +3,7 @@ name: Performance AWD
 model_id: xpeng-g9l
 model_year: 2026
 battery:
-  usable_kwh: 110
+  usable_kwh: 106.7
   total_kwh: 110
   chemistry: NMC
 range:
@@ -42,9 +42,10 @@ features:
   air_suspension: true
 notes: >
   Official German configurator: 7-seat AWD Performance Ultra. Same
-  110 kWh gross NCM pack as the RWD car. A 6-seat AWD Performance Ultra
-  is also listed, with 2760 kg curb weight and the same published
-  power, range and charging figures.
+  110 kWh gross NCM pack as the RWD car. EVKX and Link2Fleet list
+  106.7 kWh usable. A 6-seat AWD Performance Ultra is also listed, with
+  2760 kg curb weight and the same published power, range and charging
+  figures.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -52,3 +53,5 @@ metadata:
   sources:
   - https://store.xpeng.com/de/configurator/G9L
   - https://www.xpeng.com/de/model/G9L
+  - https://evkx.net/models/xpeng/g9l/g9l_110_kwh_rwd/specifications/
+  - https://www.link2fleet.com/fleet-test-xpeng-g9l-elektrische-businessclass-op-wielen-aan-een-scherpe-prijs/

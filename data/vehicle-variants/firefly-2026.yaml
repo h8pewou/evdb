@@ -1,6 +1,6 @@
 id: firefly-2026
 name: Standard
-model_id: firefly
+model_id: firefly-hatchback
 model_year: 2026
 battery:
   usable_kwh: 41.2

@@ -54,7 +54,8 @@ cargo:
 notes: >
   Subaru Germany Uncharted 77 AWD 252 kW. ADAC Platinum AWD lists 77.0 kWh
   gross, 495 km WLTP, 15.6 kWh/100 km, dual motors 167 kW front and 88 kW
-  rear, 22 kW AC and 150 kW DC.
+  rear, 22 kW AC and 150 kW DC. EVKX lists 72 kWh usable for the 77 kWh
+  Uncharted packs.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"
@@ -63,3 +64,4 @@ metadata:
   - https://www.subaru.de/hubfs/MY27_UNC_webPTA.pdf
   - https://www.subaru.de/modelle/uncharted
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/uncharted/1generation/350501/
+  - https://evkx.net/models/subaru/uncharted/

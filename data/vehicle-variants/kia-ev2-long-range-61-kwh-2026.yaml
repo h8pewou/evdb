@@ -3,7 +3,8 @@ name: Long Range 61 kWh
 model_id: kia-ev2
 model_year: 2026
 battery:
-  usable_kwh: 61.0
+  usable_kwh: 58.0
+  total_kwh: 61.0
   chemistry: NMC
   warranty_years: 8
   warranty_km: 160000
@@ -23,16 +24,16 @@ performance:
   motors:
   - position: front
     type: permanent magnet
-    power_kw: 99.5
+    power_kw: 100
     torque_nm: 250
-  total_power_kw: 99.5
+  total_power_kw: 100
   total_torque_nm: 250
   acceleration_0_100_sec: 9.5
   top_speed_kmh: 161
 efficiency:
   wltp_kwh_per_100km: 14.9
 weight:
-  curb_weight_kg: 1630
+  curb_weight_kg: 1625
   gross_vehicle_weight_kg: 2100
   payload_kg: 475
   towing_capacity_braked_kg: 750
@@ -48,18 +49,18 @@ dimensions:
   turning_circle_m: 10.0
 cargo:
   trunk_capacity_liters: 362
-  trunk_max_liters: 1021
+  trunk_max_liters: 1160
   frunk_capacity_liters: 15
 features:
   one_pedal_driving: true
   autopilot_level: 2
 notes: >
-  Kia EV2 Long Range 61.0 kWh NMC, front-wheel drive. Kia Germany and
-  ADAC Air list up to 453 km WLTP; Kia UK Air on 17-inch wheels is
-  275 miles (444 km), GT-Line 261 miles (421 km). Kia UK lists 99.5 kW,
-  250 Nm and 9.5 s. DC 10-80% is 30 minutes at 118 kW. Standard AC is
-  11 kW with optional 22 kW. Air kerb weight is 1,630 kg; GT-Line is
-  1,665 kg.
+  Kia EV2 Long Range 61.0 kWh gross NMC, front-wheel drive. GoingElectric
+  lists 58 kWh usable. Kia Germany and ADAC Air list up to 453 km WLTP;
+  Kia UK Air on 17-inch wheels is 275 miles (444 km), GT-Line 261 miles
+  (421 km). ADAC Air lists 100 kW, 250 Nm, 9.5 s, 1,625 kg kerb weight
+  and 1,160 L max boot. Kia UK lists 99.5 kW. DC 10-80% is 30 minutes at
+  118 kW. Standard AC is 11 kW with optional 22 kW.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
@@ -69,3 +70,5 @@ metadata:
   - https://www.kia.com/de/modelle/ev2/entdecken/
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ev2/1generation/348214/
   - https://en.wikipedia.org/wiki/Kia_EV2
+  - https://www.goingelectric.de/elektroautos/kia/ev2/
+  - https://www.goingelectric.de/elektroautos/kia-ev2-61-kwh/

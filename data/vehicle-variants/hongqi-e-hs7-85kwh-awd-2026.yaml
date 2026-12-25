@@ -3,7 +3,7 @@ name: Premium 85 kWh AWD
 model_id: hongqi-e-hs7
 model_year: 2026
 battery:
-  usable_kwh: 85
+  usable_kwh: 81.7
   total_kwh: 85
   chemistry: LFP
 range:
@@ -38,8 +38,7 @@ features:
 notes: >
   Official Hongqi Norway EHS7 pages: Premium 4WD, 85 kWh gross LFP,
   460 km WLTP, 11 kW AC, 250 kW DC, about 20 min 10-80%, 202 kW front
-  and 253 kW rear, 4.2 s 0-100 km/h. usable_kwh records the published
-  gross capacity because a separate net figure is not listed.
+  and 253 kW rear, 4.2 s 0-100 km/h. EVKX lists 81.7 kWh usable.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -49,3 +48,4 @@ metadata:
   - https://hongqi.no/biler/ehs7/batteri
   - https://hongqi.no/biler/ehs7/kjoreopplevelsen
   - https://en.wikipedia.org/wiki/Hongqi_EHS7
+  - https://evkx.net/models/hongqi/ehs7/ehs7_85kwh_awd/specifications/

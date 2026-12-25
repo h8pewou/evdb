@@ -3,7 +3,8 @@ name: Passenger 71.2 kWh 7-seat
 model_id: kia-pv5-passenger
 model_year: 2026
 battery:
-  usable_kwh: 71.2
+  usable_kwh: 67.0
+  total_kwh: 71.2
   chemistry: NCM
   manufacturer: CATL
   warranty_years: 8
@@ -56,7 +57,8 @@ features:
   one_pedal_driving: true
   autopilot_level: 2
 notes: >
-  Kia PV5 Passenger 7-seat with the 71.2 kWh pack. Kia Germany lists
+  Kia PV5 Passenger 7-seat with the 71.2 kWh gross pack. EVKX lists
+  67.0 kWh usable. Kia Germany lists
   397 km WLTP and 19.6 kWh/100 km for 6- and 7-seat cars, versus
   412 km for the 5-seat. ADAC Essential 7-seat lists 2,225 kg kerb
   weight and 2,750 kg GVW. Braked towing on the 7-seat car is 750 kg,
@@ -70,3 +72,4 @@ metadata:
   - https://www.kia.com/de/modelle/pv5-passenger/entdecken/
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/pv5/1generation/351709/
   - https://en.wikipedia.org/wiki/Kia_PV5
+  - https://evkx.net/models/kia/pv5/pv5_passenger_long_range/specifications/

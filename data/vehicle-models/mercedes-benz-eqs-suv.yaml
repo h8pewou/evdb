@@ -41,7 +41,7 @@ cargo:
 towing:
   max_braked_kg: 1800  # Better than EQS sedan (750kg)
   max_unbraked_kg: 750
-  towbar_available: yes
+  towbar_available: true
   tongue_weight_kg: 80
 
 features:

@@ -28,11 +28,12 @@ towing:
   max_trailer_weight_unbraked_kg: 750
   towbar_available: true
 website: "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/"
-notes: "W520 battery-electric C-Class on MB.EA with 800 V architecture. Built in Kecskemet. European launch variants include C 200, C 300 4MATIC, C 400 4MATIC and later C 53 AMG 4MATIC."
+notes: "W520 battery-electric C-Class on MB.EA with 800 V architecture. Built in Kecskemet. European launch variants include C 200, C 300 4MATIC, C 400 4MATIC and later C 53 AMG 4MATIC. ADAC lists a 101 L frunk; Wikipedia lists 107 L."
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
   data_quality: "unverified"
   sources:
     - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/"
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/352847/"
     - "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"
