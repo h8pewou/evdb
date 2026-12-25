@@ -6,9 +6,6 @@ battery:
   usable_kwh: 52.0
   total_kwh: 55.0
   chemistry: NMC
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 441
 charging:
@@ -53,7 +50,6 @@ cargo:
   trunk_max_liters: 1345
   roof_load_kg: 75
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Range-topping Skoda Epiq 55 with the 55/52 kWh NMC pack and 155 kW

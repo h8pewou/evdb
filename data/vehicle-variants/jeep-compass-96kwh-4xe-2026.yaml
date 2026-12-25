@@ -22,11 +22,11 @@ performance:
   drive_type: AWD
   motors:
     - position: front
-      type: permanent magnet
+      type: null
       power_kw: 157
       torque_nm: 345
     - position: rear
-      type: permanent magnet
+      type: null
       power_kw: 132
       torque_nm: 232
   total_power_kw: 276

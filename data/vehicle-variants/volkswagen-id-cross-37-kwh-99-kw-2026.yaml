@@ -5,9 +5,6 @@ model_year: 2026
 battery:
   usable_kwh: 37.0
   chemistry: LFP
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 314
 charging:
@@ -33,7 +30,7 @@ performance:
   total_torque_nm: 290
   top_speed_kmh: 160
 efficiency:
-  wltp_kwh_per_100km: 14.5
+  wltp_kwh_per_100km: 14.6
 weight:
   curb_weight_kg: 1539
   trailer_hitch_available: true
@@ -47,14 +44,13 @@ cargo:
   trunk_capacity_liters: 475
   frunk_capacity_liters: 25
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   ID. Cross with the 37 kWh LFP pack and 99 kW motor, including the
   launch R-Line. Volkswagen quotes a WLTP range of up to 314 km for the
   99 kW / 37 kWh R-Line, 90 kW DC charging and 10-80% in about
   23 minutes. Combined consumption for the 99 kW car is listed as
-  16.6-14.5 kWh/100 km.
+  16.9-14.6 kWh/100 km.
   Top speed 160 km/h. Official 0-100 km/h time was not published in
   the sources used here.
 metadata:

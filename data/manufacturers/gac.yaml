@@ -2,7 +2,7 @@ id: gac
 name: GAC
 official_name: Guangzhou Automobile Group Co., Ltd.
 country: CN
-founded: 1997
+founded_year: 2005
 website: https://www.gacgroup.com
 parent_company:
 description: >
@@ -17,3 +17,4 @@ metadata:
   - https://www.gacgroup.com
   - https://gac-portugal.pt/
   - https://www.aion.pt
+  - https://en.wikipedia.org/wiki/GAC_Group

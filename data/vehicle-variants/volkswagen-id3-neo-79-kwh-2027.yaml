@@ -4,9 +4,6 @@ model_id: volkswagen-id3
 model_year: 2027
 battery:
   usable_kwh: 79.0
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 631
 charging:
@@ -38,7 +35,6 @@ cargo:
   trunk_capacity_liters: 383
   trunk_max_liters: 1336
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Long-range ID.3 Neo with the 79 kWh net battery and 170 kW APP350 rear

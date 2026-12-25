@@ -5,9 +5,6 @@ model_year: 2026
 battery:
   usable_kwh: 52.0
   chemistry: NMC
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 431
 charging:
@@ -53,7 +50,6 @@ features:
   heat_pump: false
   adaptive_suspension: true
   torque_vectoring: true
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Production ID. Polo GTI, orderable in Germany since mid-October 2026.

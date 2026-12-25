@@ -142,9 +142,6 @@ sources:
 - url: https://www.mercedes-benz.de/passengercars/mercedes-benz-cars/models/eqs/suv-x296/explore/highlights.html
   title: Mercedes-Benz EQS SUV Official Page (Germany)
   accessed: "2026-02-08"
-- url: https://www.euroncap.com/en/results/mercedes-benz/eqs-suv/46991
-  title: Euro NCAP Mercedes-Benz EQS SUV Safety Rating
-  accessed: "2026-02-08"
 
 metadata:
   data_quality: unverified

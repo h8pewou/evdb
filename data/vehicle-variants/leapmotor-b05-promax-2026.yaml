@@ -3,7 +3,8 @@ name: ProMax
 model_id: leapmotor-b05
 model_year: 2026
 battery:
-  usable_kwh: 67.1
+  usable_kwh: 65
+  total_kwh: 67.1
 range:
   wltp_km: 482
 charging:
@@ -41,7 +42,8 @@ notes: >
   Official B05 model page: ProMax, 67.1 kWh, 482 km WLTP, 160 kW,
   DC 168 kW, 27 min 10-80%, 6.7 s 0-100 km/h. Brochure technical table
   lists DC 174 kW and 6.6 s; live model-page figures are used for
-  charging and acceleration.
+  charging and acceleration. GoingElectric and EVKX list 65 kWh usable
+  and 67.1 kWh gross.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -49,3 +51,5 @@ metadata:
   sources:
   - https://www.leapmotor.net/docs/default-source/b05-library/leapmotor_brochure_b05final_compressed.pdf
   - https://www.leapmotor.net/models/b05
+  - https://www.goingelectric.de/elektroautos/leapmotor-b05-671-kwh/
+  - https://evkx.net/models/leapmotor/b05/b05_67.1_kwh/

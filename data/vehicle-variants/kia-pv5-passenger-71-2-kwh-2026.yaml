@@ -7,8 +7,8 @@ battery:
   total_kwh: 71.2
   chemistry: NCM
   manufacturer: CATL
-  warranty_years: 8
-  warranty_km: 160000
+  warranty_years: 7
+  warranty_km: 150000
   warranty_capacity_percent: 70
 range:
   wltp_km: 412

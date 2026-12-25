@@ -5,10 +5,7 @@ model_year: 2025
 battery:
   usable_kwh: 94.9
   total_kwh: 100.0
-  chemistry: NMC
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
+  chemistry: null
 range:
   wltp_km: 604
 charging:
@@ -22,11 +19,11 @@ performance:
   drive_type: AWD
   motors:
   - position: front
-    type: AC induction
+    type: null
     power_kw: null
     torque_nm: 275
   - position: rear
-    type: permanent magnet
+    type: null
     power_kw: null
     torque_nm: 580
   total_power_kw: 360

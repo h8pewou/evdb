@@ -5,9 +5,6 @@ model_year: 2026
 battery:
   usable_kwh: 52.0
   chemistry: NMC
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 429
 charging:
@@ -48,7 +45,6 @@ cargo:
   trunk_capacity_liters: 475
   frunk_capacity_liters: 25
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Long-range ID. Cross with the 52 kWh NMC pack and 155 kW motor.

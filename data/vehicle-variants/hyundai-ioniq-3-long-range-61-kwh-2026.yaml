@@ -52,9 +52,6 @@ dimensions:
 cargo:
   trunk_capacity_liters: 441
   trunk_max_liters: 1213
-features:
-  one_pedal_driving: true
-  autopilot_level: 2
 notes: >
   Ioniq 3 Long Range with the 61 kWh gross NMC pack. GoingElectric lists
   58 kWh usable. Hyundai Germany lists Select at 99 kW / 135 PS,

@@ -6,8 +6,8 @@ battery:
   usable_kwh: 41.0
   total_kwh: 42.2
   chemistry: LFP
-  warranty_years: 8
-  warranty_km: 160000
+  warranty_years: 7
+  warranty_km: 150000
   warranty_capacity_percent: 70
 range:
   wltp_km: 317
@@ -45,9 +45,9 @@ dimensions:
   height_mm: 1575
   wheelbase_mm: 2565
   ground_clearance_mm: 146
-  turning_circle_m: 10.3
+  turning_circle_m: 10.0
 cargo:
-  trunk_capacity_liters: 362
+  trunk_capacity_liters: 403
   trunk_max_liters: 1201
 features:
   one_pedal_driving: true
@@ -59,7 +59,8 @@ notes: >
   ADAC Light lists 108 kW, 250 Nm, 8.7 s and 1,615 kg kerb weight.
   Kia UK lists 107.8 kW. DC 10-80% is 29 minutes at 118 kW. Standard AC
   is 11 kW; Kia Germany offers optional 22 kW AC. ADAC Light is a 4-seat
-  car.
+  car with a 403 L boot and a 10.0 m turning circle. HV battery warranty
+  is 7 years or 150,000 km.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"

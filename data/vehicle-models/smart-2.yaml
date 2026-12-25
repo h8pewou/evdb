@@ -27,7 +27,8 @@ notes: >
   lists a 35.8 kWh LFP battery, 60 kW RWD, 290 km WLTP, 65 kW DC and
   10-80% in 20 minutes or less. Pure has 7.4 kW AC; Pure+, Premium and
   Couture have 11 kW AC. Wikipedia lists production from 2026; ADAC lists
-  the German catalog start as 05/27.
+  the German catalog start as 05/27. Smart Germany lists length 2746 mm
+  and width 1760 mm; Wikipedia lists 2,751-2,764 mm and 1,669 mm.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"

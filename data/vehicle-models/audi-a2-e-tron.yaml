@@ -21,7 +21,7 @@ seating:
   - 5
 cargo:
   trunk_capacity_liters: 396
-  frunk_capacity_liters: 0
+  frunk_capacity_liters: null
   total_cargo_liters: 1336
 towing:
   max_towing_capacity_kg: 1600

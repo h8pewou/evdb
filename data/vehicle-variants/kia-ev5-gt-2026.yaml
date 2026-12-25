@@ -3,8 +3,8 @@ name: GT
 model_id: kia-ev5
 model_year: 2026
 battery:
-  usable_kwh: 81.4
-  total_kwh: null
+  usable_kwh: 78.0
+  total_kwh: 81.4
   chemistry: NMC
   warranty_years: 7
   warranty_km: 150000
@@ -52,6 +52,7 @@ notes: >
   480 Nm, 0-62 mph in 6.2 s, 111 mph top speed, 295 miles combined WLTP
   (475 km) and 3.3 mi/kWh combined. DC 10-80% is 30 minutes at 150 kW.
   Same battery as the regular AWD car, with a higher-output powertrain.
+  GoingElectric lists 78 kWh usable and 81.4 kWh gross.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
@@ -59,3 +60,4 @@ metadata:
   sources:
   - https://www.kia.com/uk/new-cars/ev5/specification/
   - https://www.autocar.co.uk/car-news/new-cars/kia-bolsters-performance-car-range-hot-ev3-ev4-and-ev5
+  - https://www.goingelectric.de/elektroautos/kia-ev5-814-kwh-gt/

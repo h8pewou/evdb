@@ -4,6 +4,7 @@ model_id: leapmotor-b03x
 model_year: 2026
 battery:
   usable_kwh: 39.8
+  total_kwh: 39.8
 range:
   wltp_km: 292
 charging:

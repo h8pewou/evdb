@@ -22,8 +22,8 @@ performance:
   motors:
     - position: "front"
       type: "permanent magnet"
-      power_kw: 165
-      torque_nm: 287
+      power_kw: 167
+      torque_nm: 269
   total_power_kw: 165
   total_torque_nm: 287
   acceleration_0_100_sec: 8
@@ -42,7 +42,7 @@ weight:
   payload_kg: 470
 efficiency:
   wltp_kwh_per_100km: 14.6
-notes: "ADAC figures for ES 350e Comfort from September 2026. ADAC lists AC 22 kW and DC 150 kW; European Type 2 / CCS2 connectors are stored for the EU catalog. Wikipedia China table lists a 68.5 kWh CATL pack and 105 kW charging, which appears to be a different market specification."
+notes: "ADAC figures for ES 350e Comfort from September 2026. ADAC lists system output 165 kW / 287 Nm and front-motor output 167 kW / 269 Nm. ADAC lists AC 22 kW and DC 150 kW; European Type 2 / CCS2 connectors are stored for the EU catalog. Wikipedia China table lists a 68.5 kWh CATL pack and 105 kW charging, which appears to be a different market specification."
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"

@@ -22,7 +22,7 @@ seating:
   - 4
   - 5
 cargo:
-  trunk_capacity_liters: 362
+  trunk_capacity_liters: 403
   frunk_capacity_liters: 15
   total_cargo_liters: 1201
 towing:
@@ -36,7 +36,8 @@ notes: |
   in 2026 as the Soul EV successor, built in Zilina, Slovakia. Related
   to the Hyundai Ioniq 3. Two packs: 42.2 kWh LFP and 61.0 kWh NMC.
   Front-wheel drive. GT-Line is 4,065 mm long and 1,585 mm high.
-  Light trim is listed by ADAC as a 4-seat car.
+  Light trim is listed by ADAC as a 4-seat car with a 403 L boot.
+  ADAC Air long-range lists 362 L.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"

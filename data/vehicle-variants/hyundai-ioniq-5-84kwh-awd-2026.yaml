@@ -4,7 +4,7 @@ model_id: hyundai-ioniq-5
 model_year: 2026
 battery:
   usable_kwh: 84.0
-  total_kwh: null
+  total_kwh: 92.0
   chemistry: NMC
   cell_type: pouch
   warranty_years: 8
@@ -27,7 +27,8 @@ notes: >
   hyundai-ioniq-5-long-range-awd-2026 record still carries the older
   77/82 kWh figures, so this record stores the current 84 kWh AWD
   powertrain. European WLTP for this exact AWD configuration was not
-  confirmed on the pages retrieved, so range is omitted.
+  confirmed on the pages retrieved, so range is omitted. ADAC Autotest
+  AT6502 lists 84 kWh net and 92 kWh gross for the 84 kWh pack.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
@@ -35,3 +36,4 @@ metadata:
   sources:
   - https://en.wikipedia.org/wiki/Hyundai_Ioniq_5
   - https://www.hyundai.com/eu/en/models/ioniq5.html
+  - https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6502-hyundai-ioniq-5-84-kwh-uniq-2wd/hyundai-ioniq-5-84-kwh-uniq-2wd.pdf

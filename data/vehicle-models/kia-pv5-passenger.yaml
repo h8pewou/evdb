@@ -37,6 +37,9 @@ notes: |
   and 71.2 kWh NCM. 5-seat cars have the longer WLTP range; 6- and
   7-seat cars share a slightly lower published range. Cargo, WAV and
   Crew versions are separate body styles and are not covered here.
+  ADAC lists 750 kg braked towing for the 51.5 kWh Essential 5-seater
+  and 1,500 kg for the 71.2 kWh Essential 5-seater. HV battery warranty
+  is 7 years or 150,000 km.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
@@ -46,3 +49,4 @@ metadata:
   - https://www.kia.com/uk/new-cars/pv5-passenger/
   - https://en.wikipedia.org/wiki/Kia_PV5
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/pv5/1generation/340735/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/pv5/1generation/340738/

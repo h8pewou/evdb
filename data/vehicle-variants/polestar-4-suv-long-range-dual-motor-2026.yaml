@@ -5,7 +5,7 @@ model_year: 2026
 battery:
   usable_kwh: 100.0
   total_kwh: null
-  chemistry: NMC
+  chemistry: null
 range:
   wltp_km: 600
 charging:

@@ -3,7 +3,8 @@ name: Max+
 model_id: geely-e5
 model_year: 2026
 battery:
-  usable_kwh: 68.4
+  usable_kwh: 66.33
+  total_kwh: 68.4
   chemistry: LFP
   cell_type: blade
   warranty_years: 8
@@ -16,7 +17,6 @@ charging:
   ac_connector: Type2
   dc_max_kw: 135
   dc_connector: CCS2
-  time_20_to_80_min: 20
 bidirectional:
   v2l: true
 performance:
@@ -33,6 +33,7 @@ notes: >
   Official Geely Germany E5 page: Max+ uses the same published 68.4 kWh
   LFP pack, 450 km WLTP and 135 kW DC charging as Pro+, with extra
   equipment such as 19-inch wheels, panoramic roof and HUD.
+  mobile.de lists 68.4 kWh gross and 66.33 kWh net.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -40,3 +41,4 @@ metadata:
   sources:
   - https://www.geely.de/models/geely-e5-electric-suv
   - https://www.geelyauto.co.uk/models/geely-ex5
+  - https://www.mobile.de/auto/geely/e5/1-generation/modell/

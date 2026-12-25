@@ -7,7 +7,7 @@ segment: M
 production_start: "2021"
 production_end: null
 production_status: active
-generation: 5
+generation: 4
 platform: EMP2
 dimensions:
   length_mm: 4410
@@ -36,3 +36,4 @@ metadata:
     - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/combo/e-facelift/336242/
     - https://en.wikipedia.org/wiki/Opel_Combo
     - https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo
+    - https://en.wikipedia.org/wiki/Citro%C3%ABn_e-Berlingo

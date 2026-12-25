@@ -5,9 +5,6 @@ model_year: 2027
 battery:
   usable_kwh: 77.0
   chemistry: NMC
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 560
 charging:
@@ -39,7 +36,6 @@ weight:
   towing_capacity_braked_kg: 2000
   trailer_hitch_available: true
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Dual-motor ID. Tiguan 4MOTION with the 77 kWh NMC pack and 220 kW

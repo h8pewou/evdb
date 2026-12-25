@@ -8,7 +8,7 @@ production_start: "2026"
 production_end: null
 production_status: active
 generation: 1
-platform: e-TNGA
+platform: null
 dimensions:
   length_mm: 4535
   width_mm: 1870

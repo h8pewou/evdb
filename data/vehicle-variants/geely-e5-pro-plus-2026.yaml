@@ -3,7 +3,8 @@ name: Pro+
 model_id: geely-e5
 model_year: 2026
 battery:
-  usable_kwh: 68.4
+  usable_kwh: 66.33
+  total_kwh: 68.4
   chemistry: LFP
   cell_type: blade
   warranty_years: 8
@@ -16,7 +17,6 @@ charging:
   ac_connector: Type2
   dc_max_kw: 135
   dc_connector: CCS2
-  time_20_to_80_min: 20
 bidirectional:
   v2l: true
 performance:
@@ -32,7 +32,7 @@ dimensions:
 notes: >
   Official Geely Germany E5 page: Pro+, 68.4 kWh LFP, 450 km WLTP,
   135 kW DC. Headline page also lists 20 min 30-80% and up to 135 kW.
-  Capacity is published without a separate usable/gross split.
+  mobile.de lists 68.4 kWh gross and 66.33 kWh net.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -41,3 +41,4 @@ metadata:
   - https://www.geely.de/models/geely-e5-electric-suv
   - https://www.geelyauto.co.uk/models/geely-ex5
   - https://en.wikipedia.org/wiki/Geely_EX5
+  - https://www.mobile.de/auto/geely/e5/1-generation/modell/

@@ -21,7 +21,7 @@ seating:
   - 7
   - 9
 cargo:
-  trunk_capacity_liters: 435
+  trunk_capacity_liters: 431
   frunk_capacity_liters: 24
 towing:
   max_towing_capacity_kg: 2000
@@ -34,6 +34,7 @@ notes: |
   and 800 V charging. Offered as a 7-seat Luxury and 9-seat Wagon.
   Hyundai Germany lists 430 km WLTP and 21.8 kWh/100 km. Debut press
   material quoted an estimated 400 km; the later official figure is 430 km.
+  Hyundai Germany lists 7-seat boot volume 117-431 L and 9-seat 831-1,303 L.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"

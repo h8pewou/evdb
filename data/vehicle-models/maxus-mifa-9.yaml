@@ -22,7 +22,7 @@ cargo:
   trunk_capacity_liters: 466
   frunk_capacity_liters: 55
   total_cargo_liters: 2017
-website: https://saicmaxus.co.uk/mifa-9/
+website: https://maxus-evc.co.uk/maxus-range/mifa-9
 notes: >
   MAXUS MIFA 9 electric MPV. ADAC Elite lists 90 kWh NMC, 180 kW FWD,
   440 km WLTP, 11 kW AC and 120 kW DC. UK Maxus lists 90 kWh, 270 miles
@@ -33,5 +33,5 @@ metadata:
   updated_at: "2026-12-25"
   sources:
   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/maxus/mifa-9/1generation/326860/
-  - https://saicmaxus.co.uk/mifa-9/
+  - https://maxus-evc.co.uk/maxus-range/mifa-9
   - https://bluesky-cogcms-prodb.cdn.imgeng.in/media/igthtd3b/900434-harris-maxus-mifa-9-a4-print-high-res.pdf

@@ -20,7 +20,7 @@ performance:
   drive_type: RWD
   motors:
   - position: rear
-    type: permanent magnet
+    type: null
     power_kw: 160
     torque_nm: 350
   total_power_kw: 160

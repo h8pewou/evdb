@@ -6,9 +6,6 @@ battery:
   usable_kwh: 50.0
   total_kwh: 52.0
   chemistry: LFP
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 423
 charging:
@@ -53,7 +50,6 @@ cargo:
   trunk_max_liters: 1336
   roof_load_kg: 75
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Entry Audi A2 e-tron 125 kW with the 52/50 kWh pack. Official data

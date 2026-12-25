@@ -3,7 +3,8 @@ name: Pro
 model_id: geely-e5
 model_year: 2026
 battery:
-  usable_kwh: 60.2
+  usable_kwh: 58.41
+  total_kwh: 60.2
   chemistry: LFP
   cell_type: blade
   warranty_years: 8
@@ -30,8 +31,8 @@ dimensions:
   wheelbase_mm: 2750
 notes: >
   Official Geely Germany E5 page: Pro, 60.2 kWh LFP, 430 km WLTP,
-  120 kW DC, 160 kW / 320 Nm. Capacity is published without a separate
-  usable/gross split. UK EX5 pages list 11 kW AC and FWD. Combined
+  120 kW DC, 160 kW / 320 Nm. mobile.de lists 60.2 kWh gross and
+  58.41 kWh net. UK EX5 pages list 11 kW AC and FWD. Combined
   consumption for the German range is published as 15.8-16.9 kWh/100 km.
 metadata:
   data_quality: unverified
@@ -41,3 +42,4 @@ metadata:
   - https://www.geely.de/models/geely-e5-electric-suv
   - https://www.geelyauto.co.uk/models/geely-ex5
   - https://en.wikipedia.org/wiki/Geely_EX5
+  - https://www.mobile.de/auto/geely/e5/1-generation/modell/

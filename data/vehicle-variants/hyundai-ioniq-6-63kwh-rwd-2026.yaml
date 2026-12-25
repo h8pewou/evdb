@@ -3,8 +3,8 @@ name: 63 kWh RWD
 model_id: hyundai-ioniq-6
 model_year: 2026
 battery:
-  usable_kwh: 63.0
-  total_kwh: null
+  usable_kwh: 60.0
+  total_kwh: 63.0
   chemistry: NMC
   cell_type: pouch
   warranty_years: 8
@@ -36,6 +36,7 @@ notes: >
   about 18 minutes on a high-power DC charger; a separate peak DC kW
   figure for the 63 kWh pack was not published on the pages retrieved.
   The catalog already has the 84 kWh RWD and AWD 2026 cars.
+  GoingElectric lists 60 kWh usable and 63 kWh gross.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
@@ -44,3 +45,4 @@ metadata:
   - https://www.hyundai.com/de/de/modelle/ioniq-6.html
   - https://www.hyundai.news/eu/models/electrified/ioniq-6/press-kit/the-new-hyundai-ioniq-6.html
   - https://en.wikipedia.org/wiki/Hyundai_Ioniq_6
+  - https://www.goingelectric.de/elektroautos/hyundai-ioniq-6-63-kwh/

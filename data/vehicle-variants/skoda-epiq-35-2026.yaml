@@ -6,9 +6,6 @@ battery:
   usable_kwh: 37.0
   total_kwh: 38.5
   chemistry: LFP
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 310
 charging:
@@ -54,7 +51,6 @@ cargo:
   trunk_max_liters: 1345
   roof_load_kg: 75
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Entry Skoda Epiq 35 with the 38.5/37 kWh LFP pack and 85 kW APP290

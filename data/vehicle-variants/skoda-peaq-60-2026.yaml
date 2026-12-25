@@ -6,9 +6,6 @@ battery:
   usable_kwh: 59.0
   total_kwh: 63.0
   chemistry: NMC
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 459
 charging:
@@ -55,7 +52,6 @@ cargo:
   roof_load_kg: 75
 features:
   heat_pump: false
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Skoda Peaq 60 with the 63/59 kWh NMC pack and 150 kW rear motor.

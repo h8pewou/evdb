@@ -52,9 +52,6 @@ dimensions:
 cargo:
   trunk_capacity_liters: 441
   trunk_max_liters: 1213
-features:
-  one_pedal_driving: true
-  autopilot_level: 2
 notes: >
   Ioniq 3 Standard Range with the 42.2 kWh gross LFP pack. GoingElectric
   lists 41 kWh usable. Hyundai Germany lists Select at 108 kW / 147 PS,

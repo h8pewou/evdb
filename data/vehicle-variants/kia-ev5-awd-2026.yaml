@@ -3,8 +3,8 @@ name: AWD
 model_id: kia-ev5
 model_year: 2026
 battery:
-  usable_kwh: 81.4
-  total_kwh: null
+  usable_kwh: 78.0
+  total_kwh: 81.4
   chemistry: NMC
   warranty_years: 7
   warranty_km: 150000
@@ -52,7 +52,8 @@ notes: >
   195 kW / 261 bhp, 385 Nm, 0-62 mph in 7.3 s, 111 mph top speed,
   305 miles combined WLTP (491 km) on 19-inch wheels, and DC 10-80% in
   30 minutes at 150 kW. This is a different drive layout from the FWD
-  Air and GT-Line records already in the catalog.
+  Air and GT-Line records already in the catalog. GoingElectric lists
+  78 kWh usable and 81.4 kWh gross.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
@@ -60,3 +61,4 @@ metadata:
   sources:
   - https://www.kia.com/uk/new-cars/ev5/specification/
   - https://en.wikipedia.org/wiki/Kia_EV5
+  - https://www.goingelectric.de/elektroautos/kia-ev5-814-kwh-allrad/

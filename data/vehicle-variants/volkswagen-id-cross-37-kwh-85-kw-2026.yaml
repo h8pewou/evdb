@@ -5,9 +5,6 @@ model_year: 2026
 battery:
   usable_kwh: 37.0
   chemistry: LFP
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 324
 charging:
@@ -47,7 +44,6 @@ cargo:
   trunk_capacity_liters: 475
   frunk_capacity_liters: 25
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Entry ID. Cross Trend with the 37 kWh LFP pack and 85 kW APP290 motor.

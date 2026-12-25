@@ -2,7 +2,7 @@ id: firefly
 name: firefly
 official_name: firefly (NIO)
 country: CN
-founded: 2024
+founded_year: 2024
 website: https://www.firefly.world
 parent_company: NIO Inc.
 description: >
@@ -18,3 +18,4 @@ metadata:
   - https://www.firefly.world
   - https://www.firefly.world/firefly
   - https://www.nio.com
+  - https://en.wikipedia.org/wiki/Firefly_(marque)

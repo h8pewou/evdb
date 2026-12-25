@@ -5,9 +5,6 @@ model_year: 2026
 battery:
   usable_kwh: 37.0
   chemistry: LFP
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 331
 charging:
@@ -45,11 +42,10 @@ dimensions:
   wheelbase_mm: 2600
 cargo:
   trunk_capacity_liters: 441
-  trunk_max_liters: 1240
+  trunk_max_liters: 1243
   frunk_capacity_liters: 0
 features:
   heat_pump: false
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   ID. Polo Life/Style with the 37 kWh LFP pack and 99 kW motor. Media-drive
@@ -65,3 +61,4 @@ metadata:
   - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-international-media-drive-20668/drive-system-versions-and-performance-data-20669
   - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-world-premiere-20343
   - https://www.volkswagen.de/de/modelle/id-polo.html
+  - https://www.volkswagen-newsroom.com/en/at-a-glance-id-polo-20359

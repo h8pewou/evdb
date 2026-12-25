@@ -5,9 +5,6 @@ model_year: 2027
 battery:
   usable_kwh: 77.0
   chemistry: NMC
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 607
 charging:
@@ -36,7 +33,6 @@ cargo:
   trunk_max_liters: 1577
   frunk_capacity_liters: 32
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Long-range rear-drive ID. Tiguan with the 77 kWh NMC pack and 210 kW

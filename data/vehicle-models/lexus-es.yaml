@@ -28,4 +28,5 @@ metadata:
   data_quality: "unverified"
   sources:
     - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz2/"
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz2/351330/"
     - "https://en.wikipedia.org/wiki/Lexus_ES"

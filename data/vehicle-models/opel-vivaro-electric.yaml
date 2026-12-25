@@ -8,7 +8,7 @@ production_start: "2020"
 production_end: null
 production_status: active
 generation: 3
-platform: EMP2
+platform: null
 dimensions:
   length_mm: 4981
   width_mm: 1920

@@ -6,7 +6,7 @@ body_style: suv
 segment: C
 production_start: "2026-11"
 production_end: null
-production_status: announced
+production_status: active
 generation: 1
 platform: MEB+
 dimensions:

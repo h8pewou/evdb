@@ -6,9 +6,6 @@ battery:
   usable_kwh: 79.0
   total_kwh: 84.0
   chemistry: NMC
-  warranty_years: 8
-  warranty_km: 160000
-  warranty_capacity_percent: 70
 range:
   wltp_km: 630
 charging:
@@ -53,7 +50,6 @@ cargo:
   trunk_max_liters: 1336
   roof_load_kg: 75
 features:
-  one_pedal_driving: true
   autopilot_level: 2
 notes: >
   Performance Audi A2 e-tron 240 kW with the same 84/79 kWh pack as the

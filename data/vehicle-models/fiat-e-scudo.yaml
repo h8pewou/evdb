@@ -5,10 +5,10 @@ name: E-Scudo
 body_style: van
 segment: M
 production_start: "2022"
-production_end: null
-production_status: active
+production_end: "2023"
+production_status: discontinued
 generation: 3
-platform: EMP2
+platform: null
 dimensions:
   length_mm: 4959
   width_mm: 1920

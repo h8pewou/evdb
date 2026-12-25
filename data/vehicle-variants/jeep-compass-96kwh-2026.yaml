@@ -22,7 +22,7 @@ performance:
   drive_type: FWD
   motors:
     - position: front
-      type: permanent magnet
+      type: null
       power_kw: 170
       torque_nm: 345
   total_power_kw: 170
