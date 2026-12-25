@@ -1,0 +1,57 @@
+id: volkswagen-id-tiguan-77-kwh-4motion-2027
+name: 77 kWh 4MOTION
+model_id: volkswagen-id-tiguan
+model_year: 2027
+battery:
+  usable_kwh: 77.0
+  chemistry: NMC
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 560
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 165
+  dc_connector: CCS2
+  time_10_to_80_min: 29
+bidirectional:
+  v2l: true
+performance:
+  drive_type: AWD
+  total_power_kw: 220
+  acceleration_0_100_sec: 6.1
+  top_speed_kmh: 180
+efficiency:
+  wltp_kwh_per_100km: 15.7
+dimensions:
+  length_mm: 4618
+  width_mm: 1855
+  height_mm: 1619
+  wheelbase_mm: 2765
+cargo:
+  trunk_capacity_liters: 534
+  trunk_max_liters: 1577
+  frunk_capacity_liters: 32
+weight:
+  towing_capacity_braked_kg: 2000
+  trailer_hitch_available: true
+features:
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Dual-motor ID. Tiguan 4MOTION with the 77 kWh NMC pack and 220 kW
+  system output, offered on Life, Style and R-Line. Volkswagen quotes up
+  to 560 km WLTP forecast, 6.1 s 0-100 km/h, 180 km/h, 165 kW DC and
+  10-80% in about 29 minutes. Combined consumption 17.2-15.7 kWh/100 km.
+  Braked towing up to 2,000 kg. Market launch is scheduled for early 2027.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-tiguan-world-premiere-20719
+  - https://www.volkswagen.de/de/modelle/id-tiguan.html
+  - https://en.wikipedia.org/wiki/Volkswagen_ID._Tiguan

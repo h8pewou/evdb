@@ -1,0 +1,56 @@
+id: volkswagen-id-tiguan-58-kwh-2027
+name: 58 kWh
+model_id: volkswagen-id-tiguan
+model_year: 2027
+battery:
+  usable_kwh: 58.0
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 450
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 105
+  dc_connector: CCS2
+  time_10_to_80_min: 26
+bidirectional:
+  v2l: true
+performance:
+  drive_type: RWD
+  total_power_kw: 140
+  acceleration_0_100_sec: 8.5
+  top_speed_kmh: 160
+efficiency:
+  wltp_kwh_per_100km: 14.9
+dimensions:
+  length_mm: 4618
+  width_mm: 1855
+  height_mm: 1619
+  wheelbase_mm: 2765
+cargo:
+  trunk_capacity_liters: 534
+  trunk_max_liters: 1577
+  frunk_capacity_liters: 32
+features:
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Base ID. Tiguan with the 58 kWh LFP pack and 140 kW rear motor, standard
+  on Trend, Life and Style. Volkswagen world-premiere data: up to 450 km
+  WLTP forecast, 8.5 s 0-100 km/h, 160 km/h, 105 kW DC and 10-80% in
+  about 26 minutes, AC 11 kW. Combined consumption 16.3-14.9 kWh/100 km.
+  Market launch is scheduled for the beginning of 2027. Official
+  equipment names are Trend/Life/Style/R-Line; Pure/Pro names were not
+  used in the production press kit.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-tiguan-world-premiere-20719
+  - https://www.volkswagen.de/de/modelle/id-tiguan.html
+  - https://en.wikipedia.org/wiki/Volkswagen_ID._Tiguan

@@ -1,0 +1,33 @@
+id: renault-megane-e-tech-67kwh-2026
+name: 67 kWh
+model_id: renault-megane-e-tech
+model_year: 2026
+battery:
+  usable_kwh: 67.0
+  total_kwh: null
+  chemistry: LFP
+range:
+  wltp_km: 499
+charging:
+  ac_max_kw: 22
+  ac_connector: Type2
+  dc_max_kw: 165
+  dc_connector: CCS2
+performance:
+  drive_type: FWD
+  total_power_kw: 160
+  acceleration_0_100_sec: 7.6
+notes: >
+  Facelifted Megane E-Tech with a 67 kWh LFP pack. Top Gear reports
+  310 miles WLTP (499 km), the same 217 bhp / 160 kW front motor,
+  0-62 mph in 7.6 s, and DC charging raised from 130 kW to 165 kW,
+  with 15-80% in 24 minutes. Wikipedia also records the June 2026
+  facelift, 67 kWh LFP, up to 500 km WLTP and 165 kW DC. Distinct from
+  the 40 kWh and 60 kWh 2025 records.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.topgear.com/car-news/electric/renaults-electric-megane-has-had-a-facelift-and-a-growth-spurt
+  - https://en.wikipedia.org/wiki/Renault_Megane_E-Tech_Electric

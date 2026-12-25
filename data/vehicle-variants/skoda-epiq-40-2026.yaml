@@ -1,0 +1,72 @@
+id: skoda-epiq-40-2026
+name: "40"
+model_id: skoda-epiq
+model_year: 2026
+battery:
+  usable_kwh: 37.0
+  total_kwh: 38.5
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 310
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 90
+  dc_connector: CCS2
+  time_10_to_80_min: 23
+bidirectional:
+  v2l: true
+  v2h: true
+  v2g: false
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 99
+    torque_nm: 267
+  total_power_kw: 99
+  total_torque_nm: 267
+  acceleration_0_100_sec: 9.8
+  top_speed_kmh: 160
+efficiency:
+  wltp_kwh_per_100km: 13.0
+weight:
+  curb_weight_kg: 1542
+  gross_vehicle_weight_kg: 2050
+  payload_kg: 506
+  towing_capacity_braked_kg: 750
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4171
+  width_mm: 1798
+  height_mm: 1581
+  wheelbase_mm: 2601
+  ground_clearance_mm: 157
+  turning_circle_m: 10.15
+cargo:
+  trunk_capacity_liters: 475
+  trunk_max_liters: 1345
+  roof_load_kg: 75
+features:
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Skoda Epiq 40 with the same 38.5/37 kWh LFP pack as the 35, but 99 kW
+  and faster 90 kW DC charging. Official technical data: 310 km WLTP,
+  13.0 kWh/100 km, 9.8 s 0-100 km/h, 160 km/h, 10-80% in 23 minutes.
+  Kerb weight 1,542 kg includes a 75 kg driver. Values marked preliminary
+  by Skoda. Sportline is an equipment pack on this powertrain.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://cdn.skoda-storyboard.com/2026/08/TD_Skoda_Epiq_en_69592937.pdf
+  - https://www.skoda-storyboard.com/en/press-kits/skoda-epiq-press-kit-2/battery-and-powertrain-variants-front-wheel-drive-architectureand-efficient-electric-performance/
+  - https://en.wikipedia.org/wiki/%C5%A0koda_Epiq

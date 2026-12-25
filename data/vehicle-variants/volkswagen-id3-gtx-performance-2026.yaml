@@ -1,0 +1,45 @@
+id: volkswagen-id3-gtx-performance-2026
+name: GTX Performance
+model_id: volkswagen-id3
+model_year: 2026
+variant_code: ID3-GTX-PERF
+battery:
+  usable_kwh: 79.0
+  total_kwh: 84.0
+  chemistry: NMC
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 600
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 185
+  dc_connector: CCS2
+  time_10_to_80_min: 26
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 240
+    torque_nm: 545
+  total_power_kw: 240
+  total_torque_nm: 545
+  acceleration_0_100_sec: 5.7
+  top_speed_kmh: 200
+notes: >
+  ID.3 GTX Performance uses the 240 kW APP550 rear motor, 545 Nm,
+  0-100 km/h in 5.7 s and a 200 km/h top speed. Volkswagen Newsroom
+  states a 79 kWh net battery, DC charging up to 185 kW and 10-80% in
+  26 minutes. Wikipedia lists 79/84 kWh and up to 600 km WLTP for the
+  GTX pair. Distinct from the 210 kW ID.3 GTX already catalogued.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.volkswagen-newsroom.com/en/id3-gtx-and-id3-gtx-performance-18675
+  - https://en.wikipedia.org/wiki/Volkswagen_ID.3

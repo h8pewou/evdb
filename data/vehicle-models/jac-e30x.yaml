@@ -1,0 +1,33 @@
+id: jac-e30x
+name: E30X
+manufacturer_id: jac
+brand: JAC
+body_style: hatchback
+segment: B
+production_start: "2025-10"
+production_end: null
+production_status: active
+generation: 1
+dimensions:
+  length_mm: 4025
+  width_mm: 1770
+  height_mm: 1560
+  wheelbase_mm: 2620
+  ground_clearance_mm: 130
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 310
+website: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jac-motors/e30x/
+notes: >
+  JAC E30X is the European export version of the Yiwei 3. ADAC lists
+  40 Pure with 41.0 kWh and 293 km WLTP, and 50 Nordic Edition with
+  51.5 kWh and 374 km WLTP. Both use a 100 kW front motor, 11 kW AC
+  and 64 kW DC.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jac-motors/e30x/1generation/345553/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jac-motors/e30x/1generation/345554/

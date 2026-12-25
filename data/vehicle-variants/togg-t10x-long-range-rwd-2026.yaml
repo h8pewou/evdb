@@ -1,0 +1,54 @@
+id: togg-t10x-long-range-rwd-2026
+name: Long Range RWD
+model_id: togg-t10x
+model_year: 2026
+battery:
+  usable_kwh: 85.0
+  total_kwh: 88.5
+  chemistry: NCM
+range:
+  wltp_km: 523
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 180
+  dc_connector: CCS2
+  time_20_to_80_min: 28
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 160
+    torque_nm: 350
+  total_power_kw: 160
+  total_torque_nm: 350
+  acceleration_0_100_sec: 7.8
+  top_speed_kmh: 185
+efficiency:
+  wltp_kwh_per_100km: 19.7
+weight:
+  curb_weight_kg: 2201
+  gross_vehicle_weight_kg: 2622
+dimensions:
+  length_mm: 4599
+  width_mm: 1886
+  width_with_mirrors_mm: 2100
+  height_mm: 1676
+  wheelbase_mm: 2890
+  ground_clearance_mm: 190
+cargo:
+  trunk_capacity_liters: 441
+  trunk_max_liters: 1515
+notes: >
+  ADAC Togg T10X V2: 88.5 kWh gross, 160 kW RWD, 523 km WLTP,
+  19.7 kWh/100 km, 180 kW DC. Usable 85.0 kWh matches the same
+  88.5 kWh pack used on the catalogued T10F Long Range.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/togg/t10x/1generation/327808/
+  - https://en.wikipedia.org/wiki/Togg_T10X

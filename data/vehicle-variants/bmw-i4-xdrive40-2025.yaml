@@ -1,0 +1,32 @@
+id: bmw-i4-xdrive40-2025
+name: xDrive40
+model_id: bmw-i4
+model_year: 2025
+battery:
+  usable_kwh: 81.5
+  total_kwh: 83.9
+  chemistry: NMC
+range:
+  epa_km: 454
+charging:
+  ac_max_kw: 11
+  ac_connector: Type2
+  dc_max_kw: 205
+  dc_connector: CCS2
+performance:
+  drive_type: AWD
+  total_power_kw: 295
+  total_torque_nm: 600
+notes: >
+  BMW i4 xDrive40 dual-motor AWD. Wikipedia lists 83.9 kWh gross /
+  81.5 kWh usable, 295 kW, 600 Nm, availability from May 2023, and
+  282-307 miles EPA. The fifth-generation eDrive system supports up to
+  205 kW DC. A current WLTP figure was not confirmed on the pages
+  retrieved, so WLTP is omitted. The catalog already had xDrive40 only
+  for 2024.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://en.wikipedia.org/wiki/BMW_i4

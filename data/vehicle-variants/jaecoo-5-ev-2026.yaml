@@ -1,0 +1,54 @@
+id: jaecoo-5-ev-2026
+name: EV
+model_id: jaecoo-5-ev
+model_year: 2026
+battery:
+  usable_kwh: 61
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 160000
+range:
+  wltp_km: 402
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 130
+  dc_connector: CCS2
+  time_10_to_80_min: 34
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.3
+performance:
+  drive_type: FWD
+  total_power_kw: 155
+  total_torque_nm: 288
+  acceleration_0_100_sec: 7.7
+  top_speed_kmh: 175
+weight:
+  curb_weight_kg: 1785
+  gross_vehicle_weight_kg: 2185
+  towing_capacity_unbraked_kg: 750
+dimensions:
+  length_mm: 4380
+  width_mm: 1860
+  height_mm: 1650
+  wheelbase_mm: 2620
+  ground_clearance_mm: 166
+  turning_circle_m: 10.9
+cargo:
+  trunk_capacity_liters: 384
+  trunk_max_liters: 1284
+  roof_load_kg: 75
+efficiency:
+  wltp_kwh_per_100km: 16.5
+notes: >
+  Official German JAECOO 5 EV technical data: 61 kWh LFP, 155 kW FWD,
+  402 km WLTP, 16.5 kWh/100 km, 11 kW AC, 130 kW DC, Type 2 and CCS2.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.omodajaecoo-auto.de/modelle/jaecoo-5/ev-technische-daten
+  - https://www.omodajaecoo-auto.de/modelle/jaecoo-5

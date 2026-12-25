@@ -1,0 +1,51 @@
+id: honda-super-n-advance-2026
+name: Advance
+model_id: honda-super-n
+model_year: 2026
+battery:
+  usable_kwh: 29.6
+range:
+  wltp_km: 206
+  wltp_city_km: 320
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 50
+  dc_connector: CCS2
+performance:
+  drive_type: FWD
+  total_power_kw: 70
+  total_torque_nm: 162
+  acceleration_0_100_sec: 14.51
+  top_speed_kmh: 134
+efficiency:
+  wltp_kwh_per_100km: 14.8
+weight:
+  curb_weight_kg: 1097
+  gross_vehicle_weight_kg: 1501
+dimensions:
+  length_mm: 3599
+  width_mm: 1573
+  height_mm: 1608
+  wheelbase_mm: 2516
+  ground_clearance_mm: 133
+  turning_circle_m: 10.6
+cargo:
+  trunk_capacity_liters: 162
+  trunk_max_liters: 967
+notes: >
+  Honda UK Super-N Advance: 29.6 kWh, 128 miles (206 km) WLTP combined,
+  199 miles (320 km) WLTP city, 14.8 kWh/100 km, Phase 1 and 3 AC 11 kW,
+  onboard charger 6.6 kW 1-phase / 10 kW 3-phase, 50 kW CCS2 DC, 15-80%
+  in about 30 minutes. Peak power is 70 kW in BOOST mode and 47 kW
+  without BOOST. Top speed 83 mph. Honda lists 29.6 kWh without a
+  separate usable figure, so usable is set to 29.6 kWh.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.honda.co.uk/cars/new/super-n/specifications.html
+  - https://www.honda.co.uk/cars/new/super-n/overview.html
+  - https://www.honda.co.uk/cars/new/super-n/features.html

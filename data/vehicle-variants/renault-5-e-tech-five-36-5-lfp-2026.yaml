@@ -1,0 +1,32 @@
+id: renault-5-e-tech-five-36-5-lfp-2026
+name: Five 36.5 kWh LFP
+model_id: renault-5-e-tech
+model_year: 2026
+battery:
+  usable_kwh: 36.5
+  total_kwh: null
+  chemistry: LFP
+range:
+  wltp_km: 305
+charging:
+  ac_max_kw: 6.6
+  ac_connector: Type2
+  dc_max_kw: 80
+  dc_connector: CCS2
+performance:
+  drive_type: FWD
+  total_power_kw: 80
+notes: >
+  Updated Renault 5 E-Tech Five announced 25 August 2026. Renault
+  Newsroom states a 36.5 kWh LFP cell-to-pack battery, 80 kW / 110 hp
+  motor, up to 305 km WLTP, 6.6 kW AC and 80 kW DC as standard. This is
+  a different battery and charging setup from the existing 40 kWh and
+  52 kWh 2025 records. Renault quotes 36.5 kWh without a separate
+  usable figure.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://media.renault.com/the-renault-5-e-tech-electric-range-gains-fresh-appeal-with-greater-efficiency-range-and-versatility-right-from-entry-level-along-with-new-colours-and-features/
+  - https://en.wikipedia.org/wiki/Renault_5_E-Tech

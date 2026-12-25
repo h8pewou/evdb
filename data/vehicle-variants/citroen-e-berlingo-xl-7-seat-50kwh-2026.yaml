@@ -1,0 +1,54 @@
+id: citroen-e-berlingo-xl-7-seat-50kwh-2026
+name: XL 7-seat 50 kWh
+model_id: citroen-e-berlingo
+model_year: 2026
+battery:
+  usable_kwh: 46.0
+  total_kwh: 50.0
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 337
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 100
+  dc_connector: CCS2
+  time_0_to_80_min: 30
+performance:
+  drive_type: FWD
+  motors:
+    - position: front
+      type: permanent magnet
+      power_kw: 100
+      torque_nm: 260
+  total_power_kw: 100
+  total_torque_nm: 260
+  acceleration_0_100_sec: 11.7
+  top_speed_kmh: 132
+weight:
+  curb_weight_kg: 1922
+  gross_vehicle_weight_kg: 2440
+  payload_kg: 518
+dimensions:
+  length_mm: 4753
+  width_mm: 1848
+  width_with_mirrors_mm: 2107
+  height_mm: 1849
+  wheelbase_mm: 2975
+  turning_circle_m: 11.5
+cargo:
+  trunk_capacity_liters: 1050
+efficiency:
+  wltp_kwh_per_100km: 18.4
+notes: >
+  ADAC e-Berlingo XL 136 Standard-Range Plus 7-seater. Combined WLTP 337 km.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/berlingo/3generation-facelift/348660/

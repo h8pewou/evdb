@@ -1,0 +1,33 @@
+id: geely-e2
+name: E2
+manufacturer_id: geely
+brand: Geely
+body_style: hatchback
+segment: B
+production_start: "2025"
+production_status: active
+generation: 1
+dimensions:
+  length_mm: 4135
+  width_mm: 1805
+  height_mm: 1580
+  wheelbase_mm: 2645
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 375
+  total_cargo_liters: 1320
+website: https://www.geelyauto.eu/models/geely-e2
+notes: >
+  Geely E2 is the European name used on geelyauto.eu for the compact
+  electric hatchback also sold as EX2 in the UK. Official EU specification
+  sheet lists Pro, Max and Ultra. Pro uses a 35.35 kWh LFP pack; Max and
+  Ultra share the 47.14 kWh pack.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.geelyauto.eu/models/geely-e2
+  - https://www.datocms-assets.com/185491/1786345216-geely-e2-specification-sheet.png
+  - https://www.geelyauto.co.uk/models/geely-ex2

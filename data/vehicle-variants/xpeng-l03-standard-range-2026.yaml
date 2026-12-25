@@ -1,0 +1,56 @@
+id: xpeng-l03-standard-range-2026
+name: Standard Range
+model_id: xpeng-l03
+model_year: 2026
+battery:
+  usable_kwh: 57.6
+  total_kwh: 58.2
+  chemistry: LFP
+range:
+  wltp_km: 445
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 193
+  dc_connector: CCS2
+  time_10_to_80_min: 22
+  time_20_to_80_min: 20
+performance:
+  drive_type: RWD
+  total_power_kw: 163
+  total_torque_nm: 280
+  acceleration_0_100_sec: 7.5
+  top_speed_kmh: 180
+weight:
+  curb_weight_kg: 1870
+  gross_vehicle_weight_kg: 2375
+  payload_kg: 505
+  towing_capacity_braked_kg: 1500
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4650
+  width_mm: 1920
+  height_mm: 1600
+  wheelbase_mm: 2850
+  ground_clearance_mm: 143
+  turning_circle_m: 10.5
+cargo:
+  trunk_capacity_liters: 367
+  trunk_max_liters: 1131
+  frunk_capacity_liters: 89
+  roof_load_kg: 75
+efficiency:
+  wltp_kwh_per_100km: 15.3
+notes: >
+  German October 2026 price list: RWD Standard Range, 58.2 kWh gross /
+  57.6 kWh net LFP, 445 km WLTP, 163 kW, DC 193 kW. Values marked
+  preliminary pending type approval. Curb weight without tow bar.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/37c883ebfd164c0d8287756b8c20ae93.pdf
+  - https://www.xpeng.com/de/model/L03

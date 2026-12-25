@@ -1,0 +1,67 @@
+id: volkswagen-id-cross-37-kwh-85-kw-2026
+name: 37 kWh 85 kW
+model_id: volkswagen-id-cross
+model_year: 2026
+battery:
+  usable_kwh: 37.0
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 324
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 90
+  dc_connector: CCS2
+  time_10_to_80_min: 23
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.6
+  v2h: false
+  v2g: false
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 85
+    torque_nm: 290
+  total_power_kw: 85
+  total_torque_nm: 290
+  top_speed_kmh: 160
+efficiency:
+  wltp_kwh_per_100km: 13.8
+weight:
+  curb_weight_kg: 1539
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4153
+  width_mm: 1794
+  height_mm: 1581
+  wheelbase_mm: 2601
+  ground_clearance_mm: 140
+cargo:
+  trunk_capacity_liters: 475
+  frunk_capacity_liters: 25
+features:
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Entry ID. Cross Trend with the 37 kWh LFP pack and 85 kW APP290 motor.
+  Volkswagen quotes up to 324 km WLTP for the 37 kWh battery and Trend
+  consumption of 14.7-13.8 kWh/100 km. DC charging is up to 90 kW and
+  10-80% in about 23 minutes. Top speed 160 km/h. Minimum kerb weight
+  from 1,539 kg for the 37 kWh versions. Official 0-100 km/h time was
+  not published in the sources used here.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.volkswagen-newsroom.com/en/press-releases/affordable-and-versatile-id-cross-can-now-be-ordered-with-a-37-kwh-battery-20754
+  - https://www.volkswagen-newsroom.com/en/the-all-new-id-cross-world-premiere-20518/the-drive-system-20522
+  - https://www.volkswagen-newsroom.com/en/at-a-glance-id-cross-20525
+  - https://www.volkswagen.de/de/modelle/id-cross.html

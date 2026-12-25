@@ -1,0 +1,61 @@
+id: maxus-mifa-9-90kwh-2025
+name: 90 kWh
+model_id: maxus-mifa-9
+model_year: 2025
+battery:
+  usable_kwh: 90.0
+  total_kwh: 90.0
+  chemistry: NMC
+  warranty_years: 8
+  warranty_km: 200000
+  warranty_capacity_percent: 75
+range:
+  wltp_km: 440
+  wltp_city_km: 595
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 120
+  dc_connector: CCS2
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 180
+    torque_nm: 350
+  total_power_kw: 180
+  total_torque_nm: 350
+  acceleration_0_100_sec: 8.9
+  top_speed_kmh: 180
+efficiency:
+  wltp_kwh_per_100km: 21.3
+weight:
+  curb_weight_kg: 2385
+  gross_vehicle_weight_kg: 3000
+  payload_kg: 615
+  towing_capacity_braked_kg: 1000
+  towing_capacity_unbraked_kg: 750
+dimensions:
+  length_mm: 5270
+  width_mm: 2000
+  height_mm: 1840
+  wheelbase_mm: 3200
+  turning_circle_m: 12.7
+cargo:
+  trunk_capacity_liters: 466
+  trunk_max_liters: 2017
+  frunk_capacity_liters: 55
+notes: >
+  ADAC Maxus Mifa 9 Elite: 90 kWh gross NMC, 180 kW FWD, 440 km WLTP,
+  21.3 kWh/100 km, 11 kW AC and 120 kW DC. Net capacity is not listed
+  separately. UK Maxus quotes up to 270 miles WLTP.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/maxus/mifa-9/1generation/326860/
+  - https://saicmaxus.co.uk/mifa-9/
+  - https://bluesky-cogcms-prodb.cdn.imgeng.in/media/igthtd3b/900434-harris-maxus-mifa-9-a4-print-high-res.pdf

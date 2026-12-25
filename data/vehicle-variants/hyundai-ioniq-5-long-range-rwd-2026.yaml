@@ -1,0 +1,42 @@
+id: hyundai-ioniq-5-long-range-rwd-2026
+name: Long Range RWD
+model_id: hyundai-ioniq-5
+model_year: 2026
+battery:
+  usable_kwh: 84.0
+  total_kwh: null
+  chemistry: NMC
+  cell_type: pouch
+  warranty_years: 8
+  warranty_km: 160000
+range:
+  wltp_km: 515
+charging:
+  ac_max_kw: 11
+  ac_connector: Type2
+  dc_max_kw: 257
+  dc_connector: CCS2
+performance:
+  drive_type: RWD
+  total_power_kw: 168
+  total_torque_nm: 350
+  acceleration_0_100_sec: 7.3
+  top_speed_kmh: 185
+efficiency:
+  wltp_kwh_per_100km: 17.2
+notes: >
+  Current European Ioniq 5 Long Range RWD with the 84 kWh battery.
+  Hyundai Germany lists 168 kW (229 PS), 84 kWh, RWD, 17.2 kWh/100 km
+  and up to 515 km WLTP on the N Line X example. Wikipedia lists the
+  facelift 84 kWh RWD at 168 kW, 350 Nm, 7.3 s and 257 kW DC with a CCS
+  adapter. The catalog already has 2026 Standard Range RWD (63 kWh) and
+  Long Range AWD; this fills the missing 84 kWh RWD drive version.
+  Hyundai quotes 84 kWh without a separate usable figure.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.hyundai.com/de/de/modelle/ioniq-5.html
+  - https://www.hyundai.com/eu/en/models/ioniq5.html
+  - https://en.wikipedia.org/wiki/Hyundai_Ioniq_5

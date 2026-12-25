@@ -1,0 +1,72 @@
+id: kia-pv5-passenger-71-2-kwh-2026
+name: Passenger 71.2 kWh 5-seat
+model_id: kia-pv5-passenger
+model_year: 2026
+battery:
+  usable_kwh: 71.2
+  chemistry: NCM
+  manufacturer: CATL
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 412
+charging:
+  ac_max_kw: 10.5
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 150
+  dc_connector: CCS2
+  time_10_to_80_min: 30
+bidirectional:
+  v2l: true
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 120
+    torque_nm: 250
+  total_power_kw: 120
+  total_torque_nm: 250
+  acceleration_0_100_sec: 10.6
+  top_speed_kmh: 135
+efficiency:
+  wltp_kwh_per_100km: 19.3
+weight:
+  curb_weight_kg: 2145
+  gross_vehicle_weight_kg: 2600
+  payload_kg: 455
+  towing_capacity_braked_kg: 1500
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4695
+  width_mm: 1895
+  width_with_mirrors_mm: 2255
+  height_mm: 1899
+  wheelbase_mm: 2995
+  ground_clearance_mm: 143
+  turning_circle_m: 11.0
+cargo:
+  trunk_capacity_liters: 1330
+  trunk_max_liters: 3615
+  roof_load_kg: 100
+features:
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Kia PV5 Passenger 5-seat with the 71.2 kWh NCM pack. Kia Germany
+  lists 120 kW / 163 PS, 250 Nm, 412 km WLTP and 19.3 kWh/100 km.
+  ADAC lists 10.6 s, 2,145 kg kerb weight and 150 kW DC, 10-80% in
+  about 30 minutes. Braked towing is 1,500 kg on the 5-seat 71.2 kWh
+  car. Kia UK quotes up to 256 miles WLTP for the long-range pack.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.kia.com/de/modelle/pv5-passenger/entdecken/
+  - https://www.kia.com/uk/new-cars/pv5-passenger/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/pv5/1generation/340738/
+  - https://en.wikipedia.org/wiki/Kia_PV5

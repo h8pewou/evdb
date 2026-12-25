@@ -1,0 +1,41 @@
+id: gac-aion-ut-60kwh-2026
+name: 60 kWh
+model_id: gac-aion-ut
+model_year: 2026
+battery:
+  usable_kwh: 60
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 200000
+range:
+  wltp_city_km: 622
+charging:
+  ac_max_kw: 11
+  ac_connector: Type2
+  dc_max_kw: 87
+  dc_connector: CCS2
+performance:
+  drive_type: FWD
+  total_power_kw: 150
+  total_torque_nm: 210
+  acceleration_0_100_sec: 7.3
+dimensions:
+  length_mm: 4270
+  width_mm: 1850
+  height_mm: 1575
+cargo:
+  trunk_capacity_liters: 440
+efficiency:
+  wltp_kwh_per_100km: 16.4
+notes: >
+  Official GAC Portugal Aion UT page: 60 kWh, 150 kW FWD, 210 Nm,
+  7.3 s 0-100 km/h, 11 kW AC, 87 kW DC, 24 min 30-80%, 16.4 kWh/100 km
+  combined WLTP, urban WLTP up to 622 km. Combined WLTP range is not
+  listed on that page. Premium and Luxury share the published powertrain.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://gac-portugal.pt/aion-ut/
+  - https://www.aion.pt

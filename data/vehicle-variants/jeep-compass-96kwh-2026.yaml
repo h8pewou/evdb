@@ -1,0 +1,56 @@
+id: jeep-compass-96kwh-2026
+name: Electric 96 kWh
+model_id: jeep-compass
+model_year: 2026
+battery:
+  usable_kwh: 96.3
+  total_kwh: 103.0
+  chemistry: NMC
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 674
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 160
+  dc_connector: CCS2
+  time_20_to_80_min: 27
+performance:
+  drive_type: FWD
+  motors:
+    - position: front
+      type: permanent magnet
+      power_kw: 170
+      torque_nm: 345
+  total_power_kw: 170
+  total_torque_nm: 345
+  acceleration_0_100_sec: 8.3
+  top_speed_kmh: 180
+weight:
+  curb_weight_kg: 2235
+  gross_vehicle_weight_kg: 2740
+dimensions:
+  length_mm: 4548
+  width_mm: 1928
+  width_with_mirrors_mm: 2109
+  height_mm: 1657
+  wheelbase_mm: 2795
+  ground_clearance_mm: 200
+cargo:
+  trunk_capacity_liters: 550
+  trunk_max_liters: 1561
+efficiency:
+  wltp_kwh_per_100km: 17.8
+notes: >
+  Long-range front-drive Compass Electric with the 96 kWh class pack.
+  Optional 22 kW AC charging is available. This is the BEV, not the PHEV.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/351737/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/

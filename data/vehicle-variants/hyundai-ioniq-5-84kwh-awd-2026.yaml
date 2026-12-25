@@ -1,0 +1,37 @@
+id: hyundai-ioniq-5-84kwh-awd-2026
+name: 84 kWh AWD
+model_id: hyundai-ioniq-5
+model_year: 2026
+battery:
+  usable_kwh: 84.0
+  total_kwh: null
+  chemistry: NMC
+  cell_type: pouch
+  warranty_years: 8
+  warranty_km: 160000
+charging:
+  ac_max_kw: 11
+  ac_connector: Type2
+  dc_max_kw: 257
+  dc_connector: CCS2
+performance:
+  drive_type: AWD
+  total_power_kw: 239
+  total_torque_nm: 605
+  acceleration_0_100_sec: 5.1
+  top_speed_kmh: 185
+notes: >
+  Facelift Ioniq 5 84 kWh dual-motor AWD. Wikipedia lists 239 kW,
+  605 Nm, 5.1 s and 257 kW DC for the 84 kWh pack. Hyundai Europe
+  currently offers 63 kWh and 84 kWh batteries. The existing
+  hyundai-ioniq-5-long-range-awd-2026 record still carries the older
+  77/82 kWh figures, so this record stores the current 84 kWh AWD
+  powertrain. European WLTP for this exact AWD configuration was not
+  confirmed on the pages retrieved, so range is omitted.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://en.wikipedia.org/wiki/Hyundai_Ioniq_5
+  - https://www.hyundai.com/eu/en/models/ioniq5.html

@@ -1,0 +1,49 @@
+id: leapmotor-b03-promax-2026
+name: ProMax
+model_id: leapmotor-b03
+model_year: 2026
+battery:
+  usable_kwh: 53.0
+range:
+  wltp_km: 390
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 133
+  dc_connector: CCS2
+  time_10_to_80_min: 21
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 145
+    torque_nm: 200
+  total_power_kw: 145
+  total_torque_nm: 200
+  acceleration_0_100_sec: 7.75
+  top_speed_kmh: 160
+weight:
+  curb_weight_kg: 1500
+dimensions:
+  length_mm: 4175
+  width_mm: 1790
+  height_mm: 1550
+  wheelbase_mm: 2605
+  ground_clearance_mm: 145
+cargo:
+  trunk_capacity_liters: 405
+  trunk_max_liters: 1305
+efficiency:
+  wltp_kwh_per_100km: 15.5
+notes: >
+  Official Leapmotor B03 page and international brochure: ProMax,
+  53.0 kWh, 390 km WLTP, 145 kW, DC 133 kW, 21 min 10-80%.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.leapmotor.net/models/b03
+  - https://www.leapmotor.net/docs/default-source/b03-documents/leapmotor_b03-_brochure_international.pdf

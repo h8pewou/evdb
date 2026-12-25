@@ -1,0 +1,53 @@
+id: "mercedes-benz-c-400-4matic-2026"
+name: "C 400 4MATIC"
+model_id: "mercedes-benz-c-class-electric"
+model_year: 2026
+battery:
+  usable_kwh: 94
+  chemistry: "NMC"
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 753
+  wltp_city_km: 869
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 330
+  dc_connector: "CCS2"
+  time_10_to_80_min: 22
+performance:
+  drive_type: "AWD"
+  total_power_kw: 360
+  total_torque_nm: 800
+  acceleration_0_100_sec: 4
+  top_speed_kmh: 210
+dimensions:
+  length_mm: 4883
+  width_mm: 1892
+  width_with_mirrors_mm: 2066
+  height_mm: 1503
+  wheelbase_mm: 2962
+  turning_circle_m: 12.1
+cargo:
+  trunk_capacity_liters: 470
+  frunk_capacity_liters: 101
+weight:
+  curb_weight_kg: 2460
+  gross_vehicle_weight_kg: 2965
+  payload_kg: 505
+  towing_capacity_braked_kg: 1800
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+efficiency:
+  wltp_kwh_per_100km: 14.3
+notes: "ADAC figures for C 400 elektrisch Avantgarde 4MATIC from September 2026. Optional 22 kW AC charging."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/350796/"
+    - "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"

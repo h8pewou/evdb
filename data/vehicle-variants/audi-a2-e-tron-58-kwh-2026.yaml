@@ -1,0 +1,72 @@
+id: audi-a2-e-tron-58-kwh-2026
+name: 58 kWh
+model_id: audi-a2-e-tron
+model_year: 2026
+battery:
+  usable_kwh: 58.0
+  total_kwh: 61.0
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 515
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 105
+  dc_connector: CCS2
+  time_10_to_80_min: 26
+bidirectional:
+  v2l: true
+  v2h: true
+  v2g: false
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 140
+    torque_nm: 350
+  total_power_kw: 140
+  total_torque_nm: 350
+  acceleration_0_100_sec: 7.9
+  top_speed_kmh: 160
+efficiency:
+  wltp_kwh_per_100km: 12.8
+weight:
+  curb_weight_kg: 1840
+  gross_vehicle_weight_kg: 2400
+  towing_capacity_braked_kg: 1600
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4324
+  width_mm: 1789
+  width_with_mirrors_mm: 2039
+  height_mm: 1548
+  wheelbase_mm: 2770
+  turning_circle_m: 10.9
+cargo:
+  trunk_capacity_liters: 396
+  trunk_max_liters: 1336
+  roof_load_kg: 75
+features:
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Audi A2 e-tron 140 kW with the 61/58 kWh LFP pack. Official data sheet:
+  445-515 km WLTP, 15.6-12.8 kWh/100 km, 7.9 s 0-100 km/h, 160 km/h,
+  105 kW DC and 10-80% in 26 minutes. Audi states the 140 kW car uses
+  LFP cells and can reach 12.8 kWh/100 km with the optional efficiency
+  package. Unladen weight 1,840 kg without driver.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://uploads.audi.com/system/production/car_motorizations/1749/file_en/42fd06d32f8ad85b383b109bc4e90ea7030d0a07/eTD-Audi-A2-e-tron-140kW_261001.pdf
+  - https://www.audi-mediacenter.com/en/articles/more-than-just-an-energy-storage-device-the-battery-of-the-audi-a2-e-tron-18192
+  - https://www.audi-mediacenter.com/en/media-releases/low-energy-consumption-and-high-comfort-the-electric-drive-in-the-new-audi-a2-e-tron-18432
+  - https://en.wikipedia.org/wiki/Audi_A2_e-tron

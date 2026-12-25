@@ -1,0 +1,37 @@
+id: maxus-mifa-7
+name: MIFA 7
+manufacturer_id: maxus
+brand: MAXUS
+body_style: minivan
+segment: M
+production_start: "2023"
+production_end: null
+production_status: active
+generation: 1
+dimensions:
+  length_mm: 4907
+  width_mm: 1885
+  height_mm: 1756
+  wheelbase_mm: 2975
+seating:
+  seats: 7
+  seating_configurations:
+  - 6
+  - 7
+cargo:
+  trunk_capacity_liters: 280
+  total_cargo_liters: 760
+website: https://saicmaxus.co.uk/mifa-7/
+notes: >
+  MAXUS MIFA 7 electric MPV. The UK brochure lists Elite and Luxury with a
+  77 kWh pack and Premium with a 90 kWh pack, 180 kW, 11 kW AC and CCS2.
+  Wheelbase is 2975 mm. UK Maxus lists up to 298 miles WLTP.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://saicmaxus.co.uk/mifa-7/
+  - https://bluesky-cogcms-prodb.cdn.imgeng.in/media/20thm13x/900434-harris-maxus-mifa-7-a4-print-high-res.pdf
+  - https://en.wikipedia.org/wiki/Maxus_G70
+  - https://www.euroncap.com/en/results/maxus/mifa-7/

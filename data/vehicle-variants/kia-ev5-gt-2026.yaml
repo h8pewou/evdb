@@ -1,0 +1,61 @@
+id: kia-ev5-gt-2026
+name: GT
+model_id: kia-ev5
+model_year: 2026
+battery:
+  usable_kwh: 81.4
+  total_kwh: null
+  chemistry: NMC
+  warranty_years: 7
+  warranty_km: 150000
+range:
+  wltp_km: 475
+  wltp_city_km: 615
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 150
+  dc_connector: CCS2
+  time_10_to_80_min: 30
+performance:
+  drive_type: AWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: null
+    torque_nm: null
+  - position: rear
+    type: AC induction
+    power_kw: null
+    torque_nm: null
+  total_power_kw: 225
+  total_torque_nm: 480
+  acceleration_0_100_sec: 6.2
+  top_speed_kmh: 179
+dimensions:
+  length_mm: 4610
+  width_mm: 1875
+  height_mm: 1680
+  wheelbase_mm: 2750
+cargo:
+  trunk_capacity_liters: 566
+  frunk_capacity_liters: 44
+weight:
+  curb_weight_kg: 2205
+  gross_vehicle_weight_kg: 2670
+  towing_capacity_braked_kg: 1800
+efficiency:
+  wltp_kwh_per_100km: 18.8
+notes: >
+  Kia EV5 GT, dual-motor AWD, 81.4 kWh. Kia UK lists 225 kW / 301 bhp,
+  480 Nm, 0-62 mph in 6.2 s, 111 mph top speed, 295 miles combined WLTP
+  (475 km) and 3.3 mi/kWh combined. DC 10-80% is 30 minutes at 150 kW.
+  Same battery as the regular AWD car, with a higher-output powertrain.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.kia.com/uk/new-cars/ev5/specification/
+  - https://www.autocar.co.uk/car-news/new-cars/kia-bolsters-performance-car-range-hot-ev3-ev4-and-ev5

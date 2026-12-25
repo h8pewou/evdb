@@ -1,0 +1,36 @@
+id: opel-vivaro-electric
+manufacturer_id: stellantis
+brand: Opel
+name: Vivaro Electric Kombi
+body_style: van
+segment: M
+production_start: "2020"
+production_end: null
+production_status: active
+generation: 3
+platform: EMP2
+dimensions:
+  length_mm: 4981
+  width_mm: 1920
+  width_with_mirrors_mm: 2204
+  height_mm: 1890
+  wheelbase_mm: 3275
+seating:
+  seats: 9
+  seating_configurations:
+    - 9
+cargo:
+  total_cargo_liters: 4200
+website: https://www.opel.com/
+notes: >
+  Opel Vivaro Electric Kombi passenger/crew van. Distinct from the Zafira
+  Electric people mover already in this catalog. ADAC lists 42 kWh and 69 kWh
+  net packs from September 2025.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vivaro/c-facelift/350797/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vivaro/c-facelift/350800/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vivaro/c-facelift/

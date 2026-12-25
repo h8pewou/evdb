@@ -1,0 +1,49 @@
+id: "mercedes-amg-gt-4-door-55-4matic-2026"
+name: "GT 55 4MATIC+"
+model_id: "mercedes-amg-gt-4-door"
+model_year: 2026
+battery:
+  usable_kwh: 106
+  chemistry: "NMCA"
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 690
+  wltp_city_km: 765
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 350
+  dc_connector: "CCS2"
+  time_10_to_80_min: 16
+performance:
+  drive_type: "AWD"
+  total_power_kw: 600
+  total_torque_nm: 1800
+  acceleration_0_100_sec: 2.8
+  top_speed_kmh: 260
+dimensions:
+  length_mm: 5092
+  width_mm: 1958
+  width_with_mirrors_mm: 2154
+  height_mm: 1420
+  wheelbase_mm: 3040
+  turning_circle_m: 12
+cargo:
+  trunk_capacity_liters: 400
+  frunk_capacity_liters: 41
+weight:
+  curb_weight_kg: 2535
+  gross_vehicle_weight_kg: 2995
+  payload_kg: 460
+efficiency:
+  wltp_kwh_per_100km: 18.1
+notes: "ADAC figures for AMG GT 4-Door Coupe 55 4MATIC+. Axial-flux motors. ADAC lists two 200 kW motor entries while system power is 600 kW, so per-motor values are omitted. Standard DC peak is 350 kW; 600 kW DC is optional."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/amg-gt-4-tuerer-coupe/590/351151/"

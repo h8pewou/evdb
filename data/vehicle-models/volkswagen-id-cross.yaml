@@ -1,0 +1,50 @@
+id: volkswagen-id-cross
+name: ID. Cross
+manufacturer_id: volkswagen-group
+brand: "Volkswagen"
+body_style: crossover
+segment: B
+production_start: "2026-09"
+production_end: null
+production_status: active
+generation: 1
+platform: MEB+
+dimensions:
+  length_mm: 4153
+  width_mm: 1794
+  height_mm: 1581
+  wheelbase_mm: 2601
+  ground_clearance_mm: 140
+seating:
+  seats: 5
+  seating_configurations:
+  - 5
+cargo:
+  trunk_capacity_liters: 475
+  frunk_capacity_liters: 25
+  total_cargo_liters: 1345
+towing:
+  max_towing_capacity_kg: 1200
+  max_trailer_weight_braked_kg: 1200
+  max_trailer_weight_unbraked_kg: null
+  towbar_available: true
+website: https://www.volkswagen.de/de/modelle/id-cross.html
+image_url: null
+notes: |
+  Volkswagen's B-segment electric crossover and electric counterpart to the
+  T-Cross. Built in Pamplona on the MEB+ platform shared with the ID. Polo,
+  Cupra Raval and Skoda Epiq. Front-motor, front-wheel-drive layout. Public
+  launch trims use a 37 kWh LFP battery with 85 kW or 99 kW, or a 52 kWh
+  NMC battery with 155 kW. A 166 kW R-Line flagship was announced for a
+  later 2027 launch and is not catalogued until production specs are
+  published. Vehicle-to-Load up to 3.6 kW is available.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+  - https://www.volkswagen.de/de/modelle/id-cross.html
+  - https://www.volkswagen-newsroom.com/en/the-all-new-id-cross-world-premiere-20518
+  - https://www.volkswagen-newsroom.com/en/at-a-glance-id-cross-20525
+  - https://www.volkswagen-newsroom.com/en/press-releases/affordable-and-versatile-id-cross-can-now-be-ordered-with-a-37-kwh-battery-20754
+  - https://en.wikipedia.org/wiki/Volkswagen_ID._Cross

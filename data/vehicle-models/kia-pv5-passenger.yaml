@@ -1,0 +1,48 @@
+id: kia-pv5-passenger
+name: PV5 Passenger
+manufacturer_id: hyundai-motor-group
+brand: "Kia"
+body_style: minivan
+segment: M
+production_start: "2025"
+production_end: null
+production_status: active
+generation: 1
+platform: E-GMP.S
+dimensions:
+  length_mm: 4695
+  width_mm: 1895
+  width_with_mirrors_mm: 2255
+  height_mm: 1899
+  wheelbase_mm: 2995
+  ground_clearance_mm: 143
+seating:
+  seats: 5
+  seating_configurations:
+  - 5
+  - 6
+  - 7
+cargo:
+  trunk_capacity_liters: 1330
+  total_cargo_liters: 3615
+towing:
+  max_towing_capacity_kg: 1500
+  max_trailer_weight_braked_kg: 1500
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: https://www.kia.com/de/modelle/pv5-passenger/entdecken/
+notes: |
+  Passenger version of Kia's PV5 purpose-built EV, sold in Europe from
+  late 2025. Front-wheel drive, 400 V, Type 2 / CCS. Packs: 51.5 kWh
+  and 71.2 kWh NCM. 5-seat cars have the longer WLTP range; 6- and
+  7-seat cars share a slightly lower published range. Cargo, WAV and
+  Crew versions are separate body styles and are not covered here.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.kia.com/de/modelle/pv5-passenger/entdecken/
+  - https://www.kia.com/uk/new-cars/pv5-passenger/
+  - https://en.wikipedia.org/wiki/Kia_PV5
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/pv5/1generation/340735/

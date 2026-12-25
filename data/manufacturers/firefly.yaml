@@ -1,0 +1,20 @@
+id: firefly
+name: firefly
+official_name: firefly (NIO)
+country: CN
+founded: 2024
+website: https://www.firefly.world
+parent_company: NIO Inc.
+description: >
+  firefly is NIO's compact electric-vehicle brand, sold in Europe as a
+  separate marque from NIO. The first model is a small rear-drive hatchback
+  on the FT1 platform, with battery swap support in markets where NIO
+  operates swap stations.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.firefly.world
+  - https://www.firefly.world/firefly
+  - https://www.nio.com

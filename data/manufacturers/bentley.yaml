@@ -1,0 +1,22 @@
+id: "bentley"
+name: "Bentley Motors"
+parent_company: "Volkswagen Group"
+country: "GB"
+founded_year: 1919
+website: "https://www.bentleymotors.com"
+brands:
+  - "Bentley"
+markets:
+  - "europe"
+  - "north-america"
+  - "china"
+  - "asia-pacific"
+notes: "British luxury marque owned by Volkswagen Group. First production battery-electric model is the Torcal SUV, assembled in Crewe."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.bentleymotors.com"
+    - "https://en.wikipedia.org/wiki/Bentley"
+    - "https://en.wikipedia.org/wiki/Bentley_Torcal"

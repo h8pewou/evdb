@@ -1,0 +1,47 @@
+id: "mercedes-benz-c-amg-53-4matic-2027"
+name: "C 53 AMG 4MATIC"
+model_id: "mercedes-benz-c-class-electric"
+model_year: 2027
+battery:
+  usable_kwh: 94
+  chemistry: "NMC"
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 666
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 330
+  dc_connector: "CCS2"
+  time_10_to_80_min: 22
+performance:
+  drive_type: "AWD"
+  total_power_kw: 500
+  total_torque_nm: 1080
+  acceleration_0_100_sec: 3.2
+  top_speed_kmh: 230
+dimensions:
+  length_mm: 4894
+  width_mm: 1892
+  width_with_mirrors_mm: 2066
+  height_mm: 1486
+  wheelbase_mm: 2962
+  turning_circle_m: 12.1
+cargo:
+  trunk_capacity_liters: 470
+  frunk_capacity_liters: 101
+weight:
+  curb_weight_kg: 2505
+efficiency:
+  wltp_kwh_per_100km: 16
+notes: "ADAC figures for C 53 AMG elektrisch 4MATIC from March 2027."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/354005/"
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/"

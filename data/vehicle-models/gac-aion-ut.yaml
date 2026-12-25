@@ -1,0 +1,31 @@
+id: gac-aion-ut
+name: Aion UT
+manufacturer_id: gac
+brand: Aion
+body_style: hatchback
+segment: B
+production_start: "2025"
+production_status: active
+generation: 1
+dimensions:
+  length_mm: 4270
+  width_mm: 1850
+  height_mm: 1575
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 440
+website: https://gac-portugal.pt/aion-ut/
+notes: >
+  Aion UT is sold in Portugal as a battery-electric hatchback. Official
+  Portuguese pages list a 60 kWh pack, 150 kW FWD motor, 11 kW AC and
+  87 kW DC charging. Combined WLTP range is not published on the model
+  page used here; urban WLTP is listed as up to 622 km.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://gac-portugal.pt/aion-ut/
+  - https://www.aion.pt
+  - https://en.wikipedia.org/wiki/Aion_UT

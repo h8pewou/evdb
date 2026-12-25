@@ -1,0 +1,37 @@
+id: xpeng-g9l
+name: G9L
+manufacturer_id: xpeng
+brand: XPENG
+body_style: suv
+segment: J
+production_start: "2026"
+production_status: active
+generation: 1
+platform: SEPA 2.0
+dimensions:
+  length_mm: 5120
+  width_mm: 1999
+  height_mm: 1788
+  wheelbase_mm: 3100
+seating:
+  seats: 7
+  seating_configurations:
+  - 6
+  - 7
+towing:
+  max_towing_capacity_kg: 2000
+  max_trailer_weight_braked_kg: 2000
+  towbar_available: true
+website: https://www.xpeng.com/de/model/G9L
+notes: >
+  XPENG G9L is a 6- or 7-seat electric SUV sold in Germany. Official
+  configurator data lists 7-seat RWD Long Range Ultra and 6- or 7-seat
+  AWD Performance Ultra. All listed versions use a 110 kWh gross NCM pack
+  and 800 V / 5C charging. XPENG published gross capacity only.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.xpeng.com/de/model/G9L
+  - https://store.xpeng.com/de/configurator/G9L

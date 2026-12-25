@@ -1,0 +1,19 @@
+id: jaecoo
+name: JAECOO
+official_name: OMODA & JAECOO (Chery Automobile Co., Ltd.)
+country: CN
+founded: 2023
+website: https://www.omodajaecoo-auto.de
+parent_company: Chery Automobile
+description: >
+  JAECOO is Chery's adventure-oriented SUV brand, sold in Europe alongside
+  sister brand OMODA. The JAECOO 5 EV is the brand's compact battery-electric
+  SUV for European markets.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.omodajaecoo-auto.de
+  - https://www.omodajaecoo-auto.de/modelle/jaecoo-5
+  - https://www.omodajaecoo.com

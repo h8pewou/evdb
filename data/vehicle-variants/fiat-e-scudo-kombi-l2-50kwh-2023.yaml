@@ -1,0 +1,56 @@
+id: fiat-e-scudo-kombi-l2-50kwh-2023
+name: Kombi L2 50 kWh
+model_id: fiat-e-scudo
+model_year: 2023
+battery:
+  usable_kwh: 46.3
+  total_kwh: 50.0
+  chemistry: NMC
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 220
+  wltp_city_km: 327
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 100
+  dc_connector: CCS2
+performance:
+  drive_type: FWD
+  motors:
+    - position: front
+      type: permanent magnet
+      power_kw: 100
+      torque_nm: 260
+  total_power_kw: 100
+  total_torque_nm: 260
+  top_speed_kmh: 130
+weight:
+  gross_vehicle_weight_kg: 3015
+  towing_capacity_braked_kg: 1000
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4959
+  width_mm: 1920
+  width_with_mirrors_mm: 2204
+  height_mm: 1881
+  wheelbase_mm: 3275
+  turning_circle_m: 12.9
+efficiency:
+  wltp_kwh_per_100km: 25.2
+notes: >
+  ADAC E-Scudo Kombi L2 50 kWh. Combined WLTP 220 km. ADAC publishes 50.0 kWh
+  gross and does not list net capacity; 46.3 kWh usable matches the catalogued
+  Fiat E-Ulysse 50 kWh pack. Eight seats. ADAC lists 11 kW AC as an optional
+  onboard charger; DC is 100 kW with 5-80 percent in 30 minutes.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507/323520/
+    - https://www.media.stellantis.com/em-en/fiat/press/new-fiat-e-doblo-and-fiat-e-ulysse-increased-ev-range-updated-safety-technology-and-a-new-design-for-the-latest-generation-of-fiat-s-people-movers

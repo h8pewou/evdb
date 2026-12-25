@@ -1,0 +1,61 @@
+id: opel-combo-electric-edition-2026
+name: Electric Edition
+model_id: opel-combo-electric
+model_year: 2026
+battery:
+  usable_kwh: 50.0
+  total_kwh: 54.0
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 345
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 100
+  dc_connector: CCS2
+  time_0_to_80_min: 30
+performance:
+  drive_type: FWD
+  motors:
+    - position: front
+      type: permanent magnet
+      power_kw: 100
+      torque_nm: 270
+  total_power_kw: 100
+  total_torque_nm: 270
+  acceleration_0_100_sec: 11.3
+  top_speed_kmh: 135
+weight:
+  curb_weight_kg: 1830
+  gross_vehicle_weight_kg: 2260
+  payload_kg: 430
+  towing_capacity_braked_kg: 750
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4410
+  width_mm: 1848
+  width_with_mirrors_mm: 2107
+  height_mm: 1812
+  wheelbase_mm: 2785
+  turning_circle_m: 10.8
+cargo:
+  trunk_capacity_liters: 775
+  trunk_max_liters: 3000
+efficiency:
+  wltp_kwh_per_100km: 18.5
+bidirectional:
+  v2l: true
+notes: >
+  ADAC Combo Electric Edition passenger car. Combined WLTP 345 km. DC 0-80
+  percent in 30 minutes at 100 kW.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/combo/e-facelift/336242/

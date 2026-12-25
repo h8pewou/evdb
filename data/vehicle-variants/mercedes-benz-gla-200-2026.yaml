@@ -1,0 +1,63 @@
+id: "mercedes-benz-gla-200-2026"
+name: "GLA 200"
+model_id: "mercedes-benz-gla"
+model_year: 2026
+battery:
+  usable_kwh: 58
+  chemistry: "LFP"
+  warranty_years: 6
+  warranty_km: 100000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 445
+  wltp_city_km: 563
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 200
+  dc_connector: "CCS2"
+  time_10_to_80_min: 20
+bidirectional:
+  v2h: true
+  v2g: true
+performance:
+  drive_type: "RWD"
+  motors:
+    - position: "rear"
+      type: "permanent magnet"
+      power_kw: 165
+      torque_nm: 335
+  total_power_kw: 165
+  total_torque_nm: 335
+  acceleration_0_100_sec: 8.1
+  top_speed_kmh: 210
+dimensions:
+  length_mm: 4565
+  width_mm: 1873
+  width_with_mirrors_mm: 2052
+  height_mm: 1604
+  wheelbase_mm: 2790
+  turning_circle_m: 11.5
+cargo:
+  trunk_capacity_liters: 410
+  trunk_max_liters: 1400
+  frunk_capacity_liters: 107
+  roof_load_kg: 75
+weight:
+  curb_weight_kg: 2145
+  gross_vehicle_weight_kg: 2625
+  payload_kg: 480
+  towing_capacity_braked_kg: 1500
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+efficiency:
+  wltp_kwh_per_100km: 14.8
+notes: "ADAC figures for GLA 200 elektrisch Style from November 2026. LFP pack. Optional 22 kW AC charging. Wikipedia lists the 58 kWh pack as NMC; ADAC Speichertechnik is Lithium-Eisenphosphat."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/244-248/352035/"
+    - "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"

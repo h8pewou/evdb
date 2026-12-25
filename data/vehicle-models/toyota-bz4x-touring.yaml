@@ -1,0 +1,37 @@
+id: toyota-bz4x-touring
+name: bZ4X Touring
+manufacturer_id: toyota
+brand: Toyota
+body_style: wagon
+segment: D
+production_start: "2026"
+production_end: null
+production_status: active
+generation: 1
+platform: e-TNGA
+dimensions:
+  length_mm: 4830
+  width_mm: 1860
+  height_mm: 1675
+  wheelbase_mm: 2850
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 669
+towing:
+  max_trailer_weight_braked_kg: 750
+  towbar_available: true
+website: https://www.toyota.de/neuwagen/bz4x-touring
+notes: >
+  Lengthened bZ4X wagon sold in Europe as bZ4X Touring. Toyota Germany
+  lists 74.7 kWh gross / 71 kWh net, 479-591 km WLTP, 150 kW DC and
+  10-80% in about 28 minutes. Length is 4830 mm and boot volume 669 l.
+  Distinct from the shorter toyota-bz4x SUV.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.toyota.de/neuwagen/bz4x-touring
+  - https://www.toyota.co.uk/new-cars/bz4x-touring/specifications
+  - https://en.wikipedia.org/wiki/Toyota_bZ4X

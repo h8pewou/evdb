@@ -1,0 +1,41 @@
+id: toyota-bz4x-touring-awd-2026
+name: AWD
+model_id: toyota-bz4x-touring
+model_year: 2026
+battery:
+  usable_kwh: 71.0
+  total_kwh: 74.7
+range:
+  wltp_km: 479
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 150
+  dc_connector: CCS2
+  time_10_to_80_min: 28
+performance:
+  drive_type: AWD
+  total_power_kw: 280
+efficiency:
+  wltp_kwh_per_100km: 16.6
+dimensions:
+  length_mm: 4830
+  width_mm: 1860
+  height_mm: 1675
+  wheelbase_mm: 2850
+cargo:
+  trunk_capacity_liters: 669
+notes: >
+  Toyota Germany bZ4X Touring AWD uses the same 74.7/71 kWh pack. Combined
+  WLTP range for the model is listed as 479-591 km, with 591 km quoted for
+  front-wheel drive. Dual-motor output is 280 kW (380 PS) per Wikipedia
+  and UK specification. Consumption band is 14.0-16.6 kWh/100 km.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.toyota.de/neuwagen/bz4x-touring
+  - https://www.toyota.co.uk/new-cars/bz4x-touring/specifications
+  - https://en.wikipedia.org/wiki/Toyota_bZ4X

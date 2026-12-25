@@ -1,0 +1,60 @@
+id: "bmw-ix3-40-2026"
+name: "40"
+model_id: "bmw-ix3"
+model_year: 2026
+battery:
+  usable_kwh: 82.6
+  chemistry: "NMC"
+  cell_type: "cylindrical"
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 645
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 300
+  dc_connector: "CCS2"
+  time_10_to_80_min: 21
+performance:
+  drive_type: "RWD"
+  motors:
+    - position: "rear"
+      type: "wound rotor"
+      power_kw: 235
+      torque_nm: 500
+  total_power_kw: 235
+  total_torque_nm: 500
+  acceleration_0_100_sec: 5.9
+  top_speed_kmh: 200
+dimensions:
+  length_mm: 4782
+  width_mm: 1895
+  width_with_mirrors_mm: 2093
+  height_mm: 1635
+  wheelbase_mm: 2897
+  turning_circle_m: 12.1
+cargo:
+  trunk_capacity_liters: 520
+  trunk_max_liters: 1750
+  frunk_capacity_liters: 58
+weight:
+  curb_weight_kg: 2160
+  gross_vehicle_weight_kg: 2625
+  payload_kg: 465
+  towing_capacity_braked_kg: 2000
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+efficiency:
+  wltp_kwh_per_100km: 15.7
+notes: "Neue Klasse iX3 40 rear-wheel drive, available from July 2026. ADAC lists 82.6 kWh usable, 645 km WLTP on the base car, 15.7 kWh/100 km, 300 kW DC and 10-80% in 21 minutes. Optional 22 kW AC charging. M Sport versions are quoted at 629-630 km WLTP."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix3/na5/350552/"
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix3/na5/"
+    - "https://en.wikipedia.org/wiki/BMW_iX3"

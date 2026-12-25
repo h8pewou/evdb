@@ -1,0 +1,49 @@
+id: skoda-peaq
+name: Peaq
+manufacturer_id: skoda
+brand: "Škoda"
+body_style: suv
+segment: D
+production_start: "2026-08"
+production_end: null
+production_status: active
+generation: 1
+platform: MEB+
+dimensions:
+  length_mm: 4874
+  width_mm: 1867
+  height_mm: 1664
+  wheelbase_mm: 2965
+  ground_clearance_mm: 184
+seating:
+  seats: 5
+  seating_configurations:
+  - 5
+  - 7
+cargo:
+  trunk_capacity_liters: 935
+  frunk_capacity_liters: 37
+  total_cargo_liters: 2150
+towing:
+  max_towing_capacity_kg: 2000
+  max_trailer_weight_braked_kg: 2000
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: https://www.skoda-storyboard.com/en/skoda-model/peaq/
+image_url: null
+notes: |
+  Skoda's electric mid-size flagship, previewed by Vision 7S and built in
+  Mlada Boleslav from August 2026 on MEB+. Available as a five-seater or
+  seven-seater. Three powertrains: Peaq 60 with 59 kWh usable and rear-
+  wheel drive, Peaq 90 with 86 kWh usable and rear-wheel drive, and Peaq
+  90x with 86 kWh usable and dual-motor all-wheel drive. Both batteries
+  use NMC chemistry. Euro NCAP awarded five stars in November 2026.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+  - https://www.skoda-storyboard.com/en/skoda-model/peaq/
+  - https://www.skoda-storyboard.com/en/press-kits/skoda-peaq-press-kit-2/battery-and-powertrain-variants-the-longest-rangeof-any-skoda-electric-model/
+  - https://cdn.skoda-storyboard.com/2026/08/TD_Skoda_Peaq_en_70dd3efd.pdf
+  - https://en.wikipedia.org/wiki/%C5%A0koda_Peaq

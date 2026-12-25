@@ -1,0 +1,45 @@
+id: polestar-4-suv-long-range-single-motor-2026
+name: SUV Long Range Single Motor
+model_id: polestar-4
+model_year: 2026
+battery:
+  usable_kwh: 100.0
+  total_kwh: null
+  chemistry: NMC
+range:
+  wltp_km: 630
+charging:
+  ac_max_kw: 11
+  ac_connector: Type2
+  dc_max_kw: 200
+  dc_connector: CCS2
+  time_10_to_80_min: 30
+performance:
+  drive_type: RWD
+  total_power_kw: 200
+  total_torque_nm: 343
+  acceleration_0_100_sec: 7.3
+  top_speed_kmh: 200
+weight:
+  curb_weight_kg: 2265
+  towing_capacity_braked_kg: 1500
+efficiency:
+  wltp_kwh_per_100km: 17.8
+cargo:
+  trunk_capacity_liters: 530
+  trunk_max_liters: 1665
+notes: >
+  Polestar 4 SUV rear-motor version, a different body from the coupe
+  already catalogued: rear window, roof rails, 530 L boot. Polestar
+  lists a 100 kWh 400 V battery, 200 kW, 343 Nm, 7.3 s, 200 km/h,
+  630 km WLTP target, 17.8 kWh/100 km, 200 kW DC and 10-80% in
+  30 minutes. Optional 22 kW AC. No separate model file exists, so
+  this variant is stored on polestar-4.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.polestar.com/global/polestar-4-models/polestar-4-suv/
+  - https://www.polestar.com/global/polestar-4-models/polestar-4-suv/specifications/
+  - https://en.wikipedia.org/wiki/Polestar_4

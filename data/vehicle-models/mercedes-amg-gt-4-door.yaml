@@ -1,0 +1,32 @@
+id: "mercedes-amg-gt-4-door"
+name: "AMG GT 4-Door Coupe"
+manufacturer_id: "mercedes-benz"
+brand: "Mercedes-AMG"
+body_style: "coupe"
+segment: "S"
+production_start: "2026-08"
+production_end: null
+production_status: "active"
+generation: 2
+platform: "AMG.EA"
+dimensions:
+  length_mm: 5092
+  width_mm: 1958
+  width_with_mirrors_mm: 2154
+  height_mm: 1417
+  wheelbase_mm: 3040
+seating:
+  seats: 4
+  seating_configurations:
+    - 4
+cargo:
+  trunk_capacity_liters: 400
+  frunk_capacity_liters: 41
+notes: "Second-generation AMG GT 4-Door Coupe, model code C590, is a battery-electric performance sedan on AMG.EA. Launch variants are GT 53, GT 55 and GT 63, all 4MATIC+ with a 106 kWh usable pack and up to 600 kW DC charging."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/amg-gt-4-tuerer-coupe/590/"
+    - "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"

@@ -1,0 +1,69 @@
+id: volkswagen-id-polo-37-kwh-85-kw-2026
+name: 37 kWh 85 kW
+model_id: volkswagen-id-polo
+model_year: 2026
+battery:
+  usable_kwh: 37.0
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 323
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 88
+  dc_connector: CCS2
+  time_10_to_80_min: 23
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.6
+  v2h: false
+  v2g: false
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 85
+    torque_nm: 267
+  total_power_kw: 85
+  total_torque_nm: 267
+  acceleration_0_100_sec: 10.6
+  top_speed_kmh: 160
+efficiency:
+  wltp_kwh_per_100km: 13.8
+weight:
+  curb_weight_kg: 1569
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4053
+  width_mm: 1816
+  height_mm: 1530
+  wheelbase_mm: 2600
+cargo:
+  trunk_capacity_liters: 441
+  trunk_max_liters: 1240
+  frunk_capacity_liters: 0
+features:
+  heat_pump: false
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Entry ID. Polo Trend with the 37 kWh LFP pack and 85 kW APP290 motor.
+  Volkswagen media-drive data list 323 km WLTP, 13.8 kWh/100 km, 10.6 s
+  0-100 km/h and 160 km/h. DC charging is up to 88 kW and 10-80% in about
+  23 minutes; AC is 11 kW. EU kerb weight of 1,569 kg includes the driver.
+  Heat pump is optional. Earlier launch material quoted up to 90 kW DC
+  and up to 329-334 km; the later media-drive figures are used here.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-international-media-drive-20668/drive-system-versions-and-performance-data-20669
+  - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-world-premiere-20343
+  - https://www.volkswagen.de/de/modelle/id-polo.html
+  - https://en.wikipedia.org/wiki/Volkswagen_ID._Polo

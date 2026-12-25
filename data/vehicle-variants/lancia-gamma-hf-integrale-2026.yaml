@@ -1,0 +1,40 @@
+id: lancia-gamma-hf-integrale-2026
+name: HF Integrale
+model_id: lancia-gamma
+model_year: 2026
+battery:
+  usable_kwh: 97.2
+  chemistry: NMC
+range:
+  wltp_km: 676
+charging:
+  ac_connector: Type2
+  dc_connector: CCS2
+  time_20_to_80_min: 27
+performance:
+  drive_type: AWD
+  total_power_kw: 276
+  total_torque_nm: 509
+  acceleration_0_100_sec: 5.1
+  top_speed_kmh: 190
+weight:
+  curb_weight_kg: 2276
+dimensions:
+  length_mm: 4670
+  width_mm: 1890
+  height_mm: 1630
+  wheelbase_mm: 2790
+notes: >
+  Dual-motor Gamma HF Integrale with the 97.2 kWh pack. Electrive lists 257 kW
+  continuous and 276 kW peak above 90 percent charge, 509 Nm, 0-100 km/h in
+  5.1 s and up to 676 km WLTP. DC 20-80 percent takes 27 minutes. Peak DC kW
+  was not stated. Adaptive suspension and V2L are standard.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.electrive.com/2026/10/14/world-premiere-for-the-lancia-gamma-at-the-paris-motor-show/
+    - https://www.electrive.net/2026/10/14/weltpremiere-fuer-den-lancia-gamma-in-paris/
+    - https://www.quattroruote.it/news/nuovi-modelli/2026/05/26/lancia_gamma.html
+    - https://en.wikipedia.org/wiki/Lancia_Gamma_(2026)

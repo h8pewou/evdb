@@ -1,0 +1,33 @@
+id: honda-super-n
+name: Super-N
+manufacturer_id: honda
+brand: Honda
+body_style: hatchback
+segment: A
+production_start: "2026"
+production_end: null
+production_status: active
+generation: 1
+dimensions:
+  length_mm: 3599
+  width_mm: 1573
+  height_mm: 1608
+  wheelbase_mm: 2516
+  ground_clearance_mm: 133
+seating:
+  seats: 4
+cargo:
+  trunk_capacity_liters: 162
+  total_cargo_liters: 967
+website: https://www.honda.co.uk/cars/new/super-n/overview.html
+notes: >
+  Honda Super-N is a compact electric city car sold in the UK. Honda UK
+  lists a 29.6 kWh battery, 128 miles WLTP combined, 199 miles WLTP city,
+  11 kW AC and 50 kW CCS2 DC charging.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.honda.co.uk/cars/new/super-n/overview.html
+  - https://www.honda.co.uk/cars/new/super-n/specifications.html

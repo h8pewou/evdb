@@ -1,0 +1,51 @@
+id: leapmotor-b05-pro-2026
+name: Pro
+model_id: leapmotor-b05
+model_year: 2026
+battery:
+  usable_kwh: 56.2
+range:
+  wltp_km: 401
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 140
+  dc_connector: CCS2
+  time_10_to_80_min: 24
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 160
+    torque_nm: 240
+  total_power_kw: 160
+  total_torque_nm: 240
+  acceleration_0_100_sec: 6.7
+  top_speed_kmh: 170
+weight:
+  curb_weight_kg: 1749
+dimensions:
+  length_mm: 4430
+  width_mm: 1880
+  height_mm: 1520
+  wheelbase_mm: 2735
+  ground_clearance_mm: 154
+cargo:
+  trunk_capacity_liters: 345
+  trunk_max_liters: 1400
+efficiency:
+  wltp_kwh_per_100km: 15.8
+notes: >
+  Official B05 model page: Pro, 56.2 kWh, 401 km WLTP, 160 kW,
+  DC 140 kW, 24 min 10-80%, 6.7 s 0-100 km/h. Brochure technical table
+  lists DC 156 kW and 7.5 s; live model-page figures are used for
+  charging and acceleration.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.leapmotor.net/docs/default-source/b05-library/leapmotor_brochure_b05final_compressed.pdf
+  - https://www.leapmotor.net/models/b05

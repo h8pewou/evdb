@@ -1,0 +1,38 @@
+id: smart-2
+name: "#2"
+manufacturer_id: smart
+brand: Smart
+body_style: hatchback
+segment: A
+production_start: "2026"
+production_end: null
+production_status: active
+generation: 1
+platform: ECA
+dimensions:
+  length_mm: 2746
+  width_mm: 1760
+  width_with_mirrors_mm: 1939
+  height_mm: 1555
+  wheelbase_mm: 1875
+  ground_clearance_mm: 120
+seating:
+  seats: 2
+cargo:
+  trunk_capacity_liters: 305
+  total_cargo_liters: 527
+website: https://de.smart.com/de/models/hashtag-two/
+notes: >
+  Smart #2 is the two-seat electric successor to the fortwo. Smart Germany
+  lists a 35.8 kWh LFP battery, 60 kW RWD, 290 km WLTP, 65 kW DC and
+  10-80% in 20 minutes or less. Pure has 7.4 kW AC; Pure+, Premium and
+  Couture have 11 kW AC. Wikipedia lists production from 2026; ADAC lists
+  the German catalog start as 05/27.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://de.smart.com/de/models/hashtag-two/specifications/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/smart/2/1generation/353125/
+  - https://en.wikipedia.org/wiki/Smart_2

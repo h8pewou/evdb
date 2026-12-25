@@ -1,0 +1,33 @@
+id: gac-aion-v
+name: Aion V
+manufacturer_id: gac
+brand: Aion
+body_style: suv
+segment: C
+production_start: "2024"
+production_status: active
+generation: 2
+dimensions:
+  length_mm: 4605
+  width_mm: 1876
+  height_mm: 1686
+  wheelbase_mm: 2775
+  ground_clearance_mm: 171
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 427
+  total_cargo_liters: 978
+website: https://gac-portugal.pt/aion-v/
+notes: >
+  Aion V is sold in Portugal as a battery-electric compact SUV. Official
+  Portuguese brochure lists a 75.26 kWh LFP pack, 510 km combined WLTP,
+  150 kW FWD motor and CCS2 / Type 2 charging.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://gac-portugal.pt/aion-v/
+  - https://gac-portugal.pt/wp-content/uploads/2026/04/brochura_GAC_AIONV.pdf
+  - https://www.aion.pt

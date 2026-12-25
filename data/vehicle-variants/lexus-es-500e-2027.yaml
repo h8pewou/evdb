@@ -1,0 +1,50 @@
+id: "lexus-es-500e-2027"
+name: "ES 500e"
+model_id: "lexus-es"
+model_year: 2027
+battery:
+  usable_kwh: 71
+  total_kwh: 75
+  chemistry: "NMC"
+charging:
+  ac_max_kw: 22
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 150
+  dc_connector: "CCS2"
+  time_10_to_80_min: 28
+performance:
+  drive_type: "AWD"
+  motors:
+    - position: "front"
+      type: "permanent magnet"
+      power_kw: 167
+      torque_nm: 269
+    - position: "rear"
+      type: "permanent magnet"
+      power_kw: 88
+      torque_nm: 170
+  total_power_kw: 252
+  total_torque_nm: 439
+  acceleration_0_100_sec: 5.5
+  top_speed_kmh: 180
+dimensions:
+  length_mm: 5140
+  width_mm: 1920
+  width_with_mirrors_mm: 2132
+  height_mm: 1560
+  wheelbase_mm: 2950
+cargo:
+  trunk_capacity_liters: 517
+weight:
+  curb_weight_kg: 2205
+  gross_vehicle_weight_kg: 2735
+  payload_kg: 530
+notes: "ADAC figures for ES 500e DIRECT4 from January 2027. WLTP range and consumption were not yet published on the ADAC page. European Type 2 / CCS2 connectors stored for the EU catalog."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "partial"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz2/351331/"
+    - "https://en.wikipedia.org/wiki/Lexus_ES"

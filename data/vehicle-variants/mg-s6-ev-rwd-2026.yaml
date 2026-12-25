@@ -1,0 +1,32 @@
+id: mg-s6-ev-rwd-2026
+name: RWD
+model_id: mg-s6-ev
+model_year: 2026
+battery:
+  usable_kwh: 77
+range:
+  wltp_km: 530
+charging:
+  ac_connector: Type2
+  dc_max_kw: 150
+  dc_connector: CCS2
+  time_10_to_80_min: 38
+performance:
+  drive_type: RWD
+  total_power_kw: 180
+  acceleration_0_100_sec: 7.3
+cargo:
+  trunk_capacity_liters: 674
+  trunk_max_liters: 1910
+  frunk_capacity_liters: 124
+notes: >
+  Official MG Germany and UK pages: 77 kWh pack, 180 kW rear-drive,
+  7.3 s 0-100 km/h, up to 530 km WLTP. UK notes 10-80% in 38 minutes
+  on a 150 kW charger. 329 miles converts to about 529 km.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.mgmotor.de/model/mgs6-ev
+  - https://www.mg.co.uk/model/mgs6-ev

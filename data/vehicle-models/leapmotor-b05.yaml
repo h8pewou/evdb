@@ -1,0 +1,34 @@
+id: leapmotor-b05
+name: B05
+manufacturer_id: leapmotor
+brand: Leapmotor
+body_style: hatchback
+segment: C
+production_start: "2026"
+production_status: active
+generation: 1
+dimensions:
+  length_mm: 4430
+  width_mm: 1880
+  height_mm: 1520
+  wheelbase_mm: 2735
+  ground_clearance_mm: 154
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 345
+  total_cargo_liters: 1400
+website: https://www.leapmotor.net/models/b05
+notes: >
+  Leapmotor B05 is a rear-drive electric hatchback/coupe. Official site
+  and brochure list Pro (56.2 kWh) and ProMax (67.1 kWh). Brochure
+  technical table and live website charging/acceleration figures differ
+  slightly; variant structured fields use the live model page for DC
+  power, 10-80% time and 0-100 km/h, with brochure dimensions and weight.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.leapmotor.net/models/b05
+  - https://www.leapmotor.net/docs/default-source/b05-library/leapmotor_brochure_b05final_compressed.pdf

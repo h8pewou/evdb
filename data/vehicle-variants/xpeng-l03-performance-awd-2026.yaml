@@ -1,0 +1,62 @@
+id: xpeng-l03-performance-awd-2026
+name: Performance AWD
+model_id: xpeng-l03
+model_year: 2026
+battery:
+  usable_kwh: 70.4
+  total_kwh: 71.1
+  chemistry: LFP
+range:
+  wltp_km: 440
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 236
+  dc_connector: CCS2
+  time_10_to_80_min: 20
+  time_20_to_80_min: 18
+performance:
+  drive_type: AWD
+  motors:
+  - position: front
+    power_kw: 134
+    torque_nm: 171
+  - position: rear
+    power_kw: 183
+    torque_nm: 280
+  total_power_kw: 317
+  total_torque_nm: 451
+  acceleration_0_100_sec: 4.5
+  top_speed_kmh: 180
+weight:
+  curb_weight_kg: 2040
+  gross_vehicle_weight_kg: 2565
+  payload_kg: 525
+  towing_capacity_braked_kg: 1500
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4650
+  width_mm: 1920
+  height_mm: 1600
+  wheelbase_mm: 2850
+  ground_clearance_mm: 143
+  turning_circle_m: 10.5
+cargo:
+  trunk_capacity_liters: 367
+  trunk_max_liters: 1131
+  roof_load_kg: 75
+efficiency:
+  wltp_kwh_per_100km: 18.4
+notes: >
+  German October 2026 price list: AWD Performance, 71.1 / 70.4 kWh LFP,
+  440 km WLTP, 317 kW (front 134 / rear 183), 4.5 s 0-100 km/h.
+  Performance Ultra uses the same published powertrain figures.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/37c883ebfd164c0d8287756b8c20ae93.pdf
+  - https://www.xpeng.com/de/model/L03
