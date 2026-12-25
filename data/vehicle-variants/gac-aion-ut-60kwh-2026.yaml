@@ -3,7 +3,8 @@ name: 60 kWh
 model_id: gac-aion-ut
 model_year: 2026
 battery:
-  usable_kwh: 60
+  usable_kwh: 60.0
+  total_kwh: 62.0
   chemistry: LFP
   warranty_years: 8
   warranty_km: 200000
@@ -32,6 +33,7 @@ notes: >
   7.3 s 0-100 km/h, 11 kW AC, 87 kW DC, 24 min 30-80%, 16.4 kWh/100 km
   combined WLTP, urban WLTP up to 622 km. Combined WLTP range is not
   listed on that page. Premium and Luxury share the published powertrain.
+  ADAC lists 60.0 kWh net and 62.0 kWh gross.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"
@@ -39,3 +41,4 @@ metadata:
   sources:
   - https://gac-portugal.pt/aion-ut/
   - https://www.aion.pt
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/gac/aion-ut/1generation/352646/

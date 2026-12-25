@@ -4,6 +4,7 @@ model_id: hyundai-staria-electric
 model_year: 2026
 battery:
   usable_kwh: 84.0
+  total_kwh: 84.0
   chemistry: NMC
   manufacturer: SK On
   warranty_years: 8
@@ -55,11 +56,13 @@ notes: >
   published on the pages retrieved, so dc_max_kw is omitted. 7-seat
   Luxury cargo is 117-431 L; 9-seat Wagon is 831-1,303 L. Curb weight
   was not published on the official pages retrieved. Wikipedia lists
-  the pack as 84.0 kWh SK On NMC.
+  the pack as 84.0 kWh SK On NMC. ADAC and GoingElectric label 84 kWh
+  as gross; a separate usable figure is not published, so usable_kwh
+  is set to the only published capacity.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
-  data_quality: partial
+  data_quality: estimated
   sources:
   - https://www.hyundai.com/de/de/modelle/staria-elektro/technische-daten.html
   - https://www.hyundai.com/de/de/modelle/staria-electric.html
@@ -67,4 +70,6 @@ metadata:
   - https://www.hyundai.com/eu/en/models/staria-electric/range-charging.html
   - https://www.hyundai.com/eu/en/models/staria-electric/technical-data-downloads.html
   - https://www.hyundaimotorgroup.com/en/news/hyundai-staria-electric-debuts-setting-a-new-standard-for-spacious-everyday-zero-emission-mobility
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/staria/1generation/352620/
+  - https://www.goingelectric.de/elektroautos/hyundai-staria-electric/
   - https://en.wikipedia.org/wiki/Hyundai_Staria

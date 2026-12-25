@@ -3,7 +3,8 @@ name: EV
 model_id: jaecoo-5-ev
 model_year: 2026
 battery:
-  usable_kwh: 61
+  usable_kwh: 61.0
+  total_kwh: 61.0
   chemistry: LFP
   warranty_years: 8
   warranty_km: 160000
@@ -45,10 +46,13 @@ efficiency:
 notes: >
   Official German JAECOO 5 EV technical data: 61 kWh LFP, 155 kW FWD,
   402 km WLTP, 16.5 kWh/100 km, 11 kW AC, 130 kW DC, Type 2 and CCS2.
+  ADAC labels 61.0 kWh as gross and does not publish a net figure, so
+  usable_kwh is set to the only published capacity.
 metadata:
-  data_quality: unverified
+  data_quality: estimated
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
   sources:
   - https://www.omodajaecoo-auto.de/modelle/jaecoo-5/ev-technische-daten
   - https://www.omodajaecoo-auto.de/modelle/jaecoo-5
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaecoo/5/1generation/351798/

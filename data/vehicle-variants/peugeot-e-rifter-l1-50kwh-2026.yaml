@@ -3,7 +3,7 @@ name: L1 50 kWh
 model_id: peugeot-e-rifter
 model_year: 2026
 battery:
-  usable_kwh: 46.0
+  usable_kwh: 50.0
   total_kwh: 50.0
   chemistry: LFP
   warranty_years: 8
@@ -52,13 +52,14 @@ efficiency:
 bidirectional:
   v2l: true
 notes: >
-  ADAC e-Rifter L1 Allure. Combined WLTP 339 km. ADAC lists 50.0 kWh gross
-  and does not publish net capacity on this sheet; 46.0 kWh usable is taken
-  from the sister Citroën e-Berlingo ADAC sheet with the same 50 kWh LFP pack.
+  ADAC e-Rifter L1 Allure. Combined WLTP 339 km. Peugeot Germany labels
+  the pack as 50 kWh netto. ADAC lists 50.0 kWh as gross and does not
+  publish a separate net figure. usable_kwh follows the manufacturer
+  net label.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
   data_quality: partial
   sources:
+    - https://www.peugeot.de/modelle/e-rifter.html
     - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/rifter/1generation-facelift/333755/
-    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/berlingo/3generation-facelift/333108/

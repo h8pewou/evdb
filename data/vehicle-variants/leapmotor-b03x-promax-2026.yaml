@@ -42,7 +42,8 @@ notes: >
   Official Leapmotor B03X page and November 2026 brochure: ProMax,
   53.0 kWh, 382 km WLTP, 145 kW, DC 133 kW. Website lists 21 min
   10-80%. Website FAQ also mentions up to 401 km; the model page
-  headline figure used here is 382 km.
+  headline figure used here is 382 km. ADAC labels 53.0 kWh as gross
+  and does not publish a net figure.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -50,3 +51,4 @@ metadata:
   sources:
   - https://www.leapmotor.net/models/b03x
   - https://www.leapmotor.net/docs/default-source/b03x-documents/b03x_brochure_international_update_nov2026.pdf
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/leapmotor/b03x/1generation/351748/

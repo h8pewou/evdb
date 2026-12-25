@@ -4,6 +4,7 @@ model_id: firefly-hatchback
 model_year: 2026
 battery:
   usable_kwh: 41.2
+  total_kwh: 42.1
   warranty_years: 8
   warranty_km: 160000
 range:
@@ -51,7 +52,8 @@ notes: >
   Official Dutch brochure v2.2 July 2026: 41.2 kWh net, 105 kW rear
   motor, 330 km WLTP and 14.5 kWh/100 km for the first edition;
   comfort version is listed at 320 km and 15.2 kWh/100 km.
-  first edition curb weight 1,442 kg.
+  first edition curb weight 1,442 kg. ADAC lists 41.2 kWh net and
+  42.1 kWh gross.
 metadata:
   data_quality: unverified
   created_at: "2026-12-25"
@@ -59,3 +61,4 @@ metadata:
   sources:
   - https://cdn-up-public.firefly.world/www-firefly/nl_NL/docs/firefly_nl_productbrochure_2.2_202607.pdf
   - https://www.firefly.world/nl_NL/firefly
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/firefly/firefly/1generation/340265/

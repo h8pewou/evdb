@@ -3,7 +3,7 @@ name: Kombi L2 75 kWh
 model_id: fiat-e-scudo
 model_year: 2023
 battery:
-  usable_kwh: 68.0
+  usable_kwh: 75.0
   total_kwh: 75.0
   chemistry: NMC
   warranty_years: 8
@@ -44,8 +44,8 @@ efficiency:
   wltp_kwh_per_100km: 26.7
 notes: >
   ADAC E-Scudo Kombi L2 75 kWh. Combined WLTP 316 km. ADAC publishes 75.0 kWh
-  gross and does not list net capacity; 68 kWh usable matches the catalogued
-  Fiat E-Ulysse 75 kWh pack. Eight seats. ADAC lists 11 kW AC as an optional
+  gross and does not list net capacity, so usable_kwh is set to the only
+  published capacity. Eight seats. ADAC lists 11 kW AC as an optional
   onboard charger; DC is 100 kW with 5-80 percent in 45 minutes.
 metadata:
   created_at: "2026-12-25"

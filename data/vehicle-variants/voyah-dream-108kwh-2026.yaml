@@ -4,6 +4,7 @@ model_id: voyah-dream
 model_year: 2026
 battery:
   usable_kwh: 108
+  total_kwh: 108
   warranty_years: 8
 range:
   wltp_km: 480
@@ -14,7 +15,8 @@ weight:
 notes: >
   Official Voyah Netherlands Dream page: 108 kWh battery, 480 km
   range, 2,666 kg weight, 8-year battery warranty, V2L. Peak DC
-  charging power was not published on that page.
+  charging power was not published on that page. The 108 kWh figure
+  is unlabeled net versus gross.
 metadata:
   data_quality: partial
   created_at: "2026-12-25"

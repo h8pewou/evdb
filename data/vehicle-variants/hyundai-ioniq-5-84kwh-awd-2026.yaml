@@ -29,6 +29,9 @@ notes: >
   powertrain. European WLTP for this exact AWD configuration was not
   confirmed on the pages retrieved, so range is omitted. ADAC Autotest
   AT6502 lists 84 kWh net and 92 kWh gross for the 84 kWh pack.
+  ADAC Autokatalog currently labels 84.0 kWh as gross, and GoingElectric
+  lists 80 kWh usable / 84 kWh gross; this record follows the Autotest
+  Brutto/Netto table.
 metadata:
   created_at: "2026-12-25"
   updated_at: "2026-12-25"
@@ -37,3 +40,5 @@ metadata:
   - https://en.wikipedia.org/wiki/Hyundai_Ioniq_5
   - https://www.hyundai.com/eu/en/models/ioniq5.html
   - https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6502-hyundai-ioniq-5-84-kwh-uniq-2wd/hyundai-ioniq-5-84-kwh-uniq-2wd.pdf
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation-facelift/346111/
+  - https://www.goingelectric.de/elektroautos/hyundai-ioniq-5-84-kwh/
