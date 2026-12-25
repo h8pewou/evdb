@@ -1,0 +1,62 @@
+id: "bmw-ix4-50-xdrive-2027"
+name: "50 xDrive"
+model_id: "bmw-ix4"
+model_year: 2027
+battery:
+  usable_kwh: 108.7
+  chemistry: "NMC"
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 817
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 400
+  dc_connector: "CCS2"
+  time_10_to_80_min: 21
+performance:
+  drive_type: "AWD"
+  motors:
+    - position: "front"
+      type: "AC induction"
+      power_kw: 123
+      torque_nm: 255
+    - position: "rear"
+      type: "wound rotor"
+      power_kw: 240
+      torque_nm: 435
+  total_power_kw: 345
+  total_torque_nm: 645
+  acceleration_0_100_sec: 4.9
+  top_speed_kmh: 210
+dimensions:
+  length_mm: 4782
+  width_mm: 1895
+  width_with_mirrors_mm: 2093
+  height_mm: 1595
+  wheelbase_mm: 2897
+  turning_circle_m: 12.1
+cargo:
+  trunk_capacity_liters: 490
+  trunk_max_liters: 1600
+  frunk_capacity_liters: 58
+weight:
+  curb_weight_kg: 2380
+  gross_vehicle_weight_kg: 2825
+  payload_kg: 445
+  towing_capacity_braked_kg: 2000
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+efficiency:
+  wltp_kwh_per_100km: 15.9
+notes: "ADAC figures for iX4 50 M Sportpaket xDrive from March 2027. Optional 22 kW AC charging."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix4/na7/353080/"
+    - "https://en.wikipedia.org/wiki/BMW_iX4"

@@ -1,0 +1,61 @@
+id: jeep-compass-96kwh-4xe-2026
+name: Electric 96 kWh 4xe
+model_id: jeep-compass
+model_year: 2026
+battery:
+  usable_kwh: 96.1
+  total_kwh: 103.0
+  chemistry: NMC
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 606
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 160
+  dc_connector: CCS2
+  time_20_to_80_min: 27
+performance:
+  drive_type: AWD
+  motors:
+    - position: front
+      type: null
+      power_kw: 157
+      torque_nm: 345
+    - position: rear
+      type: null
+      power_kw: 132
+      torque_nm: 232
+  total_power_kw: 276
+  total_torque_nm: 577
+  acceleration_0_100_sec: 4.8
+  top_speed_kmh: 180
+weight:
+  curb_weight_kg: 2347
+  gross_vehicle_weight_kg: 2800
+dimensions:
+  length_mm: 4548
+  width_mm: 1928
+  width_with_mirrors_mm: 2109
+  height_mm: 1667
+  wheelbase_mm: 2795
+  ground_clearance_mm: 200
+cargo:
+  trunk_capacity_liters: 515
+  trunk_max_liters: 1572
+efficiency:
+  wltp_kwh_per_100km: 19.5
+notes: >
+  Dual-motor Compass Electric sold as 4xe. ADAC classifies it as Strom / BEV
+  with a 96 kWh class pack. The 1.6 PHEV also uses 4xe naming and is not
+  included here. Optional 22 kW AC charging is available.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/351738/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/

@@ -19,15 +19,15 @@ awards:
 safety_rating:
   organization: "Euro NCAP"
   year: 2022
-  rating: 5  # 5 stars
+  rating: 4  # 4 stars
   adult_occupant: 88
   child_occupant: 86
   vulnerable_road_users: 71
   safety_assist: 82
 dimensions:
   length: 4374
-  width: 1860
-  height: 1470
+  width: 1859
+  height: 1488
   wheelbase: 2675
 seating_capacity: 5
 cargo_capacity:
@@ -88,18 +88,16 @@ notes: |
   - IntelliLux LED Pixel Matrix is a €1,200 option on Edition, standard on GS
   - 100kW DC fast charging: 10-80% in ~30 minutes (optimal conditions)
   - 11kW AC onboard charger standard (7.4kW optional for lower cost)
-  - Battery: 54kWh usable (capacity slightly lower than some competitors)
+  - Battery: 55 kWh net / 58 kWh gross on the 2026 facelift ADAC sheet
   - Real-world range: ~320km mixed, ~250km highway (winter)
   - Also available as Vauxhall Astra Electric in UK (identical, different badge)
   - Built at Rüsselsheim, Germany (Opel's historic home plant since 1899)
-  - No Sports Tourer (wagon) variant announced yet for Electric
+  - Sports Tourer Electric is stored as a wagon variant of this model
   - Typical delivery time: 12-16 weeks
   - Qualifies for German company car tax reduction (0.25% under €70,000)
 sources:
-  - https://www.opel.com/modelle/astra/astra-electric.html
-  - https://www.euroncap.com/en/results/opel/astra/46599
-  - https://www.adac.de/
-  - https://www.auto-motor-und-sport.de/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/l-facelift/348570/
+  - https://www.euroncap.com/assessments/opel/astra/0915/
 
 metadata:
   data_quality: unverified

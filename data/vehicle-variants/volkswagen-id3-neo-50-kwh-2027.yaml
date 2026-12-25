@@ -1,0 +1,52 @@
+id: volkswagen-id3-neo-50-kwh-2027
+name: Neo 50 kWh
+model_id: volkswagen-id3
+model_year: 2027
+battery:
+  usable_kwh: 50.0
+range:
+  wltp_km: 417
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 105
+  dc_connector: CCS2
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.6
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 125
+  total_power_kw: 125
+dimensions:
+  length_mm: 4265
+  width_mm: 1809
+  width_with_mirrors_mm: 2070
+  height_mm: 1561
+  wheelbase_mm: 2764
+cargo:
+  trunk_capacity_liters: 383
+  trunk_max_liters: 1336
+features:
+  autopilot_level: 2
+notes: >
+  ID.3 Neo Trend with the 50 kWh net battery and 125 kW APP350 rear
+  motor. Volkswagen world-premiere data: up to 417 km WLTP and 105 kW DC.
+  These MY27 cars differ from the existing ID.3 Pro entries, which use
+  about 59 kWh and a different motor. Volkswagen.de currently lists the
+  Neo at 4,265 mm long, 1,809 mm wide, 1,561 mm high and 383 litres of
+  boot space. Official 0-100 km/h, torque and kerb weight were not in
+  the sources used here.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.volkswagen-newsroom.com/en/the-new-id3-neo-world-premiere-20312
+  - https://www.volkswagen-newsroom.com/en/press-releases/world-premiere-of-the-id3-neo-new-name-new-design-new-interior-and-new-technologies-20320
+  - https://www.volkswagen-newsroom.com/en/at-a-glance-id3-neo-20328
+  - https://www.volkswagen.de/de/modelle/id3.html

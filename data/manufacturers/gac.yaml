@@ -1,0 +1,20 @@
+id: gac
+name: GAC
+official_name: Guangzhou Automobile Group Co., Ltd.
+country: CN
+founded_year: 2005
+website: https://www.gacgroup.com
+parent_company:
+description: >
+  GAC Group is a Chinese state-owned automaker. Its Aion brand sells
+  battery-electric models in Europe, including the Aion UT hatchback and
+  Aion V SUV, with Portuguese retail through GAC Portugal.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.gacgroup.com
+  - https://gac-portugal.pt/
+  - https://www.aion.pt
+  - https://en.wikipedia.org/wiki/GAC_Group

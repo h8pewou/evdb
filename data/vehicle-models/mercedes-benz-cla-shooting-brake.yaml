@@ -8,7 +8,7 @@ body_style: wagon
 category: electric-estate
 
 production:
-  start_year: 2025
+  start_year: 2026
   end_year: null
   generation: 1
   platform: MMA  # Mercedes Modular Architecture (800V)
@@ -25,7 +25,7 @@ dimensions:
 weight:
   curb_weight_kg: 2075
   gross_weight_kg: 2535
-  max_payload_kg: 535
+  max_payload_kg: 460
 
 seating:
   seats: 5
@@ -34,20 +34,20 @@ seating:
 
 cargo:
   trunk_volume_l: 455
-  trunk_seats_down_l: null
+  trunk_seats_down_l: 1290
   frunk_volume_l: 101
 
 towing:
   max_braked_kg: 1500
   max_unbraked_kg: 750
-  towbar_available: yes
-  tongue_weight_kg: 75
+  towbar_available: true
+  tongue_weight_kg: 80
 
 features:
   - "MBUX Superscreen (triple display across full width)"
   - "MB.OS operating system"
   - "800V electrical architecture"
-  - "Ultra-fast 353 kW DC charging"
+  - "Ultra-fast 320 kW DC charging"
   - "Heat pump standard"
   - "Plug & Charge (ISO 15118-2)"
   - "Battery preconditioning via navigation"
@@ -78,4 +78,7 @@ metadata:
     Unique selling point: one of the very few electric estates available in Europe,
     competing with Audi A6 Avant e-tron and potentially the BMW i5 Touring.
 
-sources: []
+sources:
+- url: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cla/174-178/341302/
+  title: ADAC CLA Shooting Brake 250+ elektrisch Progressive
+  accessed: "2026-12-25"

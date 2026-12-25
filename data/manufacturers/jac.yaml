@@ -1,0 +1,18 @@
+id: jac
+name: JAC Motors
+country: CN
+founded_year: 1964
+website: https://www.jac.com.cn
+parent_company: Anhui Jianghuai Automobile Group
+notes: >
+  JAC Motors is a Chinese vehicle manufacturer. The E30X is the European
+  export name of the Yiwei 3 battery-electric hatchback, sold in Germany
+  from October 2025.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://en.wikipedia.org/wiki/JAC_Yiwei_3
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jac-motors/e30x/
+  - https://en.wikipedia.org/wiki/JAC_Motors

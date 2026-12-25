@@ -1,0 +1,38 @@
+id: "bentley-torcal"
+name: "Torcal"
+manufacturer_id: "bentley"
+brand: "Bentley"
+body_style: "suv"
+segment: "J"
+production_start: "2027"
+production_end: null
+production_status: "announced"
+generation: 1
+platform: "PPE"
+dimensions:
+  length_mm: 5008
+  width_mm: 2025
+  width_with_mirrors_mm: 2198
+  height_mm: 1677
+  wheelbase_mm: 3023
+seating:
+  seats: 5
+  seating_configurations:
+    - 5
+cargo:
+  trunk_capacity_liters: 460
+  frunk_capacity_liters: 90
+towing:
+  max_towing_capacity_kg: 2700
+  max_trailer_weight_braked_kg: 2700
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: "https://www.bentleymotors.com"
+notes: "Bentley's first production battery-electric SUV, unveiled 23 September 2026 and listed by ADAC from June 2027. Dual-motor AWD on PPE, related to the Porsche Cayenne Electric. Variants: Torcal and Torcal S."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bentley/torcal/1generation/"
+    - "https://en.wikipedia.org/wiki/Bentley_Torcal"

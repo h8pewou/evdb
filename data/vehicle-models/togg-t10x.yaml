@@ -1,0 +1,36 @@
+id: togg-t10x
+name: T10X
+manufacturer_id: togg
+brand: TOGG
+body_style: suv
+segment: C
+production_start: "2023"
+production_end: null
+production_status: active
+generation: 1
+platform: null
+dimensions:
+  length_mm: 4599
+  width_mm: 1886
+  width_with_mirrors_mm: 2100
+  height_mm: 1676
+  wheelbase_mm: 2890
+  ground_clearance_mm: 192
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 441
+  total_cargo_liters: 1515
+website: https://www.togg.com.tr/t10x
+notes: >
+  TOGG T10X compact electric SUV. ADAC lists V1E 52.4 kWh RWD, V2 88.5 kWh
+  RWD and V2 4More 88.5 kWh AWD, with 180 kW DC CCS charging.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/togg/t10x/1generation/327806/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/togg/t10x/1generation/327808/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/togg/t10x/1generation/327807/
+  - https://en.wikipedia.org/wiki/Togg_T10X

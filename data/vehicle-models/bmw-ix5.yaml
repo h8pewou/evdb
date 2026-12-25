@@ -1,0 +1,39 @@
+id: "bmw-ix5"
+name: "iX5"
+manufacturer_id: "bmw-group"
+brand: "BMW"
+body_style: "suv"
+segment: "J"
+production_start: "2026-08"
+production_end: null
+production_status: "active"
+generation: 1
+platform: "CLAR"
+dimensions:
+  length_mm: 4994
+  width_mm: 2000
+  width_with_mirrors_mm: 2216
+  height_mm: 1748
+  wheelbase_mm: 3035
+seating:
+  seats: 5
+  seating_configurations:
+    - 5
+cargo:
+  trunk_capacity_liters: 655
+  frunk_capacity_liters: 53
+  total_cargo_liters: 1850
+towing:
+  max_towing_capacity_kg: 2700
+  max_trailer_weight_braked_kg: 2700
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix5/g65/"
+notes: "Battery-electric G65 X5. Dual-motor xDrive, 800 V architecture. European iX5 60 xDrive uses a 141.2 kWh usable NMC pack. Wikipedia lists 141 kWh for Europe and 144 kWh for North America."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix5/g65/"
+    - "https://en.wikipedia.org/wiki/BMW_X5"

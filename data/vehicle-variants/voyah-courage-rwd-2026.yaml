@@ -1,0 +1,29 @@
+id: voyah-courage-rwd-2026
+name: RWD
+model_id: voyah-courage
+model_year: 2026
+battery:
+  usable_kwh: 80
+  chemistry: LFP
+charging:
+  ac_max_kw: 11
+  ac_connector: Type2
+  dc_max_kw: 200
+  dc_connector: CCS2
+performance:
+  drive_type: RWD
+  total_power_kw: 215
+weight:
+  towing_capacity_braked_kg: 1700
+  trailer_hitch_available: true
+notes: >
+  Official Voyah Netherlands page: RWD Courage produces 292 pk
+  (about 215 kW) and shares the 80 kWh LFP pack, 11 kW AC and
+  200 kW DC charging. WLTP range is published as up to 476 km
+  without a separate RWD figure.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://voyah.nl/voyah-courage

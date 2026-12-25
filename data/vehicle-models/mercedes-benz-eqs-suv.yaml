@@ -41,7 +41,7 @@ cargo:
 towing:
   max_braked_kg: 1800  # Better than EQS sedan (750kg)
   max_unbraked_kg: 750
-  towbar_available: yes
+  towbar_available: true
   tongue_weight_kg: 80
 
 features:
@@ -141,9 +141,6 @@ notes: |
 sources:
 - url: https://www.mercedes-benz.de/passengercars/mercedes-benz-cars/models/eqs/suv-x296/explore/highlights.html
   title: Mercedes-Benz EQS SUV Official Page (Germany)
-  accessed: "2026-02-08"
-- url: https://www.euroncap.com/en/results/mercedes-benz/eqs-suv/46991
-  title: Euro NCAP Mercedes-Benz EQS SUV Safety Rating
   accessed: "2026-02-08"
 
 metadata:

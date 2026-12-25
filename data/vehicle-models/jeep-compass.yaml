@@ -1,0 +1,39 @@
+id: jeep-compass
+manufacturer_id: stellantis
+brand: Jeep
+name: Compass
+body_style: suv
+segment: J
+production_start: "2025"
+production_end: null
+production_status: active
+generation: 3
+platform: STLA Medium
+dimensions:
+  length_mm: 4548
+  width_mm: 1928
+  width_with_mirrors_mm: 2109
+  height_mm: 1658
+  wheelbase_mm: 2795
+  ground_clearance_mm: 200
+seating:
+  seats: 5
+  seating_configurations:
+    - 5
+cargo:
+  trunk_capacity_liters: 550
+  total_cargo_liters: 1561
+website: https://www.jeep.com/compass.html
+notes: >
+  Third-generation Jeep Compass, built in Melfi. Battery-electric versions use
+  73.7 kWh or 96 kWh packs. The 96 kWh 4xe nameplate is a dual-motor BEV, not
+  the 1.6 PHEV.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/345080/
+    - https://en.wikipedia.org/wiki/Jeep_Compass
+    - https://www.jeep.de/modelle/compass/elektro/technische-details

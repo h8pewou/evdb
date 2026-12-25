@@ -1,0 +1,31 @@
+id: leapmotor-b03x
+name: B03X
+manufacturer_id: leapmotor
+brand: Leapmotor
+body_style: crossover
+segment: B
+production_start: "2026"
+production_status: active
+generation: 1
+dimensions:
+  length_mm: 4270
+  width_mm: 1810
+  height_mm: 1635
+  wheelbase_mm: 2605
+  ground_clearance_mm: 175
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 510
+  total_cargo_liters: 1605
+website: https://www.leapmotor.net/models/b03x
+notes: >
+  Leapmotor B03X is a compact front-drive electric crossover. Official
+  site and November 2026 brochure list Pro (39.8 kWh) and ProMax (53.0 kWh).
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.leapmotor.net/models/b03x
+  - https://www.leapmotor.net/docs/default-source/b03x-documents/b03x_brochure_international_update_nov2026.pdf

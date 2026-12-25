@@ -1,0 +1,25 @@
+id: mg-s6-ev
+name: S6 EV
+manufacturer_id: saic-motor
+brand: MG
+body_style: suv
+segment: C
+production_start: "2026"
+production_status: active
+platform: MSP
+cargo:
+  trunk_capacity_liters: 674
+  frunk_capacity_liters: 124
+  total_cargo_liters: 1910
+website: https://www.mgmotor.de/model/mgs6-ev
+notes: >
+  MG S6 EV is a mid-size electric SUV, distinct from the existing MG S5 EV.
+  German and UK official pages list a 77 kWh pack, rear-drive 180 kW and
+  dual-motor 266 kW versions, and up to 530 km WLTP.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.mgmotor.de/model/mgs6-ev
+  - https://www.mg.co.uk/model/mgs6-ev

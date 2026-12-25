@@ -1,0 +1,59 @@
+id: ds-n7-e-tense-long-range-fwd-2026
+name: E-Tense Long Range FWD
+model_id: ds-n7
+model_year: 2026
+battery:
+  usable_kwh: 97.2
+  chemistry: NMC
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 734
+  wltp_city_km: 910
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 160
+  dc_connector: CCS2
+  time_20_to_80_min: 27
+performance:
+  drive_type: FWD
+  motors:
+    - position: front
+      type: permanent magnet
+      power_kw: 207
+      torque_nm: 343
+  total_power_kw: 207
+  total_torque_nm: 343
+  acceleration_0_100_sec: 7.8
+  top_speed_kmh: 190
+weight:
+  curb_weight_kg: 2138
+  gross_vehicle_weight_kg: 2700
+dimensions:
+  length_mm: 4660
+  width_mm: 1900
+  width_with_mirrors_mm: 2099
+  height_mm: 1625
+  wheelbase_mm: 2790
+  ground_clearance_mm: 170
+cargo:
+  trunk_capacity_liters: 560
+efficiency:
+  wltp_kwh_per_100km: 16.3
+bidirectional:
+  v2l: true
+notes: >
+  DS N°7 E-Tense Long Range FWD with the 97.2 kWh pack. Electrive lists up to
+  740 km WLTP and 160 kW DC. ADAC Pallas figure used here is 734 km. Optional
+  22 kW AC charging is available.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ds-automobiles/n7/1generation/351187/
+    - https://www.electrive.com/2026/08/13/ds-n7-review-strong-on-the-road-slow-at-the-charger/
+    - https://en.wikipedia.org/wiki/DS_No._7

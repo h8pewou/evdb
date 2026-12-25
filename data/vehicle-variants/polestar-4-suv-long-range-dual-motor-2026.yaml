@@ -1,0 +1,44 @@
+id: polestar-4-suv-long-range-dual-motor-2026
+name: SUV Long Range Dual Motor
+model_id: polestar-4
+model_year: 2026
+battery:
+  usable_kwh: 100.0
+  total_kwh: null
+  chemistry: null
+range:
+  wltp_km: 600
+charging:
+  ac_max_kw: 11
+  ac_connector: Type2
+  dc_max_kw: 200
+  dc_connector: CCS2
+  time_10_to_80_min: 30
+performance:
+  drive_type: AWD
+  total_power_kw: 400
+  total_torque_nm: 686
+  acceleration_0_100_sec: 3.9
+  top_speed_kmh: 200
+weight:
+  curb_weight_kg: 2375
+  towing_capacity_braked_kg: 2000
+efficiency:
+  wltp_kwh_per_100km: 19.0
+cargo:
+  trunk_capacity_liters: 530
+  trunk_max_liters: 1665
+notes: >
+  Polestar 4 SUV dual-motor AWD. Polestar lists the same 100 kWh 400 V
+  battery, 400 kW, 686 Nm, 3.9 s, 200 km/h, 600 km WLTP target,
+  19.0-21.6 kWh/100 km, 200 kW DC and 10-80% in 30 minutes. Stored on
+  the existing polestar-4 model because no separate SUV model file
+  exists.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.polestar.com/global/polestar-4-models/polestar-4-suv/
+  - https://www.polestar.com/global/polestar-4-models/polestar-4-suv/specifications/
+  - https://en.wikipedia.org/wiki/Polestar_4

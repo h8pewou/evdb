@@ -1,0 +1,64 @@
+id: toyota-c-hr-plus-77kwh-awd-2026
+name: 77 kWh AWD
+model_id: toyota-c-hr-plus
+model_year: 2026
+battery:
+  usable_kwh: 72.0
+  total_kwh: 77.0
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 507
+  wltp_city_km: 645
+charging:
+  ac_max_kw: 22
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 150
+  dc_connector: CCS2
+  time_10_to_80_min: 28
+performance:
+  drive_type: AWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 165
+    torque_nm: 268
+  - position: rear
+    type: permanent magnet
+    power_kw: 88
+    torque_nm: 70
+  total_power_kw: 252
+  total_torque_nm: 338
+  acceleration_0_100_sec: 5.2
+  top_speed_kmh: 180
+efficiency:
+  wltp_kwh_per_100km: 15.5
+weight:
+  curb_weight_kg: 2010
+  gross_vehicle_weight_kg: 2560
+  towing_capacity_braked_kg: 1500
+  towing_capacity_unbraked_kg: 750
+dimensions:
+  length_mm: 4520
+  width_mm: 1870
+  height_mm: 1595
+  wheelbase_mm: 2750
+  ground_clearance_mm: 184
+cargo:
+  trunk_capacity_liters: 416
+notes: >
+  Missing C-HR+ AWD version. ADAC Lounge AWD lists 77.0 kWh gross /
+  72.0 kWh net, 252 kW, 507 km WLTP, 15.5 kWh/100 km, 5.2 s 0-100 km/h,
+  11-22 kW AC and 150 kW DC. Existing catalog already has 57.7 kWh FWD
+  and 77 kWh FWD.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hrplus/1generation/347857/
+  - https://www.toyota.de/neuwagen/toyota-c-hr-plus
+  - https://www.toyota.co.uk/new-cars/c-hr-plus
+  - https://en.wikipedia.org/wiki/Toyota_C-HR%2B

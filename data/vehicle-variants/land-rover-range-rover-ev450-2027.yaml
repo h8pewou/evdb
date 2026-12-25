@@ -1,0 +1,61 @@
+id: "land-rover-range-rover-ev450-2027"
+name: "EV450"
+model_id: "land-rover-range-rover-electric"
+model_year: 2027
+battery:
+  usable_kwh: 118.5
+  total_kwh: 128.6
+  chemistry: "NMC"
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 596
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 325
+  dc_connector: "CCS2"
+  time_10_to_80_min: 22
+performance:
+  drive_type: "AWD"
+  motors:
+    - position: "front"
+      type: "permanent magnet"
+      power_kw: 158
+      torque_nm: 420
+    - position: "rear"
+      type: "permanent magnet"
+      power_kw: 173
+      torque_nm: 475
+  total_power_kw: 331
+  total_torque_nm: 677
+  acceleration_0_100_sec: 5.4
+  top_speed_kmh: 200
+dimensions:
+  length_mm: 5052
+  width_mm: 2047
+  width_with_mirrors_mm: 2209
+  height_mm: 1867
+  wheelbase_mm: 2997
+  turning_circle_m: 11.4
+cargo:
+  trunk_capacity_liters: 733
+  trunk_max_liters: 1756
+weight:
+  curb_weight_kg: 2810
+  gross_vehicle_weight_kg: 3480
+  payload_kg: 670
+  towing_capacity_braked_kg: 2500
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+efficiency:
+  wltp_kwh_per_100km: 22.5
+notes: "ADAC figures for Range Rover EV450 SE from January 2027. Optional 22 kW AC charging."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover/v/352632/"

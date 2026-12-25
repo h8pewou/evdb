@@ -1,0 +1,73 @@
+id: hyundai-ioniq-3-long-range-61-kwh-2026
+name: Long Range 61 kWh
+model_id: hyundai-ioniq-3
+model_year: 2026
+battery:
+  usable_kwh: 58.0
+  total_kwh: 61.0
+  chemistry: NMC
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 497
+  wltp_city_km: 687
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 110
+  dc_connector: CCS2
+  time_10_to_80_min: 30
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.6
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 99
+    torque_nm: 250
+  total_power_kw: 99
+  total_torque_nm: 250
+  acceleration_0_100_sec: 9.5
+  top_speed_kmh: 170
+efficiency:
+  wltp_kwh_per_100km: 13.7
+weight:
+  curb_weight_kg: 1630
+  gross_vehicle_weight_kg: 2095
+  payload_kg: 465
+  towing_capacity_braked_kg: 750
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4155
+  width_mm: 1800
+  width_with_mirrors_mm: 2100
+  height_mm: 1505
+  wheelbase_mm: 2680
+  ground_clearance_mm: 146
+cargo:
+  trunk_capacity_liters: 441
+  trunk_max_liters: 1213
+notes: >
+  Ioniq 3 Long Range with the 61 kWh gross NMC pack. GoingElectric lists
+  58 kWh usable. Hyundai Germany lists Select at 99 kW / 135 PS,
+  13.7 kWh/100 km and 497 km WLTP on 16-inch wheels. N Line / N Line Evo
+  drop to about 434-456 km depending on wheel size. ADAC records 61.0 kWh
+  gross, 110 kW DC and 10-80% in 30 minutes. Optional 22 kW AC charging
+  is available.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.hyundai.com/de/de/modelle/ioniq-3.html
+  - https://www.hyundai.com/de/de/modelle/ioniq-3/technische-daten-und-downloads.html
+  - https://www.hyundai.com/de/de/modelle/ioniq-3/reichweite-und-laden.html
+  - https://www.hyundai.com/uk/en/models/ioniq3.html
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-3/1generation/350804/
+  - https://en.wikipedia.org/wiki/Hyundai_Ioniq_3
+  - https://www.goingelectric.de/elektroautos/hyundai/ioniq-3/

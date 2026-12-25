@@ -1,0 +1,74 @@
+id: kia-ev2-standard-range-42-2-kwh-2026
+name: Standard Range 42.2 kWh
+model_id: kia-ev2
+model_year: 2026
+battery:
+  usable_kwh: 41.0
+  total_kwh: 42.2
+  chemistry: LFP
+  warranty_years: 7
+  warranty_km: 150000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 317
+  wltp_city_km: 435
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 118
+  dc_connector: CCS2
+  time_10_to_80_min: 29
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 108
+    torque_nm: 250
+  total_power_kw: 108
+  total_torque_nm: 250
+  acceleration_0_100_sec: 8.7
+  top_speed_kmh: 161
+efficiency:
+  wltp_kwh_per_100km: 15.1
+weight:
+  curb_weight_kg: 1615
+  gross_vehicle_weight_kg: 1910
+  towing_capacity_braked_kg: 750
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4060
+  width_mm: 1800
+  width_with_mirrors_mm: 2060
+  height_mm: 1575
+  wheelbase_mm: 2565
+  ground_clearance_mm: 146
+  turning_circle_m: 10.0
+cargo:
+  trunk_capacity_liters: 403
+  trunk_max_liters: 1201
+features:
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Kia EV2 Standard Range 42.2 kWh gross LFP, front-wheel drive.
+  GoingElectric lists 41 kWh usable. Kia Germany and ADAC list up to
+  317 km WLTP; Kia UK First Edition is 195 miles (314 km) combined.
+  ADAC Light lists 108 kW, 250 Nm, 8.7 s and 1,615 kg kerb weight.
+  Kia UK lists 107.8 kW. DC 10-80% is 29 minutes at 118 kW. Standard AC
+  is 11 kW; Kia Germany offers optional 22 kW AC. ADAC Light is a 4-seat
+  car with a 403 L boot and a 10.0 m turning circle. HV battery warranty
+  is 7 years or 150,000 km.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.kia.com/uk/new-cars/ev2/specification/
+  - https://www.kia.com/de/modelle/ev2/entdecken/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ev2/1generation/348213/
+  - https://en.wikipedia.org/wiki/Kia_EV2
+  - https://www.goingelectric.de/elektroautos/kia/ev2/
+  - https://evkx.net/models/kia/ev2/ev2_standard_range/

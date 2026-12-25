@@ -1,0 +1,52 @@
+id: "lexus-es-350e-2026"
+name: "ES 350e"
+model_id: "lexus-es"
+model_year: 2026
+battery:
+  usable_kwh: 72
+  total_kwh: 77
+  chemistry: "NMC"
+  manufacturer: "CATL"
+range:
+  wltp_km: 581
+  wltp_city_km: 735
+charging:
+  ac_max_kw: 22
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 150
+  dc_connector: "CCS2"
+  time_10_to_80_min: 28
+performance:
+  drive_type: "FWD"
+  motors:
+    - position: "front"
+      type: "permanent magnet"
+      power_kw: 167
+      torque_nm: 269
+  total_power_kw: 165
+  total_torque_nm: 287
+  acceleration_0_100_sec: 8
+  top_speed_kmh: 160
+dimensions:
+  length_mm: 5140
+  width_mm: 1920
+  width_with_mirrors_mm: 2132
+  height_mm: 1560
+  wheelbase_mm: 2950
+cargo:
+  trunk_capacity_liters: 517
+weight:
+  curb_weight_kg: 2225
+  gross_vehicle_weight_kg: 2695
+  payload_kg: 470
+efficiency:
+  wltp_kwh_per_100km: 14.6
+notes: "ADAC figures for ES 350e Comfort from September 2026. ADAC lists system output 165 kW / 287 Nm and front-motor output 167 kW / 269 Nm. ADAC lists AC 22 kW and DC 150 kW; European Type 2 / CCS2 connectors are stored for the EU catalog. Wikipedia China table lists a 68.5 kWh CATL pack and 105 kW charging, which appears to be a different market specification."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz2/351330/"
+    - "https://en.wikipedia.org/wiki/Lexus_ES"

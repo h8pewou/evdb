@@ -1,0 +1,19 @@
+id: voyah-courage
+name: Courage
+manufacturer_id: dongfeng
+brand: Voyah
+body_style: suv
+segment: J
+production_status: active
+website: https://voyah.nl/voyah-courage
+notes: >
+  Voyah Courage is sold in the Netherlands as a battery-electric SUV with
+  RWD or AWD and an 80 kWh LFP pack. Official Dutch pages publish DC
+  charging up to 200 kW and WLTP range up to 476 km.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://voyah.nl/voyah-courage
+  - https://voyah.nl/

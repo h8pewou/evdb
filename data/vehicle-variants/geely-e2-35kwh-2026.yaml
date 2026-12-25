@@ -1,0 +1,48 @@
+id: geely-e2-35kwh-2026
+name: 35.35 kWh Pro
+model_id: geely-e2
+model_year: 2026
+battery:
+  usable_kwh: 35.35
+  chemistry: LFP
+range:
+  wltp_km: 252
+charging:
+  ac_connector: Type2
+  dc_max_kw: 60
+  dc_connector: CCS2
+  time_10_to_80_min: 26
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 60
+    torque_nm: 150
+  total_power_kw: 60
+  total_torque_nm: 150
+  acceleration_0_100_sec: 14.2
+  top_speed_kmh: 130
+weight:
+  curb_weight_kg: 1290
+dimensions:
+  length_mm: 4135
+  width_mm: 1805
+  height_mm: 1580
+  wheelbase_mm: 2645
+cargo:
+  trunk_capacity_liters: 375
+  trunk_max_liters: 1320
+efficiency:
+  wltp_kwh_per_100km: 15.9
+notes: >
+  Official Geely Auto Europe specification sheet: Pro trim, 35.35 kWh
+  LFP, 60 kW rear motor, 252 km WLTP, DC peak 60 kW, 10-80% in 26 min.
+  Sheet publishes battery capacity without a separate usable/gross split.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.datocms-assets.com/185491/1786345216-geely-e2-specification-sheet.png
+  - https://www.geelyauto.eu/models/geely-e2

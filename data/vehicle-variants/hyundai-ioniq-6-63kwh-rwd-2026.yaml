@@ -1,0 +1,48 @@
+id: hyundai-ioniq-6-63kwh-rwd-2026
+name: 63 kWh RWD
+model_id: hyundai-ioniq-6
+model_year: 2026
+battery:
+  usable_kwh: 60.0
+  total_kwh: 63.0
+  chemistry: NMC
+  cell_type: pouch
+  warranty_years: 8
+  warranty_km: 160000
+range:
+  wltp_km: 521
+charging:
+  ac_max_kw: 11
+  ac_connector: Type2
+  dc_connector: CCS2
+  time_10_to_80_min: 18
+performance:
+  drive_type: RWD
+  total_power_kw: 125
+  total_torque_nm: 350
+  acceleration_0_100_sec: 8.3
+  top_speed_kmh: 185
+efficiency:
+  wltp_kwh_per_100km: 13.4
+dimensions:
+  length_mm: 4925
+  width_mm: 1880
+  height_mm: 1495
+  wheelbase_mm: 2950
+notes: >
+  Facelift Ioniq 6 Standard Range RWD with the 63 kWh battery. Hyundai
+  Germany lists 125 kW (170 PS), 13.4 kWh/100 km and up to 521 km WLTP.
+  Wikipedia lists 125 kW, 350 Nm and 8.3 s. Hyundai states 10-80% in
+  about 18 minutes on a high-power DC charger; a separate peak DC kW
+  figure for the 63 kWh pack was not published on the pages retrieved.
+  The catalog already has the 84 kWh RWD and AWD 2026 cars.
+  GoingElectric lists 60 kWh usable and 63 kWh gross.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.hyundai.com/de/de/modelle/ioniq-6.html
+  - https://www.hyundai.news/eu/models/electrified/ioniq-6/press-kit/the-new-hyundai-ioniq-6.html
+  - https://en.wikipedia.org/wiki/Hyundai_Ioniq_6
+  - https://www.goingelectric.de/elektroautos/hyundai-ioniq-6-63-kwh/

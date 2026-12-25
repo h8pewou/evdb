@@ -1,0 +1,65 @@
+id: subaru-e-outback-awd-2026
+name: 75 AWD
+model_id: subaru-e-outback
+model_year: 2026
+battery:
+  usable_kwh: 71.0
+  total_kwh: 74.7
+  warranty_years: 8
+  warranty_km: 160000
+range:
+  wltp_km: 526
+  wltp_city_km: 714
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 150
+  dc_connector: CCS2
+performance:
+  drive_type: AWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 167
+    torque_nm: 268
+  - position: rear
+    type: permanent magnet
+    power_kw: 167
+    torque_nm: 268
+  total_power_kw: 280
+  acceleration_0_100_sec: 4.5
+  top_speed_kmh: 180
+efficiency:
+  wltp_kwh_per_100km: 15.3
+weight:
+  curb_weight_kg: 2006
+  gross_vehicle_weight_kg: 2560
+  towing_capacity_braked_kg: 1500
+  towing_capacity_unbraked_kg: 750
+dimensions:
+  length_mm: 4845
+  width_mm: 1860
+  width_with_mirrors_mm: 2118
+  height_mm: 1675
+  wheelbase_mm: 2850
+  ground_clearance_mm: 211
+  turning_circle_m: 12.2
+cargo:
+  trunk_capacity_liters: 609
+  trunk_max_liters: 1694
+notes: >
+  Subaru Germany E-Outback 75 AWD Trend: 280 kW, two 167 kW / 268 Nm axle
+  motors, 526 km WLTP, 15.3 kWh/100 km, 4.5 s 0-100 km/h, 180 km/h.
+  Battery capacity is listed as 74.7 kWh. Usable 71 kWh follows Toyota
+  bZ4X Touring net capacity for the related pack. Trend has 11 kW AC;
+  Active, Comfort and Platinum have 22 kW AC. Platinum WLTP is 477 km.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.subaru.de/hubfs/MY27_E-OBK_webPTA.pdf
+  - https://www.subaru.de/modelle/e-outback
+  - https://www.toyota.de/neuwagen/bz4x-touring
+  - https://www.toyota.co.uk/new-cars/bz4x-touring/specifications

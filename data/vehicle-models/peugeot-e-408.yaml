@@ -1,0 +1,36 @@
+id: peugeot-e-408
+manufacturer_id: stellantis
+brand: Peugeot
+name: e-408
+body_style: crossover
+segment: C
+production_start: "2026"
+production_end: null
+production_status: active
+generation: 1
+platform: EMP2
+dimensions:
+  length_mm: 4687
+  width_mm: 1848
+  width_with_mirrors_mm: 2062
+  height_mm: 1486
+  wheelbase_mm: 2787
+seating:
+  seats: 5
+  seating_configurations:
+    - 5
+cargo:
+  trunk_capacity_liters: 468
+  total_cargo_liters: 1542
+website: https://www.peugeot.com/
+notes: >
+  Battery-electric Peugeot 408 fastback introduced with the 2026 facelift.
+  ADAC lists a 58.0 kWh net / 61.0 kWh gross pack and 157 kW front motor.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/408/1generation-facelift/353228/
+    - https://en.wikipedia.org/wiki/Peugeot_408_(crossover)
+    - https://www.peugeot.co.uk/models/new-peugeot-408/electric.html

@@ -1,0 +1,32 @@
+id: leapmotor-b03
+name: B03
+manufacturer_id: leapmotor
+brand: Leapmotor
+body_style: hatchback
+segment: B
+production_start: "2026"
+production_status: active
+generation: 1
+dimensions:
+  length_mm: 4175
+  width_mm: 1790
+  height_mm: 1550
+  wheelbase_mm: 2605
+  ground_clearance_mm: 145
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 405
+  total_cargo_liters: 1305
+website: https://www.leapmotor.net/models/b03
+notes: >
+  Leapmotor B03 is a compact front-drive electric hatchback sold in Europe.
+  Official site and international brochure list Pro (39.8 kWh) and ProMax
+  (53 kWh). GoingElectric lists both packs as gross capacity.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.leapmotor.net/models/b03
+  - https://www.leapmotor.net/docs/default-source/b03-documents/leapmotor_b03-_brochure_international.pdf

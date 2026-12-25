@@ -1,0 +1,48 @@
+id: skoda-epiq
+name: Epiq
+manufacturer_id: skoda
+brand: "Škoda"
+body_style: crossover
+segment: B
+production_start: "2026-06"
+production_end: null
+production_status: active
+generation: 1
+platform: MEB+
+dimensions:
+  length_mm: 4171
+  width_mm: 1798
+  height_mm: 1581
+  wheelbase_mm: 2601
+  ground_clearance_mm: 157
+seating:
+  seats: 5
+  seating_configurations:
+  - 5
+cargo:
+  trunk_capacity_liters: 475
+  frunk_capacity_liters: 25
+  total_cargo_liters: 1345
+towing:
+  max_towing_capacity_kg: 1200
+  max_trailer_weight_braked_kg: 1200
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: https://www.skoda-storyboard.com/en/skoda-model/epiq/
+image_url: null
+notes: |
+  Skoda's smallest electric SUV, built in Pamplona from June 2026 on the
+  MEB+ platform shared with the ID. Polo, ID. Cross and Cupra Raval.
+  Front-motor, front-wheel-drive layout with APP290 motor. Three
+  powertrains: Epiq 35 and Epiq 40 share the 37 kWh LFP battery, while
+  Epiq 55 uses the 52 kWh NMC battery. Bidirectional charging supports
+  V2L and V2H with a compatible wallbox.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+  - https://www.skoda-storyboard.com/en/skoda-model/epiq/
+  - https://www.skoda-storyboard.com/en/press-kits/skoda-epiq-press-kit-2/battery-and-powertrain-variants-front-wheel-drive-architectureand-efficient-electric-performance/
+  - https://cdn.skoda-storyboard.com/2026/08/TD_Skoda_Epiq_en_69592937.pdf
+  - https://en.wikipedia.org/wiki/%C5%A0koda_Epiq

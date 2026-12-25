@@ -1,0 +1,75 @@
+id: kia-pv5-passenger-7-seat-51-5-kwh-2026
+name: Passenger 51.5 kWh 7-seat
+model_id: kia-pv5-passenger
+model_year: 2026
+battery:
+  usable_kwh: 48.0
+  total_kwh: 51.5
+  chemistry: NCM
+  manufacturer: CATL
+  warranty_years: 7
+  warranty_km: 150000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 290
+charging:
+  ac_max_kw: 10.5
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 150
+  dc_connector: CCS2
+  time_10_to_80_min: 30
+bidirectional:
+  v2l: true
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 89
+    torque_nm: 250
+  total_power_kw: 89
+  total_torque_nm: 250
+  acceleration_0_100_sec: 12.8
+  top_speed_kmh: 135
+efficiency:
+  wltp_kwh_per_100km: 19.5
+weight:
+  curb_weight_kg: 2145
+  gross_vehicle_weight_kg: 2750
+  payload_kg: 605
+  towing_capacity_braked_kg: 750
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4695
+  width_mm: 1895
+  width_with_mirrors_mm: 2255
+  height_mm: 1899
+  wheelbase_mm: 2995
+  ground_clearance_mm: 143
+  turning_circle_m: 11.0
+cargo:
+  trunk_capacity_liters: 350
+  trunk_max_liters: 3430
+  roof_load_kg: 100
+features:
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Kia PV5 Passenger 7-seat with the 51.5 kWh gross pack. EVKX lists
+  48 kWh usable. Kia Germany lists
+  290 km WLTP and 19.5 kWh/100 km for 6- and 7-seat cars, versus
+  295 km for the 5-seat. ADAC Essential 7-seat lists 2,145 kg kerb
+  weight, 2,750 kg GVW and 350 L boot. Same 89 kW motor and 150 kW
+  DC charging as the 5-seat 51.5 kWh car. The 6-seat layout shares
+  this published WLTP range.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.kia.com/de/modelle/pv5-passenger/entdecken/
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/pv5/1generation/351707/
+  - https://en.wikipedia.org/wiki/Kia_PV5
+  - https://evkx.net/models/kia/pv5/pv5_passenger_standard_range/specifications/

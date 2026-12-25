@@ -1,0 +1,64 @@
+id: volkswagen-id-cross-52-kwh-155-kw-2026
+name: 52 kWh 155 kW
+model_id: volkswagen-id-cross
+model_year: 2026
+battery:
+  usable_kwh: 52.0
+  chemistry: NMC
+range:
+  wltp_km: 429
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 105
+  dc_connector: CCS2
+  time_10_to_80_min: 24
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.6
+  v2h: false
+  v2g: false
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 155
+    torque_nm: 290
+  total_power_kw: 155
+  total_torque_nm: 290
+  top_speed_kmh: 160
+efficiency:
+  wltp_kwh_per_100km: 14.2
+weight:
+  curb_weight_kg: 1548
+  towing_capacity_braked_kg: 1200
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4153
+  width_mm: 1794
+  height_mm: 1581
+  wheelbase_mm: 2601
+  ground_clearance_mm: 140
+cargo:
+  trunk_capacity_liters: 475
+  frunk_capacity_liters: 25
+features:
+  autopilot_level: 2
+notes: >
+  Long-range ID. Cross with the 52 kWh NMC pack and 155 kW motor.
+  Volkswagen.de lists up to 429 km WLTP for the Style with 52 kWh net
+  and combined consumption of 16.9-14.2 kWh/100 km. DC charging is up
+  to 105 kW and 10-80% in about 24 minutes. Top speed 160 km/h.
+  Minimum kerb weight from 1,548 kg. Braked towing up to 1,200 kg.
+  Official 0-100 km/h time was not published in the sources used here.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.volkswagen.de/de/modelle/id-cross.html
+  - https://www.volkswagen-newsroom.com/en/the-all-new-id-cross-world-premiere-20518/the-drive-system-20522
+  - https://www.volkswagen-newsroom.com/en/at-a-glance-id-cross-20525
+  - https://en.wikipedia.org/wiki/Volkswagen_ID._Cross

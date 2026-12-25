@@ -1,0 +1,58 @@
+id: "mercedes-amg-gt-4-door-53-4matic-2026"
+name: "GT 53 4MATIC+"
+model_id: "mercedes-amg-gt-4-door"
+model_year: 2026
+battery:
+  usable_kwh: 106
+  chemistry: "NMCA"
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 794
+  wltp_city_km: 876
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 350
+  dc_connector: "CCS2"
+  time_10_to_80_min: 16
+performance:
+  drive_type: "AWD"
+  motors:
+    - position: "front"
+      type: "permanent magnet"
+      power_kw: 130
+      torque_nm: 300
+    - position: "rear"
+      type: "permanent magnet"
+      power_kw: 270
+      torque_nm: 500
+  total_power_kw: 400
+  total_torque_nm: 800
+  acceleration_0_100_sec: 3.9
+  top_speed_kmh: 230
+dimensions:
+  length_mm: 5093
+  width_mm: 1958
+  width_with_mirrors_mm: 2154
+  height_mm: 1417
+  wheelbase_mm: 3040
+  turning_circle_m: 13
+cargo:
+  trunk_capacity_liters: 400
+  frunk_capacity_liters: 41
+weight:
+  curb_weight_kg: 2450
+  gross_vehicle_weight_kg: 2995
+  payload_kg: 545
+efficiency:
+  wltp_kwh_per_100km: 15.9
+notes: "ADAC figures for AMG GT 4-Door Coupe 53 4MATIC+ from August 2026. Standard DC peak is 350 kW with 10-80% in 16 min. Optional 600 kW DC charging cuts 10-80% to 11 min."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/amg-gt-4-tuerer-coupe/590/352081/"

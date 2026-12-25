@@ -1,0 +1,59 @@
+id: "mercedes-benz-gla-250-plus-2026"
+name: "GLA 250+"
+model_id: "mercedes-benz-gla"
+model_year: 2026
+battery:
+  usable_kwh: 85
+  chemistry: "NMC"
+  warranty_years: 6
+  warranty_km: 100000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 655
+  wltp_city_km: 822
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 320
+  dc_connector: "CCS2"
+  time_10_to_80_min: 22
+performance:
+  drive_type: "RWD"
+  motors:
+    - position: "rear"
+      type: "permanent magnet"
+      power_kw: 200
+      torque_nm: 335
+  total_power_kw: 200
+  total_torque_nm: 335
+  acceleration_0_100_sec: 7.3
+  top_speed_kmh: 210
+dimensions:
+  length_mm: 4565
+  width_mm: 1873
+  width_with_mirrors_mm: 2052
+  height_mm: 1604
+  wheelbase_mm: 2790
+  turning_circle_m: 11.5
+cargo:
+  trunk_capacity_liters: 410
+  trunk_max_liters: 1400
+  frunk_capacity_liters: 107
+weight:
+  curb_weight_kg: 2155
+  gross_vehicle_weight_kg: 2635
+  payload_kg: 480
+  towing_capacity_braked_kg: 1500
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+efficiency:
+  wltp_kwh_per_100km: 15.1
+notes: "ADAC figures for GLA 250+ elektrisch Style from November 2026. Optional 22 kW AC charging."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/244-248/352036/"
+    - "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"

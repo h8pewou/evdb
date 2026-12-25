@@ -1,0 +1,57 @@
+id: togg-t10x-4more-awd-2026
+name: 4More AWD
+model_id: togg-t10x
+model_year: 2026
+battery:
+  usable_kwh: 85.0
+  total_kwh: 88.5
+  chemistry: NCM
+range:
+  wltp_km: 468
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 180
+  dc_connector: CCS2
+  time_20_to_80_min: 33
+performance:
+  drive_type: AWD
+  motors:
+  - position: front
+    type: null
+    power_kw: 160
+    torque_nm: 350
+  - position: rear
+    type: null
+    power_kw: 160
+    torque_nm: 350
+  total_power_kw: 320
+  total_torque_nm: 700
+  acceleration_0_100_sec: 4.8
+  top_speed_kmh: 185
+efficiency:
+  wltp_kwh_per_100km: 22.3
+weight:
+  curb_weight_kg: 2208
+  gross_vehicle_weight_kg: 2743
+dimensions:
+  length_mm: 4599
+  width_mm: 1886
+  width_with_mirrors_mm: 2100
+  height_mm: 1676
+  wheelbase_mm: 2890
+  ground_clearance_mm: 184
+cargo:
+  trunk_capacity_liters: 441
+  trunk_max_liters: 1515
+notes: >
+  ADAC Togg T10X V2 4More: 88.5 kWh gross, 320 kW AWD, 700 Nm,
+  468 km WLTP, 22.3 kWh/100 km, 4.8 s 0-100 km/h, 180 kW DC.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/togg/t10x/1generation/327807/
+  - https://en.wikipedia.org/wiki/Togg_T10X

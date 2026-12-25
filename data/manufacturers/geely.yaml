@@ -1,0 +1,21 @@
+id: geely
+name: Geely
+official_name: Zhejiang Geely Holding Group Co., Ltd.
+country: CN
+founded_year: 1997
+website: https://www.geelyauto.eu
+parent_company:
+description: >
+  Geely Auto is a Chinese passenger-car manufacturer and the core brand of
+  Zhejiang Geely Holding. In Europe the brand sells battery-electric models
+  including the E2/EX2 hatchback and E5/EX5 SUV through Geely Auto Europe
+  and national importers. German E5 trims are Pro, Pro+ and Max+.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.geelyauto.eu
+  - https://www.geely.de
+  - https://www.geelyauto.co.uk
+  - https://www.geely.com

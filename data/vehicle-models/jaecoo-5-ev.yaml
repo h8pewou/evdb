@@ -1,0 +1,30 @@
+id: jaecoo-5-ev
+name: 5 EV
+manufacturer_id: jaecoo
+brand: JAECOO
+body_style: suv
+segment: C
+production_status: active
+dimensions:
+  length_mm: 4380
+  width_mm: 1860
+  height_mm: 1650
+  wheelbase_mm: 2620
+  ground_clearance_mm: 166
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 384
+  total_cargo_liters: 1284
+website: https://www.omodajaecoo-auto.de/modelle/jaecoo-5
+notes: >
+  JAECOO 5 EV is the battery-electric version of the JAECOO 5 compact SUV
+  sold in Germany. Official technical data lists a 61 kWh LFP pack,
+  155 kW front motor, 402 km WLTP and CCS2 / Type 2 charging.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.omodajaecoo-auto.de/modelle/jaecoo-5
+  - https://www.omodajaecoo-auto.de/modelle/jaecoo-5/ev-technische-daten

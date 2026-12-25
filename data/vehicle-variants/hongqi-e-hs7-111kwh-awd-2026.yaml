@@ -1,0 +1,53 @@
+id: hongqi-e-hs7-111kwh-awd-2026
+name: Exclusive 111 kWh AWD
+model_id: hongqi-e-hs7
+model_year: 2026
+battery:
+  usable_kwh: 103.5
+  total_kwh: 111
+  chemistry: NMC
+range:
+  wltp_km: 540
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 250
+  dc_connector: CCS2
+  time_10_to_80_min: 20
+performance:
+  drive_type: AWD
+  motors:
+  - position: front
+    power_kw: 202
+  - position: rear
+    power_kw: 253
+  total_power_kw: 455
+  total_torque_nm: 756
+  acceleration_0_100_sec: 3.9
+weight:
+  towing_capacity_braked_kg: 1500
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4925
+  width_mm: 1950
+  height_mm: 1680
+  wheelbase_mm: 3000
+features:
+  air_suspension: true
+notes: >
+  Official Hongqi Norway EHS7 pages: Exclusive 4WD, 111 kWh gross
+  ternary battery, 540 km WLTP, air suspension and rear-axle steering,
+  3.9 s 0-100 km/h. Same published 11 kW AC and 250 kW DC charging as
+  Premium. EVKX lists 103.5 kWh usable.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://hongqi.no/biler/ehs7/
+  - https://hongqi.no/biler/ehs7/batteri
+  - https://hongqi.no/biler/ehs7/kjoreopplevelsen
+  - https://www.euroncap.com/en/results/hongqi/ehs7/58093
+  - https://en.wikipedia.org/wiki/Hongqi_EHS7
+  - https://evkx.net/models/hongqi/ehs7/ehs7_awd_pro/specifications/

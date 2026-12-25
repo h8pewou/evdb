@@ -1,0 +1,42 @@
+id: subaru-e-outback
+name: E-Outback
+manufacturer_id: subaru
+brand: Subaru
+body_style: wagon
+segment: D
+production_start: "2026"
+production_end: null
+production_status: active
+generation: 1
+platform: null
+dimensions:
+  length_mm: 4845
+  width_mm: 1860
+  width_with_mirrors_mm: 2118
+  height_mm: 1675
+  wheelbase_mm: 2850
+  ground_clearance_mm: 211
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 609
+  total_cargo_liters: 1694
+towing:
+  max_trailer_weight_braked_kg: 1500
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: https://www.subaru.de/modelle/e-outback
+notes: >
+  Subaru E-Outback is the European electric Outback-style wagon. The
+  September 2026 German price list names the powertrain 75 AWD, with two
+  167 kW motors, 280 kW system output, 74.7 kWh battery, 150 kW DC CCS2
+  and up to 526 km WLTP. Related to the Toyota bZ4X Touring, which Toyota
+  lists at 74.7 kWh gross and 71 kWh net.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.subaru.de/modelle/e-outback
+  - https://www.subaru.de/hubfs/MY27_E-OBK_webPTA.pdf
+  - https://www.toyota.de/neuwagen/bz4x-touring

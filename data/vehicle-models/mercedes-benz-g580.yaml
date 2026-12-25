@@ -40,7 +40,7 @@ cargo:
 towing:
   max_braked_kg: 2000  # 2,000 kg braked
   max_unbraked_kg: 750
-  towbar_available: yes
+  towbar_available: true
   tongue_weight_kg: 100
 
 features:
@@ -115,12 +115,12 @@ notes: |
   - No direct BEV competitor exists in this segment
 
 sources:
-- url: https://www.mercedes-benz.de/passengercars/models/suv/g-class/electric/overview.html
-  title: Mercedes-Benz G 580 Official Page (Germany)
-  accessed: "2026-02-09"
-- url: https://www.mercedes-benz.com/en/vehicles/passenger-cars/g-class/the-new-g-580-with-eq-technology/
-  title: Mercedes-Benz G 580 Global Overview
-  accessed: "2026-02-09"
+- url: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/g-klasse/465/350506/
+  title: ADAC Mercedes-Benz G 580 EQ
+  accessed: "2026-12-25"
+- url: https://de.wikipedia.org/wiki/Mercedes-Benz_G-Klasse
+  title: Wikipedia Mercedes-Benz G-Klasse
+  accessed: "2026-12-25"
 
 metadata:
   data_quality: unverified

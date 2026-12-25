@@ -1,0 +1,39 @@
+id: "mercedes-benz-c-class-electric"
+name: "C-Class Electric"
+manufacturer_id: "mercedes-benz"
+brand: "Mercedes-Benz"
+body_style: "sedan"
+segment: "D"
+production_start: "2026-07"
+production_end: null
+production_status: "active"
+generation: 1
+platform: "MB.EA"
+dimensions:
+  length_mm: 4883
+  width_mm: 1892
+  width_with_mirrors_mm: 2066
+  height_mm: 1503
+  wheelbase_mm: 2962
+seating:
+  seats: 5
+  seating_configurations:
+    - 5
+cargo:
+  trunk_capacity_liters: 470
+  frunk_capacity_liters: 101
+towing:
+  max_towing_capacity_kg: 1800
+  max_trailer_weight_braked_kg: 1800
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/"
+notes: "W520 battery-electric C-Class on MB.EA with 800 V architecture. Built in Kecskemet. European launch variants include C 200, C 300 4MATIC, C 400 4MATIC and later C 53 AMG 4MATIC. ADAC lists a 101 L frunk; Wikipedia lists 107 L."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/"
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/352847/"
+    - "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"

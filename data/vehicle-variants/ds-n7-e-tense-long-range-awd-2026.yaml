@@ -1,0 +1,51 @@
+id: ds-n7-e-tense-long-range-awd-2026
+name: E-Tense Long Range AWD
+model_id: ds-n7
+model_year: 2026
+battery:
+  usable_kwh: 97.2
+  chemistry: NMC
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 675
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 160
+  dc_connector: CCS2
+  time_20_to_80_min: 27
+performance:
+  drive_type: AWD
+  total_power_kw: 276
+  total_torque_nm: 509
+  acceleration_0_100_sec: 5.4
+  top_speed_kmh: 190
+weight:
+  curb_weight_kg: 2252
+  gross_vehicle_weight_kg: 2770
+dimensions:
+  length_mm: 4660
+  width_mm: 1900
+  width_with_mirrors_mm: 2099
+  height_mm: 1625
+  wheelbase_mm: 2790
+  ground_clearance_mm: 170
+cargo:
+  trunk_capacity_liters: 515
+efficiency:
+  wltp_kwh_per_100km: 17.0
+bidirectional:
+  v2l: true
+notes: >
+  DS N°7 E-Tense Long Range AWD with the 97.2 kWh pack and dual motors.
+  Optional 22 kW AC charging is available.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ds-automobiles/n7/1generation/351190/
+    - https://en.wikipedia.org/wiki/DS_No._7

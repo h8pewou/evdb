@@ -1,0 +1,66 @@
+id: audi-a2-e-tron-79-kwh-170-kw-2026
+name: 79 kWh 170 kW
+model_id: audi-a2-e-tron
+model_year: 2026
+battery:
+  usable_kwh: 79.0
+  total_kwh: 84.0
+  chemistry: NMC
+range:
+  wltp_km: 646
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 183
+  dc_connector: CCS2
+  time_10_to_80_min: 29
+bidirectional:
+  v2l: true
+  v2h: true
+  v2g: false
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 170
+    torque_nm: 350
+  total_power_kw: 170
+  total_torque_nm: 350
+  acceleration_0_100_sec: 7.0
+  top_speed_kmh: 160
+efficiency:
+  wltp_kwh_per_100km: 13.9
+weight:
+  curb_weight_kg: 1910
+  gross_vehicle_weight_kg: 2460
+  towing_capacity_braked_kg: 1600
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4324
+  width_mm: 1789
+  width_with_mirrors_mm: 2039
+  height_mm: 1548
+  wheelbase_mm: 2770
+  turning_circle_m: 10.9
+cargo:
+  trunk_capacity_liters: 396
+  trunk_max_liters: 1336
+  roof_load_kg: 75
+features:
+  autopilot_level: 2
+notes: >
+  Long-range Audi A2 e-tron 170 kW with the 84/79 kWh NMC pack. Official
+  data sheet: 580-646 km WLTP, 15.7-13.9 kWh/100 km, 7.0 s 0-100 km/h,
+  160 km/h, 183 kW DC and 10-80% in 29 minutes. Unladen weight 1,910 kg
+  without driver. Wikipedia lists this battery as NMC.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://uploads.audi.com/system/production/car_motorizations/1750/file_en/4976bcab86f7382f6dcbfd584c61c0effb6a425f/eTD-Audi-A2-e-tron-170kW_261001.pdf
+  - https://www.audi-mediacenter.com/en/audi-a2-e-tron-17954
+  - https://en.wikipedia.org/wiki/Audi_A2_e-tron

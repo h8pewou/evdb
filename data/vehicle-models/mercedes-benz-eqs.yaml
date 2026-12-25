@@ -40,7 +40,7 @@ cargo:
 towing:
   max_braked_kg: 750  # Limited towing capacity
   max_unbraked_kg: 750
-  towbar_available: yes
+  towbar_available: true
   tongue_weight_kg: 75
 
 features:
@@ -146,11 +146,8 @@ sources:
 - url: https://www.mercedes-benz.de/passengercars/mercedes-benz-cars/models/eqs/sedan-v297/explore/highlights.html
   title: Mercedes-Benz EQS Official Page (Germany)
   accessed: "2026-02-07"
-- url: https://www.euroncap.com/en/results/mercedes-benz/eqs/45436
+- url: https://www.euroncap.com/assessments/mercedes-benz/eqs/0889/
   title: Euro NCAP Mercedes-Benz EQS Safety Rating
-  accessed: "2026-02-07"
-- url: https://www.mercedes-benz.com/en/innovation/drive-systems/eqa-eqb-eqc-eqs-and-co/
-  title: Mercedes-Benz EQ Models Overview
   accessed: "2026-02-07"
 
 metadata:

@@ -1,0 +1,38 @@
+id: ds-n7
+manufacturer_id: stellantis
+brand: DS Automobiles
+name: "N°7"
+body_style: suv
+segment: J
+production_start: "2026"
+production_end: null
+production_status: active
+generation: 1
+platform: STLA Medium
+dimensions:
+  length_mm: 4660
+  width_mm: 1900
+  width_with_mirrors_mm: 2099
+  height_mm: 1625
+  wheelbase_mm: 2790
+  ground_clearance_mm: 170
+seating:
+  seats: 5
+  seating_configurations:
+    - 5
+cargo:
+  trunk_capacity_liters: 560
+website: https://www.dsautomobiles.com/
+notes: >
+  DS N°7 E-Tense successor to the DS 7, built in Melfi on STLA Medium.
+  Battery-electric versions use 73.7 kWh or 97.2 kWh packs, in FWD and AWD.
+  ADAC lists height 1625 mm; Wikipedia lists 1,630 mm.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ds-automobiles/n7/1generation/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ds-automobiles/n7/1generation/351182/
+    - https://en.wikipedia.org/wiki/DS_No._7
+    - https://www.electrive.com/2026/08/13/ds-n7-review-strong-on-the-road-slow-at-the-charger/

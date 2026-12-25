@@ -1,0 +1,35 @@
+id: lancia-gamma-97kwh-fwd-2026
+name: Electric 97 kWh FWD
+model_id: lancia-gamma
+model_year: 2026
+battery:
+  usable_kwh: 97.2
+  chemistry: NMC
+range:
+  wltp_km: 740
+charging:
+  ac_connector: Type2
+  dc_connector: CCS2
+performance:
+  drive_type: FWD
+  total_power_kw: 180
+  top_speed_kmh: 190
+dimensions:
+  length_mm: 4670
+  width_mm: 1890
+  height_mm: 1630
+  wheelbase_mm: 2790
+cargo:
+  trunk_capacity_liters: 560
+notes: >
+  Long Range front-drive Gamma with the 97.2 kWh pack. Electrive lists about
+  740 km WLTP. Quattroruote and Wikipedia list 245 hp for the long-range EV.
+  Peak DC power was not published in the sources used here.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+    - https://www.electrive.com/2026/10/14/world-premiere-for-the-lancia-gamma-at-the-paris-motor-show/
+    - https://www.quattroruote.it/news/nuovi-modelli/2026/05/26/lancia_gamma.html
+    - https://en.wikipedia.org/wiki/Lancia_Gamma_(2026)

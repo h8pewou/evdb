@@ -1,0 +1,53 @@
+id: gac-aion-v-75kwh-2026
+name: 75.26 kWh
+model_id: gac-aion-v
+model_year: 2026
+battery:
+  usable_kwh: 75.26
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 200000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 510
+  wltp_city_km: 709
+charging:
+  ac_max_kw: 11
+  ac_connector: Type2
+  dc_max_kw: 180
+  dc_connector: CCS2
+  time_10_to_80_min: 24
+bidirectional:
+  v2l: true
+performance:
+  drive_type: FWD
+  total_power_kw: 150
+  total_torque_nm: 210
+  acceleration_0_100_sec: 9.8
+  top_speed_kmh: 160
+dimensions:
+  length_mm: 4605
+  width_mm: 1876
+  height_mm: 1686
+  wheelbase_mm: 2775
+  ground_clearance_mm: 171
+cargo:
+  trunk_capacity_liters: 427
+  trunk_max_liters: 978
+  roof_load_kg: 75
+efficiency:
+  wltp_kwh_per_100km: 16.5
+notes: >
+  Official Portuguese Aion V brochure: 75.26 kWh LFP, 510 km combined
+  WLTP, 16.5 kWh/100 km, 11 kW AC, 180 kW DC, 24 min 10-80%. Model page
+  lists 75.3 kWh, 6.6 kW AC and 16.7 kWh/100 km; brochure technical
+  table is used for battery, AC power and combined consumption. Urban
+  WLTP up to 709 km is from the model page. Premium and Luxury share
+  the published powertrain.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://gac-portugal.pt/wp-content/uploads/2026/04/brochura_GAC_AIONV.pdf
+  - https://gac-portugal.pt/aion-v/

@@ -1,0 +1,32 @@
+id: geely-e5
+name: E5
+manufacturer_id: geely
+brand: Geely
+body_style: suv
+segment: C
+production_start: "2024"
+production_status: active
+generation: 1
+platform: GEA
+dimensions:
+  length_mm: 4615
+  width_mm: 1901
+  height_mm: 1670
+  wheelbase_mm: 2750
+seating:
+  seats: 5
+website: https://www.geely.de/models/geely-e5-electric-suv
+notes: >
+  Geely E5 is the European name for the EX5 compact electric SUV. Official
+  German pages list Pro, Pro+ and Max+ as distinct trims. Pro uses a
+  60.2 kWh LFP pack; Pro+ and Max+ share the 68.4 kWh pack. UK sales use
+  the EX5 name with SE, Pro, Max and Ultra equipment grades.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.geely.de/models/geely-e5-electric-suv
+  - https://www.geelyauto.eu/models/geely-e5-electric-suv
+  - https://www.geelyauto.co.uk/models/geely-ex5
+  - https://en.wikipedia.org/wiki/Geely_EX5

@@ -1,0 +1,54 @@
+id: "bentley-torcal-s-2027"
+name: "Torcal S"
+model_id: "bentley-torcal"
+model_year: 2027
+battery:
+  usable_kwh: 108.7
+  total_kwh: 113.3
+  chemistry: "NMC"
+  cell_type: "pouch"
+range:
+  wltp_km: 603
+charging:
+  ac_connector: "Type2"
+  dc_max_kw: 400
+  dc_connector: "CCS2"
+  time_10_to_80_min: 16
+performance:
+  drive_type: "AWD"
+  motors:
+    - position: "front"
+      type: "permanent magnet"
+      torque_nm: 430
+    - position: "rear"
+      type: "permanent magnet"
+      torque_nm: 1098
+  total_power_kw: 653
+  total_torque_nm: 1350
+  acceleration_0_100_sec: 2.9
+  top_speed_kmh: 260
+dimensions:
+  length_mm: 5008
+  width_mm: 2025
+  width_with_mirrors_mm: 2198
+  height_mm: 1677
+  wheelbase_mm: 3023
+  turning_circle_m: 11.1
+cargo:
+  trunk_capacity_liters: 460
+  frunk_capacity_liters: 90
+weight:
+  curb_weight_kg: 2795
+  gross_vehicle_weight_kg: 3350
+  payload_kg: 555
+  towing_capacity_braked_kg: 2700
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+notes: "ADAC figures for Bentley Torcal S from June 2027. Same battery and DC charging as the base Torcal. AC charging power and WLTP consumption were not published."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "partial"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bentley/torcal/1generation/353810/"
+    - "https://en.wikipedia.org/wiki/Bentley_Torcal"

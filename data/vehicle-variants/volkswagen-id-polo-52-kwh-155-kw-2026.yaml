@@ -1,0 +1,64 @@
+id: volkswagen-id-polo-52-kwh-155-kw-2026
+name: 52 kWh 155 kW
+model_id: volkswagen-id-polo
+model_year: 2026
+battery:
+  usable_kwh: 52.0
+  chemistry: NMC
+range:
+  wltp_km: 454
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 105
+  dc_connector: CCS2
+  time_10_to_80_min: 24
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.6
+  v2h: false
+  v2g: false
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 155
+    torque_nm: 290
+  total_power_kw: 155
+  total_torque_nm: 290
+  acceleration_0_100_sec: 7.1
+  top_speed_kmh: 160
+efficiency:
+  wltp_kwh_per_100km: 13.3
+weight:
+  curb_weight_kg: 1576
+  towing_capacity_braked_kg: 1200
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4053
+  width_mm: 1816
+  height_mm: 1530
+  wheelbase_mm: 2600
+cargo:
+  trunk_capacity_liters: 441
+  trunk_max_liters: 1243
+  frunk_capacity_liters: 0
+features:
+  heat_pump: false
+  autopilot_level: 2
+notes: >
+  Long-range ID. Polo with the 52 kWh NMC pack and 155 kW motor. Life with
+  this battery is quoted at 454 km WLTP, 13.3 kWh/100 km and 7.1 s
+  0-100 km/h; Style is 452 km and 13.4 kWh/100 km. DC charging is up to
+  105 kW and 10-80% in about 24 minutes. EU kerb weight 1,576 kg includes
+  the driver. Braked towing is up to 1,200 kg. Heat pump is optional.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-international-media-drive-20668/drive-system-versions-and-performance-data-20669
+  - https://www.volkswagen.de/de/modelle/id-polo.html
+  - https://www.volkswagen-newsroom.com/en/at-a-glance-id-polo-20359

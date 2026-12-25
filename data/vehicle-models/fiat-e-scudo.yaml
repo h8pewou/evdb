@@ -1,0 +1,40 @@
+id: fiat-e-scudo
+manufacturer_id: stellantis
+brand: Fiat
+name: E-Scudo
+body_style: van
+segment: M
+production_start: "2022"
+production_end: "2023"
+production_status: discontinued
+generation: 3
+platform: null
+dimensions:
+  length_mm: 4959
+  width_mm: 1920
+  width_with_mirrors_mm: 2204
+  height_mm: 1881
+  wheelbase_mm: 3275
+seating:
+  seats: 8
+  seating_configurations:
+    - 8
+    - 9
+cargo:
+  trunk_capacity_liters: 3061
+  total_cargo_liters: 3968
+website: https://www.fiat.com/
+notes: >
+  Fiat E-Scudo Kombi passenger van. Distinct from the E-Ulysse people mover
+  already in this catalog. ADAC lists L2 and L3 Kombi cars for 2022-2023; the
+  later facelift catalog currently shows diesel Kombi and E-Scudo panel vans.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507/323520/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507/323521/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507/323522/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507/323523/
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507/

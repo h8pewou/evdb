@@ -1,0 +1,53 @@
+id: "mercedes-benz-vle-400-4matic-2026"
+name: "VLE 400 4MATIC"
+model_id: "mercedes-benz-vle"
+model_year: 2026
+battery:
+  usable_kwh: 115
+  chemistry: "NMC"
+  manufacturer: "CATL"
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 650
+charging:
+  ac_max_kw: 22
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 300
+  dc_connector: "CCS2"
+  time_10_to_80_min: 26
+performance:
+  drive_type: "AWD"
+  total_power_kw: 310
+  total_torque_nm: 655
+  acceleration_0_100_sec: 6
+  top_speed_kmh: 180
+dimensions:
+  length_mm: 5309
+  width_mm: 1999
+  width_with_mirrors_mm: 2248
+  height_mm: 1943
+  wheelbase_mm: 3342
+  turning_circle_m: 13
+cargo:
+  trunk_capacity_liters: 795
+  trunk_max_liters: 4078
+weight:
+  curb_weight_kg: 2975
+  gross_vehicle_weight_kg: 3500
+  payload_kg: 525
+  towing_capacity_braked_kg: 2500
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+efficiency:
+  wltp_kwh_per_100km: 20.2
+notes: "ADAC figures for VLE 400 3.5t 4MATIC 5-seater from September 2026. Wikipedia lists 300-305 kW; ADAC system power is 310 kW."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/vle/449/352650/"
+    - "https://en.wikipedia.org/wiki/Mercedes-Benz_VLE"

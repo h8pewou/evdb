@@ -1,0 +1,54 @@
+id: jac-e30x-41kwh-2026
+name: 41 kWh
+model_id: jac-e30x
+model_year: 2026
+battery:
+  usable_kwh: 40.0
+  total_kwh: 41.0
+  chemistry: LFP
+  warranty_years: 8
+  warranty_km: 150000
+range:
+  wltp_km: 293
+  wltp_city_km: 410
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 64
+  dc_connector: CCS2
+  time_10_to_80_min: 40
+performance:
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 100
+    torque_nm: 175
+  total_power_kw: 100
+  total_torque_nm: 175
+  top_speed_kmh: 150
+efficiency:
+  wltp_kwh_per_100km: 15.8
+weight:
+  curb_weight_kg: 1365
+  gross_vehicle_weight_kg: 1740
+dimensions:
+  length_mm: 4025
+  width_mm: 1770
+  height_mm: 1560
+  wheelbase_mm: 2620
+  ground_clearance_mm: 130
+cargo:
+  trunk_capacity_liters: 310
+notes: >
+  ADAC JAC Motors E30X 40 Pure: 41.0 kWh gross, 100 kW, 293 km WLTP,
+  15.8 kWh/100 km, 11 kW AC and 64 kW DC. GoingElectric lists 40 kWh
+  usable. Wikipedia lists 293 km WLTP for the European 41 kWh version.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jac-motors/e30x/1generation/345553/
+  - https://www.goingelectric.de/elektroautos/jac/e30x/

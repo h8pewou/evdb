@@ -1,0 +1,59 @@
+id: "bmw-ix5-60-xdrive-2027"
+name: "60 xDrive"
+model_id: "bmw-ix5"
+model_year: 2027
+battery:
+  usable_kwh: 141.2
+  chemistry: "NMC"
+range:
+  wltp_km: 824
+charging:
+  ac_max_kw: 22
+  ac_phases: 3
+  ac_connector: "Type2"
+  dc_max_kw: 460
+  dc_connector: "CCS2"
+  time_10_to_80_min: 23
+performance:
+  drive_type: "AWD"
+  motors:
+    - position: "front"
+      type: "AC induction"
+      power_kw: 183
+      torque_nm: 305
+    - position: "rear"
+      type: "wound rotor"
+      power_kw: 242
+      torque_nm: 500
+  total_power_kw: 425
+  total_torque_nm: 805
+  acceleration_0_100_sec: 4.6
+  top_speed_kmh: 210
+dimensions:
+  length_mm: 4994
+  width_mm: 2000
+  width_with_mirrors_mm: 2216
+  height_mm: 1748
+  wheelbase_mm: 3035
+  turning_circle_m: 12.8
+cargo:
+  trunk_capacity_liters: 655
+  trunk_max_liters: 1850
+  frunk_capacity_liters: 53
+weight:
+  curb_weight_kg: 2900
+  gross_vehicle_weight_kg: 3495
+  payload_kg: 595
+  towing_capacity_braked_kg: 2700
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+efficiency:
+  wltp_kwh_per_100km: 19.8
+notes: "ADAC figures for iX5 60 xDrive from January 2027. Wikipedia quotes up to 845 km WLTP; the ADAC homologation figure of 824 km is stored."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix5/g65/351775/"
+    - "https://en.wikipedia.org/wiki/BMW_X5"

@@ -1,0 +1,47 @@
+id: hyundai-ioniq-3
+name: Ioniq 3
+manufacturer_id: hyundai-motor-group
+brand: "Hyundai"
+body_style: hatchback
+segment: B
+production_start: "2026-08"
+production_end: null
+production_status: active
+generation: 1
+platform: K3 / E-GMP 400V
+dimensions:
+  length_mm: 4155
+  width_mm: 1800
+  width_with_mirrors_mm: 2100
+  height_mm: 1505
+  wheelbase_mm: 2680
+  ground_clearance_mm: 146
+seating:
+  seats: 5
+  seating_configurations:
+  - 5
+cargo:
+  trunk_capacity_liters: 441
+  total_cargo_liters: 1213
+towing:
+  max_towing_capacity_kg: 750
+  max_trailer_weight_braked_kg: 750
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: https://www.hyundai.com/eu/en/models/ioniq3.html
+notes: |
+  Hyundai Ioniq 3 is the B-segment Aero Hatch launched in Europe in 2026.
+  This is a new dedicated EV, not the earlier Ioniq Electric. Built in
+  Izmit, Turkey, on a 400 V architecture related to the Kia EV2.
+  Two packs: 42.2 kWh LFP Standard Range and 61 kWh NMC Long Range.
+  Front-wheel drive only. N Line is 4,170 mm long and 1,510 mm high.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.hyundai.com/eu/en/models/ioniq3.html
+  - https://www.hyundai.com/de/de/modelle/ioniq-3/technische-daten-und-downloads.html
+  - https://www.hyundai.com/uk/en/models/ioniq3.html
+  - https://en.wikipedia.org/wiki/Hyundai_Ioniq_3
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-3/1generation/350803/

@@ -1,0 +1,48 @@
+id: volkswagen-id-tiguan
+name: ID. Tiguan
+manufacturer_id: volkswagen-group
+brand: "Volkswagen"
+body_style: suv
+segment: C
+production_start: "2026-11"
+production_end: null
+production_status: active
+generation: 1
+platform: MEB+
+dimensions:
+  length_mm: 4618
+  width_mm: 1855
+  height_mm: 1619
+  wheelbase_mm: 2765
+seating:
+  seats: 5
+  seating_configurations:
+  - 5
+cargo:
+  trunk_capacity_liters: 534
+  frunk_capacity_liters: 32
+  total_cargo_liters: 1577
+towing:
+  max_towing_capacity_kg: 2000
+  max_trailer_weight_braked_kg: 2000
+  max_trailer_weight_unbraked_kg: null
+  towbar_available: true
+website: https://www.volkswagen.de/de/modelle/id-tiguan.html
+image_url: null
+notes: |
+  Electric successor to the ID.4 and ID.5, unveiled in October 2026 and
+  scheduled for market launch at the beginning of 2027. Built in Emden on
+  MEB+. Equipment lines are Trend, Life, Style and R-Line rather than
+  Pure/Pro. Three powertrains: 58 kWh LFP with 140 kW rear-wheel drive,
+  77 kWh NMC with 210 kW rear-wheel drive, and 77 kWh NMC with 220 kW
+  4MOTION. Volkswagen published WLTP ranges as forecast values at the
+  world premiere. Vehicle-to-Load is included.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.volkswagen.de/de/modelle/id-tiguan.html
+  - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-tiguan-world-premiere-20719
+  - https://www.volkswagen-newsroom.com/en/press-releases/a-volkswagen-bestseller-goes-electric-world-premiere-of-the-new-id-tiguan-20728
+  - https://en.wikipedia.org/wiki/Volkswagen_ID._Tiguan

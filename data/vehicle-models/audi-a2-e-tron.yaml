@@ -1,0 +1,51 @@
+id: audi-a2-e-tron
+name: A2 e-tron
+manufacturer_id: audi
+brand: "Audi"
+body_style: hatchback
+segment: C
+production_start: "2026-09"
+production_end: null
+production_status: active
+generation: 1
+platform: MEB
+dimensions:
+  length_mm: 4324
+  width_mm: 1789
+  width_with_mirrors_mm: 2039
+  height_mm: 1548
+  wheelbase_mm: 2770
+seating:
+  seats: 5
+  seating_configurations:
+  - 5
+cargo:
+  trunk_capacity_liters: 396
+  frunk_capacity_liters: null
+  total_cargo_liters: 1336
+towing:
+  max_towing_capacity_kg: 1600
+  max_trailer_weight_braked_kg: 1600
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: https://www.audi-mediacenter.com/en/audi-a2-e-tron-17954
+image_url: null
+notes: |
+  Audi's compact electric hatchback, unveiled on 7 September 2026 and
+  built in Ingolstadt. Rear-motor, rear-wheel-drive layout on MEB with
+  APP350 or APP550 motors. Four motorisations: 125 kW with 50 kWh net,
+  140 kW with 58 kWh net, 170 kW with 79 kWh net, and 240 kW with 79 kWh
+  net. LFP chemistry is used on the 58 kWh car; the 79 kWh pack is NMC.
+  Bidirectional charging supports V2L and V2H. Drag coefficient is 0.24.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+  - https://www.audi-mediacenter.com/en/audi-a2-e-tron-17954
+  - https://uploads.audi.com/system/production/car_motorizations/1748/file_en/e7eace8ad1924fd6ca98026d6d4e77da08e408d2/eTD-Audi-A2-e-tron-125kW_261001.pdf
+  - https://uploads.audi.com/system/production/car_motorizations/1749/file_en/42fd06d32f8ad85b383b109bc4e90ea7030d0a07/eTD-Audi-A2-e-tron-140kW_261001.pdf
+  - https://uploads.audi.com/system/production/car_motorizations/1750/file_en/4976bcab86f7382f6dcbfd584c61c0effb6a425f/eTD-Audi-A2-e-tron-170kW_261001.pdf
+  - https://uploads.audi.com/system/production/car_motorizations/1751/file_en/26997d9095d63c61b476a74039c4b4f4eba2e4db/eTD-Audi-A2-e-tron-240kW_261001.pdf
+  - https://www.audi-mediacenter.com/en/articles/more-than-just-an-energy-storage-device-the-battery-of-the-audi-a2-e-tron-18192
+  - https://en.wikipedia.org/wiki/Audi_A2_e-tron

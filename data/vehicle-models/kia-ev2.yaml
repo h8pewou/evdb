@@ -1,0 +1,49 @@
+id: kia-ev2
+name: EV2
+manufacturer_id: hyundai-motor-group
+brand: "Kia"
+body_style: hatchback
+segment: B
+production_start: "2026-03"
+production_end: null
+production_status: active
+generation: 1
+platform: E-GMP 400V
+dimensions:
+  length_mm: 4060
+  width_mm: 1800
+  width_with_mirrors_mm: 2060
+  height_mm: 1575
+  wheelbase_mm: 2565
+  ground_clearance_mm: 146
+seating:
+  seats: 5
+  seating_configurations:
+  - 4
+  - 5
+cargo:
+  trunk_capacity_liters: 403
+  frunk_capacity_liters: 15
+  total_cargo_liters: 1201
+towing:
+  max_towing_capacity_kg: 750
+  max_trailer_weight_braked_kg: 750
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: https://worldwide.kia.com/en/vehicle/ev2
+notes: |
+  Kia EV2 is the B-segment electric hatch/crossover launched in Europe
+  in 2026 as the Soul EV successor, built in Zilina, Slovakia. Related
+  to the Hyundai Ioniq 3. Two packs: 42.2 kWh LFP and 61.0 kWh NMC.
+  Front-wheel drive. GT-Line is 4,065 mm long and 1,585 mm high.
+  Light trim is listed by ADAC as a 4-seat car with a 403 L boot.
+  ADAC Air long-range lists 362 L.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.kia.com/uk/new-cars/ev2/specification/
+  - https://www.kia.com/de/modelle/ev2/entdecken/
+  - https://en.wikipedia.org/wiki/Kia_EV2
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ev2/1generation/348213/

@@ -1,0 +1,68 @@
+id: audi-a2-e-tron-79-kwh-240-kw-2026
+name: 79 kWh 240 kW
+model_id: audi-a2-e-tron
+model_year: 2026
+battery:
+  usable_kwh: 79.0
+  total_kwh: 84.0
+  chemistry: NMC
+range:
+  wltp_km: 630
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 183
+  dc_connector: CCS2
+  time_10_to_80_min: 29
+bidirectional:
+  v2l: true
+  v2h: true
+  v2g: false
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 240
+    torque_nm: 545
+  total_power_kw: 240
+  total_torque_nm: 545
+  acceleration_0_100_sec: 5.7
+  top_speed_kmh: 200
+efficiency:
+  wltp_kwh_per_100km: 14.2
+weight:
+  curb_weight_kg: 1930
+  gross_vehicle_weight_kg: 2475
+  towing_capacity_braked_kg: 1600
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4324
+  width_mm: 1789
+  width_with_mirrors_mm: 2039
+  height_mm: 1548
+  wheelbase_mm: 2770
+  turning_circle_m: 10.9
+cargo:
+  trunk_capacity_liters: 396
+  trunk_max_liters: 1336
+  roof_load_kg: 75
+features:
+  autopilot_level: 2
+notes: >
+  Performance Audi A2 e-tron 240 kW with the same 84/79 kWh pack as the
+  170 kW car and a higher-output rear motor. Official data sheet:
+  593-630 km WLTP, 15.1-14.2 kWh/100 km, 5.7 s 0-100 km/h, 200 km/h,
+  545 Nm, 183 kW DC and 10-80% in 29 minutes. Unladen weight 1,930 kg
+  without driver. Catalogued separately because power, torque, range,
+  acceleration and top speed differ from the 170 kW version.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://uploads.audi.com/system/production/car_motorizations/1751/file_en/26997d9095d63c61b476a74039c4b4f4eba2e4db/eTD-Audi-A2-e-tron-240kW_261001.pdf
+  - https://www.audi-mediacenter.com/en/audi-a2-e-tron-17954
+  - https://en.wikipedia.org/wiki/Audi_A2_e-tron

@@ -1,0 +1,45 @@
+id: volvo-ex60-p6-rwd-2027
+name: Volvo EX60 P6 RWD
+model_id: volvo-ex60
+model_year: 2027
+battery:
+  usable_kwh: 80.0
+  total_kwh: null
+  chemistry: NMC
+  manufacturer: Sunwoda
+  warranty_years: 8
+  warranty_km: 160000
+range:
+  wltp_km: 620
+charging:
+  ac_connector: Type2
+  dc_connector: CCS2
+  time_10_to_80_min: 19
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 275
+    torque_nm: 480
+  total_power_kw: 275
+  total_torque_nm: 480
+  top_speed_kmh: 180
+notes: >
+  Volvo EX60 P6 rear-wheel drive. Wikipedia and Car and Driver list an
+  80 kWh pack, 369 hp (275 kW), 354 lb-ft (480 Nm), about 620 km
+  / 310 miles of range, and a 180 km/h top speed. Volvo claims 10-80%
+  in 18-19 minutes for the EX60 range. Wikipedia describes a standard
+  NACS port for the US launch; Volvo UK support documents Type 2 AC and
+  CCS Combo 2 DC compatibility for the European car, which is what this
+  catalog stores. A P6-specific peak DC kW figure was not confirmed on
+  the public pages retrieved, so dc_max_kw is omitted. P10 and P12 AWD
+  records already exist.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://en.wikipedia.org/wiki/Volvo_EX60
+  - https://www.caranddriver.com/news/a70059359/2027-volvo-ex60-revealed/
+  - https://www.volvocars.com/uk/support/car/ex60/article/ca1e9a24d3421219c0a8cc37269316b0-10380ca79f5ecabbc0a8b0c1144d887b-8664b2fa77a7e089c0a8296870d1a409/

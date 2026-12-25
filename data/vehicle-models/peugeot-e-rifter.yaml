@@ -1,0 +1,37 @@
+id: peugeot-e-rifter
+manufacturer_id: stellantis
+brand: Peugeot
+name: e-Rifter
+body_style: mpv
+segment: M
+production_start: "2021"
+production_end: null
+production_status: active
+generation: 1
+platform: EMP2
+dimensions:
+  length_mm: 4405
+  width_mm: 1848
+  width_with_mirrors_mm: 2107
+  height_mm: 1818
+  wheelbase_mm: 2785
+seating:
+  seats: 5
+  seating_configurations:
+    - 5
+    - 7
+cargo:
+  trunk_capacity_liters: 775
+  total_cargo_liters: 3000
+website: https://www.peugeot.com/
+notes: >
+  Passenger Peugeot e-Rifter, sister to Citroën ë-Berlingo. ADAC lists a
+  50 kWh gross LFP pack, 100 kW motor and 100 kW DC charging.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+    - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/rifter/1generation-facelift/333755/
+    - https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo
+    - https://en.wikipedia.org/wiki/Citro%C3%ABn_e-Berlingo

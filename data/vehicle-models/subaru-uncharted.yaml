@@ -1,0 +1,41 @@
+id: subaru-uncharted
+name: Uncharted
+manufacturer_id: subaru
+brand: Subaru
+body_style: crossover
+segment: C
+production_start: "2026"
+production_end: null
+production_status: active
+generation: 1
+platform: null
+dimensions:
+  length_mm: 4535
+  width_mm: 1870
+  width_with_mirrors_mm: 2117
+  height_mm: 1625
+  wheelbase_mm: 2750
+  ground_clearance_mm: 211
+seating:
+  seats: 5
+cargo:
+  trunk_capacity_liters: 404
+  total_cargo_liters: 1331
+towing:
+  max_trailer_weight_braked_kg: 1500
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: https://www.subaru.de/modelle/uncharted
+notes: >
+  Subaru Uncharted is the Subaru compact electric crossover related to
+  the Toyota C-HR+. The German price list covers 58 FWD, 77 FWD and
+  77 AWD, with 57.7 kWh and 77.0 kWh packs, 22 kW AC and 150 kW DC.
+  AWD braked towing is 1500 kg; FWD is 750 kg.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.subaru.de/modelle/uncharted
+  - https://www.subaru.de/hubfs/MY27_UNC_webPTA.pdf
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/uncharted/1generation/350499/

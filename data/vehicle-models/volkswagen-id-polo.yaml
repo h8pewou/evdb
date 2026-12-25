@@ -1,0 +1,50 @@
+id: volkswagen-id-polo
+name: ID. Polo
+manufacturer_id: volkswagen-group
+brand: "Volkswagen"
+body_style: hatchback
+segment: B
+production_start: "2026-06"
+production_end: null
+production_status: active
+generation: 1
+platform: MEB+
+dimensions:
+  length_mm: 4053
+  width_mm: 1816
+  height_mm: 1530
+  wheelbase_mm: 2600
+seating:
+  seats: 5
+  seating_configurations:
+  - 5
+cargo:
+  trunk_capacity_liters: 441
+  frunk_capacity_liters: 0
+  total_cargo_liters: 1243
+towing:
+  max_towing_capacity_kg: 1200
+  max_trailer_weight_braked_kg: 1200
+  max_trailer_weight_unbraked_kg: null
+  towbar_available: true
+website: https://www.volkswagen.de/de/modelle/id-polo.html
+image_url: null
+notes: |
+  Volkswagen's B-segment electric hatchback and production successor to the
+  ID.2all concept. Built at SEAT Martorell on the MEB+ platform shared with
+  the Cupra Raval, Skoda Epiq and Volkswagen ID. Cross. Front-motor,
+  front-wheel-drive layout. Two batteries: 37 kWh LFP and 52 kWh NMC.
+  Launch power outputs are 85 kW, 99 kW and 155 kW; the ID. Polo GTI adds
+  166 kW. Vehicle-to-Load up to 3.6 kW is standard. Euro NCAP 2026 awarded
+  five stars with the Life, Style and GTI equipment, and four stars for
+  Trend with standard equipment.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: unverified
+  sources:
+  - https://www.volkswagen.de/de/modelle/id-polo.html
+  - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-world-premiere-20343
+  - https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-international-media-drive-20668/drive-system-versions-and-performance-data-20669
+  - https://www.volkswagen-newsroom.com/en/at-a-glance-id-polo-20359
+  - https://en.wikipedia.org/wiki/Volkswagen_ID._Polo

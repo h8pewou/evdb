@@ -1,0 +1,55 @@
+id: volkswagen-id3-neo-79-kwh-2027
+name: Neo 79 kWh
+model_id: volkswagen-id3
+model_year: 2027
+battery:
+  usable_kwh: 79.0
+range:
+  wltp_km: 631
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 183
+  dc_connector: CCS2
+  time_10_to_80_min: 29
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.6
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 170
+  total_power_kw: 170
+efficiency:
+  wltp_kwh_per_100km: 14.3
+dimensions:
+  length_mm: 4265
+  width_mm: 1809
+  width_with_mirrors_mm: 2070
+  height_mm: 1561
+  wheelbase_mm: 2764
+cargo:
+  trunk_capacity_liters: 383
+  trunk_max_liters: 1336
+features:
+  autopilot_level: 2
+notes: >
+  Long-range ID.3 Neo with the 79 kWh net battery and 170 kW APP350 rear
+  motor. Volkswagen.de lists up to 631 km WLTP for the Life with 79.0 kWh
+  net, 183 kW DC and 10-80% in about 29 minutes. Combined consumption
+  for Life is 15.9-14.3 kWh/100 km. Premiere material quoted up to 630
+  km. This differs from the existing ID.3 Pro S, which uses about 77 kWh
+  and lower DC power. Official 0-100 km/h, torque and kerb weight were
+  not in the sources used here.
+metadata:
+  data_quality: partial
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.volkswagen.de/de/modelle/id3.html
+  - https://www.volkswagen-newsroom.com/en/the-new-id3-neo-world-premiere-20312
+  - https://www.volkswagen-newsroom.com/en/press-releases/world-premiere-of-the-id3-neo-new-name-new-design-new-interior-and-new-technologies-20320
+  - https://www.volkswagen-newsroom.com/en/at-a-glance-id3-neo-20328

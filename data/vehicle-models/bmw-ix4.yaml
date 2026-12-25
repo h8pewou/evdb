@@ -1,0 +1,39 @@
+id: "bmw-ix4"
+name: "iX4"
+manufacturer_id: "bmw-group"
+brand: "BMW"
+body_style: "crossover"
+segment: "J"
+production_start: "2026-10"
+production_end: null
+production_status: "active"
+generation: 1
+platform: "Neue Klasse"
+dimensions:
+  length_mm: 4782
+  width_mm: 1895
+  width_with_mirrors_mm: 2093
+  height_mm: 1595
+  wheelbase_mm: 2897
+seating:
+  seats: 5
+  seating_configurations:
+    - 5
+cargo:
+  trunk_capacity_liters: 490
+  frunk_capacity_liters: 58
+  total_cargo_liters: 1600
+towing:
+  max_towing_capacity_kg: 2000
+  max_trailer_weight_braked_kg: 2000
+  max_trailer_weight_unbraked_kg: 750
+  towbar_available: true
+website: "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix4/na7/"
+notes: "Coupe-SUV version of the Neue Klasse iX3, model code NA7, built in Debrecen. European catalog lists iX4 40 xDrive and iX4 50 xDrive. Wikipedia also describes a rear-drive iX4 40; ADAC Germany currently lists the xDrive versions."
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: "unverified"
+  sources:
+    - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix4/na7/"
+    - "https://en.wikipedia.org/wiki/BMW_iX4"

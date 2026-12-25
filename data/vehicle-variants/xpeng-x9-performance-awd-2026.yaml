@@ -1,0 +1,66 @@
+id: xpeng-x9-performance-awd-2026
+name: Performance AWD
+model_id: xpeng-x9
+model_year: 2026
+battery:
+  usable_kwh: 106.7
+  total_kwh: 110
+  chemistry: NMC
+range:
+  wltp_km: 580
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 542
+  dc_connector: CCS2
+  time_10_to_80_min: 12
+  time_20_to_80_min: 10
+bidirectional:
+  v2l: true
+  v2l_max_kw: 6
+performance:
+  drive_type: AWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 110
+  - position: rear
+    type: AC induction
+    power_kw: 40
+  total_power_kw: 370
+  total_torque_nm: 640
+  acceleration_0_100_sec: 5.9
+  top_speed_kmh: 200
+weight:
+  curb_weight_kg: 2745
+  gross_vehicle_weight_kg: 3320
+  towing_capacity_braked_kg: 1500
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 5316
+  width_mm: 1988
+  height_mm: 1785
+  wheelbase_mm: 3160
+  turning_circle_m: 10.8
+cargo:
+  trunk_capacity_liters: 625
+  trunk_max_liters: 2386
+efficiency:
+  wltp_kwh_per_100km: 20.8
+features:
+  heat_pump: true
+  air_suspension: true
+notes: >
+  German October 2026 price list: AWD Performance, 110 kWh gross /
+  106.7 kWh net NCM, 580 km WLTP, 20.8 kWh/100 km, 370 kW / 640 Nm,
+  5.9 s 0-100 km/h. Price-list rated power is 150 kW (front 110 + rear 40);
+  peak system power is 370 kW.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/862978fe309a4f8992a54160720278b9.pdf
+  - https://www.xpeng.com/de/model/x9

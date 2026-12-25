@@ -1,0 +1,47 @@
+id: hyundai-staria-electric
+name: Staria Electric
+manufacturer_id: hyundai-motor-group
+brand: "Hyundai"
+body_style: minivan
+segment: M
+production_start: "2026"
+production_end: null
+production_status: active
+generation: 1
+platform: N3
+dimensions:
+  length_mm: 5253
+  width_mm: 1997
+  height_mm: 1990
+  wheelbase_mm: 3273
+  ground_clearance_mm: 186
+seating:
+  seats: 9
+  seating_configurations:
+  - 7
+  - 9
+cargo:
+  trunk_capacity_liters: 431
+  frunk_capacity_liters: 24
+towing:
+  max_towing_capacity_kg: 2000
+  max_trailer_weight_braked_kg: 2000
+  towbar_available: true
+website: https://www.hyundai.com/eu/en/models/staria-electric.html
+notes: |
+  Battery-electric Staria unveiled at the 2026 Brussels Motor Show and
+  sold in Korea and Europe from 2026. One 84 kWh pack, 160 kW FWD motor
+  and 800 V charging. Offered as a 7-seat Luxury and 9-seat Wagon.
+  Hyundai Germany lists 430 km WLTP and 21.8 kWh/100 km. Debut press
+  material quoted an estimated 400 km; the later official figure is 430 km.
+  Hyundai Germany lists 7-seat boot volume 117-431 L and 9-seat 831-1,303 L.
+metadata:
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  data_quality: partial
+  sources:
+  - https://www.hyundai.com/eu/en/models/staria-electric.html
+  - https://www.hyundai.com/eu/en/models/staria-electric/technical-data-downloads.html
+  - https://www.hyundai.com/de/de/modelle/staria-elektro/technische-daten.html
+  - https://www.hyundaimotorgroup.com/en/news/hyundai-staria-electric-debuts-setting-a-new-standard-for-spacious-everyday-zero-emission-mobility
+  - https://en.wikipedia.org/wiki/Hyundai_Staria

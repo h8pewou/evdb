@@ -1,0 +1,70 @@
+id: skoda-peaq-90-2026
+name: "90"
+model_id: skoda-peaq
+model_year: 2026
+battery:
+  usable_kwh: 86.0
+  total_kwh: 91.0
+  chemistry: NMC
+range:
+  wltp_km: 647
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 199
+  dc_connector: CCS2
+  time_10_to_80_min: 28
+bidirectional:
+  v2l: true
+  v2h: true
+  v2g: false
+performance:
+  drive_type: RWD
+  motors:
+  - position: rear
+    type: permanent magnet
+    power_kw: 210
+    torque_nm: 545
+  total_power_kw: 210
+  total_torque_nm: 545
+  acceleration_0_100_sec: 7.1
+  top_speed_kmh: 180
+efficiency:
+  wltp_kwh_per_100km: 15.0
+weight:
+  curb_weight_kg: 2309
+  gross_vehicle_weight_kg: 2830
+  towing_capacity_braked_kg: 1800
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4874
+  width_mm: 1867
+  height_mm: 1664
+  wheelbase_mm: 2965
+  ground_clearance_mm: 184
+  turning_circle_m: 9.9
+cargo:
+  trunk_capacity_liters: 935
+  trunk_max_liters: 2150
+  frunk_capacity_liters: 37
+  roof_load_kg: 75
+features:
+  heat_pump: false
+  autopilot_level: 2
+notes: >
+  Skoda Peaq 90 with the 91/86 kWh NMC pack and 210 kW rear motor.
+  Official technical data: 647 km WLTP, 15.0 kWh/100 km, 7.1 s 0-100
+  km/h, 180 km/h, 199 kW DC and 10-80% in 28 minutes, AC 11 kW in about
+  9 hours. Five-seat kerb weight 2,309-2,432 kg includes a 75 kg driver;
+  the lower figure is stored. Heat pump is optional. Specs exclude
+  Sportline.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://cdn.skoda-storyboard.com/2026/08/TD_Skoda_Peaq_en_70dd3efd.pdf
+  - https://www.skoda-storyboard.com/en/press-kits/skoda-peaq-press-kit-2/battery-and-powertrain-variants-the-longest-rangeof-any-skoda-electric-model/
+  - https://en.wikipedia.org/wiki/%C5%A0koda_Peaq
