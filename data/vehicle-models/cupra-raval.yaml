@@ -8,49 +8,49 @@ segment: B  # Small/Supermini
 production_status: active
 
 production:
-  start_date: "2025-06-01"
+  start_date: "2026-06-01"
   end_date:
   generation: 1
   current_generation: true
   facelift_year:
 
-platform: MEB Small
+platform: MEB+
 
 dimensions:
-  length_mm: 4000
-  width_mm: 1775
-  height_mm: 1535
-  wheelbase_mm: 2560
-  ground_clearance_mm: 145
-  drag_coefficient: 0.25
+  length_mm: 4046
+  width_mm: 1784
+  height_mm: 1514
+  wheelbase_mm: 2599
+  ground_clearance_mm:
+  drag_coefficient:
 
 seating:
   seats: 5
   configuration: "2+3"
 
 cargo:
-  trunk_volume_liters: 326
-  trunk_with_seats_folded_liters: 1100
+  trunk_volume_liters: 441
+  trunk_with_seats_folded_liters: 1240
   frunk_volume_liters: 0
 
 safety:
-  euro_ncap_rating:
-  euro_ncap_year:
+  euro_ncap_rating: 4
+  euro_ncap_year: 2026
 
 features:
 - 12.9" central touchscreen infotainment
-- 5.3" digital driver display
+- 10.25" digital driver display
 - Cupra Connect with OTA updates
 - Wireless Apple CarPlay & Android Auto
-- Wireless smartphone charging pad
-- Ambient lighting with Cupra copper accents
-- Heat pump climate control (standard)
-- LED headlights with signature Cupra design
-- Rear parking sensors and camera
+- Heat pump climate control (optional)
+- LED headlights
+- Rear parking sensors
 - Lane keeping assist
 - Automatic emergency braking
 - Adaptive cruise control
 - One-pedal driving with regenerative braking
+- Plug & Charge (ISO 15118)
+- Battery preconditioning
 
 infotainment:
   system_name: "Cupra Connect"
@@ -63,18 +63,21 @@ infotainment:
   over_the_air_updates: true
 
 notes: >
-  CUPRA's urban electric car unveiled at 2024 Paris Motor Show. Based on
-  Volkswagen Group's MEB Small platform, the Raval is CUPRA's most affordable
-  EV, positioned below the Born. Named after the El Raval neighborhood in
-  Barcelona. Designed to compete with Renault 5 E-Tech, Mini Cooper Electric,
-  and Fiat 500e. Sporty design with CUPRA's signature copper accents and
-  angular styling. Expected to be one of the most important affordable EVs
-  in Europe. Built on MEB Small platform shared with VW ID.2all and Skoda Epiq.
+  CUPRA's B-segment electric hatchback, launched on 9 April 2026 and built at
+  SEAT Martorell. First Volkswagen Group production car on the MEB+ platform,
+  shared with the Volkswagen ID. Polo and Skoda Epiq. Front-motor,
+  front-wheel-drive layout. Named after the El Raval neighbourhood in
+  Barcelona. Two batteries: 37 kWh LFP and 52 kWh NMC. Euro NCAP 2026:
+  4 stars with standard equipment, 5 stars with the optional Safety Pack.
 
 metadata:
-  data_quality: estimated
+  data_quality: unverified
   created_at: "2026-02-10"
   sources:
-  - "https://www.cupraofficial.com/models/raval"
-  - "https://www.cupra.de/modelle/cupra-raval"
-  updated_at: "2026-02-10"
+  - "https://www.cupra.com/en/cars/raval/raval-vz-specs"
+  - "https://www.seat-cupra-mediacenter.com/CUPRA-Brand/presskits/cupra-raval/battery-charging"
+  - "https://www.seat-cupra-mediacenter.com/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-raval/caracteristicas-tecnicas/CUPRA_Raval_Technical_Data.pdf"
+  - "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/raval/1generation/351142/"
+  - "https://www.euroncap.com/assessments/1242/"
+  - "https://en.wikipedia.org/wiki/Cupra_Raval"
+  updated_at: "2026-12-25"

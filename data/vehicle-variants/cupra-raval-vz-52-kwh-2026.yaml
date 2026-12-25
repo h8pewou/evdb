@@ -1,0 +1,120 @@
+id: cupra-raval-vz-52-kwh-2026
+name: VZ 52 kWh
+model_id: cupra-raval
+model_year: 2026
+variant_code: ATH
+battery:
+  usable_kwh: 52.0
+  total_kwh: 55.0
+  chemistry: NMC
+  cell_type: null
+  manufacturer: null
+  warranty_years: 8
+  warranty_km: 160000
+  warranty_capacity_percent: 70
+range:
+  wltp_km: 440
+  wltp_city_km: 573
+  wltp_highway_km: null
+  epa_km: null
+  real_world_km: null
+  real_world_source: null
+charging:
+  ac_max_kw: 11
+  ac_phases: 3
+  ac_connector: Type2
+  dc_max_kw: 105
+  dc_connector: CCS2
+  time_10_to_80_min: 24
+  dc_curve:
+  - soc_percent: 10
+    power_kw: 98
+  - soc_percent: 20
+    power_kw: 88
+  - soc_percent: 30
+    power_kw: 90
+  - soc_percent: 40
+    power_kw: 98
+  - soc_percent: 50
+    power_kw: 103
+  - soc_percent: 60
+    power_kw: 106
+  - soc_percent: 70
+    power_kw: 98
+  - soc_percent: 80
+    power_kw: 80
+  - soc_percent: 90
+    power_kw: 20
+  - soc_percent: 100
+    power_kw: 5
+bidirectional:
+  v2l: true
+  v2l_max_kw: 3.6
+  v2h: false
+  v2g: false
+performance:
+  top_speed_kmh: 175
+  acceleration_0_100_sec: 6.8
+  total_power_kw: 166
+  total_torque_nm: 290
+  drive_type: FWD
+  motors:
+  - position: front
+    type: permanent magnet
+    power_kw: 166
+    torque_nm: 290
+efficiency:
+  wltp_kwh_per_100km: 13.8
+  real_world_kwh_per_100km: null
+weight:
+  curb_weight_kg: 1615
+  gross_vehicle_weight_kg: 2090
+  payload_kg: 475
+  towing_capacity_braked_kg: 1200
+  towing_capacity_unbraked_kg: 750
+  trailer_hitch_available: true
+dimensions:
+  length_mm: 4046
+  width_mm: 1784
+  width_with_mirrors_mm: 2000
+  height_mm: 1514
+  wheelbase_mm: 2599
+  turning_circle_m: 11.0
+cargo:
+  trunk_capacity_liters: 441
+  trunk_max_liters: 1240
+  frunk_capacity_liters: 0
+  roof_load_kg: 75
+features:
+  heat_pump: false
+  adaptive_suspension: true
+  air_suspension: false
+  torque_vectoring: true
+  one_pedal_driving: true
+  autopilot_level: 2
+notes: >
+  Performance CUPRA Raval VZ with the 52 kWh NMC pack and 166 kW APP290 motor.
+  Same battery and 105 kW DC charging hardware as the Endurance; VZ adds
+  6.8 s 0-100 km/h, 175 km/h top speed, 19-inch wheels, DCC adaptive dampers
+  and an electronic limited-slip differential. WLTP range is up to 440 km with
+  Label A tyres and falls to 379 km in the least efficient configuration.
+  Combined WLTP consumption is 13.8-16.2 kWh/100 km. Official DC charge is
+  10-80% in 24 minutes at up to 105 kW. Independent VZ curve data show a
+  flat session around 90-106 kW through most of 10-80%, then a drop to about
+  20 kW above 85%. Heat pump is optional. VZ Extreme is an equipment pack on
+  the same powertrain. Production cars are 2026 model year; there is no
+  earlier production year with different battery or charging figures.
+metadata:
+  data_quality: unverified
+  created_at: "2026-12-25"
+  updated_at: "2026-12-25"
+  sources:
+  - https://www.cupra.com/en/cars/raval/raval-vz-specs
+  - https://www.cupraofficial.at/raval/raval-vz-technische-daten
+  - https://www.cupraofficial.hu/raval/raval-modellvaltozatok
+  - https://www.seat-cupra-mediacenter.com/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-raval/caracteristicas-tecnicas/CUPRA_Raval_Technical_Data.pdf
+  - https://www.seat-cupra-mediacenter.com/CUPRA-Brand/presskits/cupra-raval/battery-charging
+  - https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/preisliste_cupra_raval_28_10_2026.pdf
+  - https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/raval/1generation/351142/
+  - https://evkx.net/models/cupra/raval/raval_vz/chargingcurve/
+  - https://en.wikipedia.org/wiki/Cupra_Raval
